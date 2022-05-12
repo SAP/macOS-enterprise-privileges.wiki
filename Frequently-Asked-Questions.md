@@ -39,11 +39,11 @@ To set the amount of time used by the **Toggle Privileges** option, use the foll
 
 ### What actions do the Lock Screen and Login Window toggle options perform?
 The **Lock Screen** toggle option locks your screen.
-![Privileges_icon_unlocked_catalina](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_lock_window.gif) 
+![Privileges_icon_unlocked_catalina](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_lock_screen.gif) 
 
 The **Login Window** toggle option returns you to the Login Window without logging you out.
 
-![Privileges_icon_unlocked_catalina](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_lock_screen.gif) 
+![Privileges_icon_unlocked_catalina](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_lock_window.gif) 
 
 ### How do I use Privileges.app in a script or from the command line?
 **Privileges** supports command line use. To use the **PrivilegesCLI** command line tool, run 
