@@ -88,7 +88,7 @@ Value: **Integer**
 
 Description: If `ReasonRequired` is set to `true`, the user must provide a reason for needing admin rights. 
 
-If using `ReasonRequired`, then the `ReasonMinLength` key must also be set. The `ReasonMinLength` key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to 10. The text field is limited to amaximum of 100 characters, so values greater than 100 have no effect.
+If using `ReasonRequired`, then the `ReasonMinLength` key must also be set. The `ReasonMinLength` key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to 10. The text field is limited to a maximum of 100 characters, so values greater than 100 have no effect.
 
 *Note: If setting `ReasonRequired`, the `Toggle Privileges` option is automatically disabled.*
 
