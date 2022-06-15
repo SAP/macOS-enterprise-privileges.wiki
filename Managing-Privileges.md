@@ -81,16 +81,67 @@ Value: `true` or `false`
 
 *Note: This is a boolean value.*
 
-Accompanying Key: **ReasonMinLength**
-
-Value: **Integer**
-
 
 Description: If `ReasonRequired` is set to `true`, the user must provide a reason for needing admin rights. 
 
-If using `ReasonRequired`, then the `ReasonMinLength` key must also be set. The `ReasonMinLength` key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to 10. The text field is limited to a maximum of 100 characters, so values greater than 100 have no effect.
-
 *Note: If setting `ReasonRequired`, the `Toggle Privileges` option is automatically disabled.*
+
+<br>
+
+Optional additional keys for `ReasonRequired`:
+
+Key: **ReasonMinLength**
+
+Available for: Privileges 1.5.0 and later.
+
+Value: **Integer**
+
+*Note: This must be a positive value below 100.*
+
+If the `ReasonRequired` key's value is set to `true`, this optional key specifies the minimum number of characters the user can enter as the reason for becoming an admin. If not set, the value defaults to 10. 
+
+The text field is limited to a maximum of 100 characters. If a value of greater than 100 is specified, the value of the `ReasonMinLength` key is set to the default value of 10.
+
+Key: **ReasonMaxLength**
+
+Available for: Privileges 1.5.3 and later.
+
+Value: **Integer**
+
+*Note: This must be a positive value below 100.*
+
+If the `ReasonRequired` key's value is set to `true`, this optional key specifies the maximum number of characters the user can enter as the reason for becoming an admin. If not set, the value defaults to 100. 
+
+If a value of greater than 100 is specified or if the `ReasonMaxLength` key is set to a value less than or equal to the value set for the `ReasonMinLength` key's value, the value of the `ReasonMaxLength` key is set to the default value of 100.
+
+
+Key: **ReasonPresetList**
+
+Available for: Privileges 1.5.3 and later.
+
+Value: a dictionary containing pre-determined reasons. Examples are shown below:
+
+```
+<array>
+	<dict>
+		<key>default</key>
+		<string>Just for fun</string>
+	</dict>
+	<dict>
+		<key>default</key>
+		<string>Installing software</string>
+	</dict>
+	<dict>
+		<key>default</key>
+		<string>Don't know</string>
+	</dict>
+</array>
+
+```
+If the `ReasonRequired` key's value is set to `true`, this optional key allows a pre-defined list of reasons for requesting admin privileges. If the `ReasonPresetList` key is set, a pop-up menu will appear in the window where the user enters reasons. This menu will contain all of the pre-defined reasons and an `Other` option. If `Other` is selected, a text field will appear where the user can enter a reason using text entry.
+
+*Note: The menu of pre-set reasons is only available in the Privileges GUI. It is not available when using the PrivilegesCLI tool.*
+
 
 <br>
 
@@ -223,7 +274,7 @@ Icon for macOS Catalina and earlier:
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/application_management/readme_images/icon_bk1_catalina.png)
 
-Icon for macOS Big Sur:
+Icon for macOS Big Sur and later:
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/application_management/readme_images/icon_bk1.png)
 
@@ -233,6 +284,6 @@ Icon for macOS Catalina and earlier:
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/application_management/readme_images/icon_bk2_catalina.png)
 
-Icon for macOS Big Sur:
+Icon for macOS Big Sur and later:
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/application_management/readme_images/icon_bk2.png)
