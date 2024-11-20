@@ -1,41 +1,77 @@
-![PrivilegesBanner](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_banner.gif)
+
+![Privileges Banner](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/github%20banner%20new.png)
+
 
 # Using Privileges
 
-If you are a standard user and want admin rights, verify that **Privileges** is installed then use the following
-procedure:
+### How to request admin rights
 
-1. Launch **Privileges**.
-2. Click the `Request Privileges` button.
-3. The **Privileges** dock icon should change to look like a yellow unlocked padlock.
-4. A **Privileges have been changed successfully** message should appear.![privileges_dock](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_admin_rights.gif)
+If you are a standard user and want admin rights, verify that _Privileges_ is installed. Then follow the steps below:
 
-5. The logged-in account should now have admin rights. ![privileges_dock](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_admin_user.jpg)
+1. Launch _Privileges_.
+2. You should see the following window:
 
-If you are a admin user and want to remove admin rights, verify that **Privileges** is installed then use the following procedure:
+![RequestPrivilegesWindow](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RequestPrivilegesWindow.png)
 
-1. Launch Privileges.
-2. Click the `Remove Privileges` button.
-3. The **Privileges** dock icon should change to look like a green locked padlock.
-4. A **Privileges have been changed successfully** message should appear.  
-	![privileges_dock](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_remove_admin_rights.gif)
-5. The logged-in account should now be a standard user account. 	
-![privileges_dock](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_standard_user.jpg)
+3. Click on **Request Privileges**.
+4. The _Privileges_ dock icon should change to look like an orange padlock. A notification should appear, saying that "administrator privileges were successfully granted". The looged-in account should have admin rights.
 
-# Helper Tools
+_Note_: You can also request privileges via the app icon in the dock. Simply right-click the icon and select **Request Privileges**.
 
-The following helper tools are installed to allow **Privileges** the necessary access rights to grant or
-remove admin rights:
 
-`*/Library/PrivilegedHelperTools/corp.sap.privileges.helper*`
+![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/DemoGIFviaDock.gif)
 
-![privileges_dock](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privilegeshelpertools.jpg)
 
-`*/Library/LaunchDaemons/corp.sap.privileges.helper.plist*`
+### How to revert admin rights
 
-![privileges_dock](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_launch_daemons_helper_plist.jpg)
+1. Launch _Privileges_.
+2. You should see the following window:
 
-For more information on privilege elevation using a privileged helper app and LaunchDaemon, please see
-the link below: 
 
-[https://developer.apple.com/library/archive/documentation/Security/Conceptual/SecureCodingGuide/Articles/AccessControl.html](https://developer.apple.com/library/archive/documentation/Security/Conceptual/SecureCodingGuide/Articles/AccessControl.html/)
+![Revert Privileges](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RevertPrivilegesWindow.png)
+
+
+3. Click on **Revert Privileges**.
+4. The _Privileges_ dock icon should change to look like a green locked padlock. A notification should appear, saying that "administrator privileges were successfully revoked". The logged-in account should have standard rights.
+
+_Note_: You can revert privileges via the app icon in the dock. Simply right-click the icon and select **Revert Privileges**.
+
+## Privileges Settings
+
+### Choose time after which privileges expire
+
+Administrator rights can expire after a certain time. You can choose between the following times after which the rights should expire:
+
+* 5 minutes
+* 10 minutes
+* 20 minutes
+* 30 minutes
+* 1 hour
+* Never
+
+If you have selected a time, a countdown will start once administrator rights have been granted. The countdown is displayed on the icon in the dock. It should look like this:
+
+
+![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/DockIconCountDown%201.png)
+
+
+### Revoke administrator rights at login
+
+To ensure that you are always a standard user after a restart, _Privileges_ can automatically revoke administrator rights privileges after a restart.
+
+### Hide windows of other applications
+
+By default, _Privileges_ hides the windows of other applications to display the desktop and ensure that only the _Privileges_ window is visible on the screen. You can disable this option in the settings.
+
+### Run an action after privilege change
+
+You can select an application or script that runs after privileges have changed. Alternatively, you can specify that the application or script should only run after privileges have been granted. See a quick demo below:
+
+
+![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RunAppWhenPrivilegeChange.gif)
+
+
+
+
+
+
