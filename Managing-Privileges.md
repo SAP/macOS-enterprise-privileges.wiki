@@ -31,10 +31,7 @@ key:	EnforcePrivileges
 value:	a string containing the value "admin", "user" or "none"
 ```
 
-Enforces specific privileges. The privileges are immediately enforced by the Privileges Dock
-tile plugin (even if Privileges is not in Dock). If "EnforcePrivileges" is set to "none", it
-is no longer possible to change privileges with the Privileges application or any of its
-bundled applications.
+Enforces specific privileges. The privileges are immediately enforced by the Privileges Dock tile plugin (even if Privileges is not in Dock). If "EnforcePrivileges" is set to "none", it is no longer possible to change privileges with the Privileges application or any of its bundled applications.
 
 ---------------------------------------------------------------------------
 ```
@@ -42,10 +39,7 @@ key:	RequireAuthentication
 value:	a boolean
 ```
 
-Specifies whether authentication is required to obtain administrator privileges. If set to
-true, the user is prompted for the account password (or Touch ID, if available). Note that
-once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu
-unless AllowCLIBiometricAuthentication is also enabled.
+Specifies whether authentication is required to obtain administrator privileges. If set to true, the user is prompted for the account password (or Touch ID, if available). Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu unless AllowCLIBiometricAuthentication is also enabled.
 
 ---------------------------------------------------------------------------
 ```
@@ -53,9 +47,7 @@ key:	AllowCLIBiometricAuthentication
 value:	a boolean
 ```
 
-Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator
-privileges. When set to true, the Privileges agent prompts the user for the account password
-(or Touch ID, if available).
+Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator privileges. When set to true, the Privileges agent prompts the user for the account password (or Touch ID, if available).
 
 ---------------------------------------------------------------------------
 ```
@@ -63,9 +55,7 @@ key:	PostChangeExecutablePath
 value:	a string containing the absolute path to an application or script
 ```
 
-If set, the PrivilegesAgent executes the given application or script and provides the current user's
-user name ($1) and its privileges ("admin" or "user", $2) as launch arguments. If the application or
-script does not exist or is not executable, the launch operation fails silently.
+If set, the PrivilegesAgent executes the given application or script and provides the current user's user name ($1) and its privileges ("admin" or "user", $2) as launch arguments. If the application or script does not exist or is not executable, the launch operation fails silently.
 
 ---------------------------------------------------------------------------
 ```
@@ -73,9 +63,7 @@ key:	PostChangeActionOnGrantOnly
 value:	a boolean
 ```
 
-If set to true, the application or script, specified in PostChangeExecutablePath, will only
-be executed if administrator privileges are granted to a user, but not the privileges
-are revoked.
+If set to true, the application or script, specified in PostChangeExecutablePath, will only be executed if administrator privileges are granted to a user, but not the privileges are revoked.
 
 ---------------------------------------------------------------------------
 ```
@@ -91,9 +79,7 @@ key:	HideOtherWindows
 value:	a boolean
 ```
 						
-By default, Privileges hides open windows to show the desktop and ensure that only the
-Privileges window is visible on the screen. Set HideOtherWindows to false to disable
-this function.
+By default, Privileges hides open windows to show the desktop and ensure that only the Privileges window is visible on the screen. Set HideOtherWindows to false to disable this function.
 
 ---------------------------------------------------------------------------
 ```
@@ -101,9 +87,7 @@ key:	LimitToUser
 value:	a string containing the user's short name or an array of strings containing the user's short names
 ```
 
-Restricts use of the application to the specified user or list of users. When used with a
-client management system that supports variables in configuration profiles, variables such
-as $USERNAME can be used here.
+Restricts use of the application to the specified user or list of users. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 
 ---------------------------------------------------------------------------
 ```
@@ -119,9 +103,7 @@ key:	ReasonRequired
 value:	a boolean
 ```
 
-When set to true, the user must provide a reason for requesting administrator privileges.
-The reason is logged. Note that once this option is enabled, privileges cannot be changed
-from the Privileges Dock tile menu.
+When set to true, the user must provide a reason for requesting administrator privileges. The reason is logged. Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu.
 
 ---------------------------------------------------------------------------
 ```
@@ -129,10 +111,7 @@ key:	ReasonMinLength
 value:	a positive integer below 255
 ```
 
-If "ReasonRequired" is set to true, this key specifies the minimum number 
-of characters the user has to enter as the reason for becoming an admin.
-If not set, the value defaults to 10. If a value < 1 is specified or
-if "ReasonMinLength" is > 254, the value is set to default.
+If "ReasonRequired" is set to true, this key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to 10. If a value < 1 is specified or if "ReasonMinLength" is > 254, the value is set to default.
 
 ---------------------------------------------------------------------------
 ```
@@ -140,10 +119,7 @@ key:	ReasonMaxLength
 value:	a positive integer <= 250
 ```
 
-If "ReasonRequired" is set to true, this key specifies the maximum number
-of characters the user can enter as the reason for becoming an admin.
-If not set, the value defaults to 250. If a value > 250 is specified or
-if "ReasonMaxLength" is <= "ReasonMinLength", the value is set to default.
+If "ReasonRequired" is set to true, this key specifies the maximum number of characters the user can enter as the reason for becoming an admin. If not set, the value defaults to 250. If a value > 250 is specified or if "ReasonMaxLength" is <= "ReasonMinLength", the value is set to default.
 
 ---------------------------------------------------------------------------
 ```
@@ -151,19 +127,14 @@ key:	ReasonPresetList
 value:	an array of dictionaries
 ```
 
-If "ReasonRequired" is set to true, this key allows to pre-define a list
-of possible reasons (for becoming an admin) the user can choose from. If
-set, an additional pop-up menu will appear in the dialog box. This only
-works for the GUI version of Privileges.
+If "ReasonRequired" is set to true, this key allows to pre-define a list of possible reasons (for becoming an admin) the user can choose from. If set, an additional pop-up menu will appear in the dialog box. This only works for the GUI version of Privileges.
 
 A dictionary should contain these keys and values:
 * a key containing the locale identifier for each language (for example, en or zh)
 * a value containing the localized reason string for that language
 * an optional key "default" with a value containing the unlocalized reason string
 
-If no exact match is found, the default localization is used. If there is no 
-default localization, the en localization is used. If there is no en localization, 
-the dictionary is skipped.
+If no exact match is found, the default localization is used. If there is no default localization, the en localization is used. If there is no en localization, the dictionary is skipped.
 
 ---------------------------------------------------------------------------
 ```
