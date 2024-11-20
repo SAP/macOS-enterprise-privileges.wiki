@@ -261,9 +261,7 @@ The _Privileges_ app icon changes its appearance in the dock (screenshot below) 
 * **EnforcePrivileges**
 * **LimitToGroup**
 * **LimitToUser**
-* **ReasonRequired**
-* **RemoteLogging**
-* **RequireAuthentication**
+
 
 *Note: The `DockToggleTimeout` and `DockToggleMaxTimeout` management keys do not trigger the custom color scheme.*
 
