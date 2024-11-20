@@ -244,9 +244,9 @@ Example configuration profiles are available via the links below:
 * [Privileges ExpirationInterval macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ExpirationInterval.mobileconfig)
 * [Privileges ExpirationIntervalMax macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ExpirationIntervalMax.mobileconfig)
 * [Privileges EnforcePrivileges macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_EnforcePrivileges.mobileconfig)
-* [Privileges LimitToGroup macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/LimitToGroup/Example_LimitToGroup.mobileconfig)
-* [Privileges LimitToUser macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/LimitToUser/Example_LimitToUser.mobileconfig)
-* [Privileges ReasonRequired macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/ReasonRequired/Example_ReasonRequired.mobileconfig)
+* [Privileges LimitToGroup macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_LimitToGroup.mobileconfig)
+* [Privileges LimitToUser macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_LimitToUser.mobileconfig)
+* [Privileges ReasonRequired macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ReasonRequired.mobileconfig)
 * [Privileges RemoteLogging macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/RemoteLogging/Example_RemoteLogging.mobileconfig)
 * [Privileges RequireAuthentication macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/RequireAuthentication/Example_RequireAuthentication.mobileconfig)
 
