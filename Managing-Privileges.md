@@ -9,16 +9,20 @@
 **Here you can find information about all app settings that can be configured via a configuration profile:**
 
 ---------------------------------------------------------------------------
+```
 key:	ExpirationInterval
 value:	a positive integer
+```
 
 Set a fixed time interval after which administrator privileges expire and revert to
 standard user rights. A value of 0 disables the timeout and allows the user to request
 permanent administrator privileges.
 
 ---------------------------------------------------------------------------
+```
 key:	ExpirationIntervalMax
 value:	a positive integer
+```
 
 Set a maximum time interval for a user to request administrative privileges. This
 generally works the same way as "ExpirationInterval", but allows the user to choose
@@ -30,8 +34,10 @@ and "ExpirationInterval" are set, the value of "ExpirationInterval" takes preced
 "ExpirationIntervalMax".
 
 ---------------------------------------------------------------------------
+```
 key:	EnforcePrivileges
 value:	a string containing the value "admin", "user" or "none"
+```
 
 Enforces specific privileges. The privileges are immediately enforced by the Privileges Dock
 tile plugin (even if Privileges is not in Dock). If "EnforcePrivileges" is set to "none", it
@@ -39,8 +45,10 @@ is no longer possible to change privileges with the Privileges application or an
 bundled applications.
 
 ---------------------------------------------------------------------------
+```
 key:	RequireAuthentication
 value:	a boolean
+```
 
 Specifies whether authentication is required to obtain administrator privileges. If set to
 true, the user is prompted for the account password (or Touch ID, if available). Note that
@@ -48,70 +56,86 @@ once this option is enabled, privileges cannot be changed from the Privileges Do
 unless AllowCLIBiometricAuthentication is also enabled.
 
 ---------------------------------------------------------------------------
+```
 key:	AllowCLIBiometricAuthentication
 value:	a boolean
+```
 
 Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator
 privileges. When set to true, the Privileges agent prompts the user for the account password
 (or Touch ID, if available).
 
 ---------------------------------------------------------------------------
+```
 key:	PostChangeExecutablePath
 value:	a string containing the absolute path to an application or script
+```
 
 If set, the PrivilegesAgent executes the given application or script and provides the current user's
 user name ($1) and its privileges ("admin" or "user", $2) as launch arguments. If the application or
 script does not exist or is not executable, the launch operation fails silently.
 
 ---------------------------------------------------------------------------
+```
 key:	PostChangeActionOnGrantOnly
 value:	a boolean
+```
 
 If set to true, the application or script, specified in PostChangeExecutablePath, will only
 be executed if administrator privileges are granted to a user, but not the privileges
 are revoked.
 
 ---------------------------------------------------------------------------
+```
 key:	RevokePrivilegesAtLogin
 value:	a boolean
+```
 
 If set to true, the user's administrator privileges are revoked at login.
 
 ---------------------------------------------------------------------------
+```
 key:	HideOtherWindows
 value:	a boolean
+```
 						
 By default, Privileges hides open windows to show the desktop and ensure that only the
 Privileges window is visible on the screen. Set HideOtherWindows to false to disable
 this function.
 
 ---------------------------------------------------------------------------
+```
 key:	LimitToUser
-value:	a string containing the user's short name or an array of strings containing the
-user's short names
+value:	a string containing the user's short name or an array of strings containing the user's short names
+```
 
 Restricts use of the application to the specified user or list of users. When used with a
 client management system that supports variables in configuration profiles, variables such
 as $USERNAME can be used here.
 
 ---------------------------------------------------------------------------
+```
 key:	LimitToGroup
-value:	a string containing the name of the group or an array of strings containing the
-group names
+value:	a string containing the name of the group or an array of strings containing the group names
+```
 
 Restricts use of the application to the specified group or list of groups.
 
 ---------------------------------------------------------------------------
+```
 key:	ReasonRequired
 value:	a boolean
+```
 
 When set to true, the user must provide a reason for requesting administrator privileges.
 The reason is logged. Note that once this option is enabled, privileges cannot be changed
 from the Privileges Dock tile menu.
 
 ---------------------------------------------------------------------------
+```
 key:	ReasonMinLength
 value:	a positive integer below 255
+```
 
 If "ReasonRequired" is set to true, this key specifies the minimum number 
 of characters the user has to enter as the reason for becoming an admin.
@@ -119,8 +143,10 @@ If not set, the value defaults to 10. If a value < 1 is specified or
 if "ReasonMinLength" is > 254, the value is set to default.
 
 ---------------------------------------------------------------------------
+```
 key:	ReasonMaxLength
 value:	a positive integer <= 250
+```
 
 If "ReasonRequired" is set to true, this key specifies the maximum number
 of characters the user can enter as the reason for becoming an admin.
@@ -128,8 +154,10 @@ If not set, the value defaults to 250. If a value > 250 is specified or
 if "ReasonMaxLength" is <= "ReasonMinLength", the value is set to default.
 
 ---------------------------------------------------------------------------
+```
 key:	ReasonPresetList
 value:	an array of dictionaries
+```
 
 If "ReasonRequired" is set to true, this key allows to pre-define a list
 of possible reasons (for becoming an admin) the user can choose from. If
@@ -137,37 +165,45 @@ set, an additional pop-up menu will appear in the dialog box. This only
 works for the GUI version of Privileges.
 
 A dictionary should contain these keys and values:
-- a key containing the locale identifier for each language (for example, en or zh)
-- a value containing the localized reason string for that language
-- an optional key "default" with a value containing the unlocalized reason string
+* a key containing the locale identifier for each language (for example, en or zh)
+* a value containing the localized reason string for that language
+* an optional key "default" with a value containing the unlocalized reason string
 
 If no exact match is found, the default localization is used. If there is no 
 default localization, the en localization is used. If there is no en localization, 
 the dictionary is skipped.
 
 ---------------------------------------------------------------------------
+```
 key:	ReasonCheckingEnabled
 value:	a boolean
+```
 
 If set to true, the text the user enters for a reason is roughly parsedfor valid words. If the text does not contain any valid words, the"Request Privileges" button remains grayed out, even if the minimumnumber of characters has been entered. The test passes if the text contains any valid words, even if they don't make sense.
 
 This feature is experimental and disabled by default. If you enable it, please check carefully that it works as expected in your environment.
 
 ---------------------------------------------------------------------------
+```
 key:	HideSettingsButton
 value:	a boolean
+```
 
 If set to true, the "Settings" button is no longer displayed in the app.
 
 ---------------------------------------------------------------------------
+```
 key:	HideSettingsFromDockMenu
 value:	a boolean
+```
 
 If set to true, the "Settings" menu item is no longer displayed in the Dock tile's menu.
 
 ---------------------------------------------------------------------------
+```
 key:	RemoteLogging
 value:	a dictionary containing the server information:
+```
 
 	key:	ServerType
 	value:	a string specifying the type of the logging server
