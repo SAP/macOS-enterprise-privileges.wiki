@@ -3,7 +3,7 @@
 
 
 # Managing Privileges
-### Configuration Profiles
+## Configuration Profiles
 
 
 **Here you can find information about all app settings that can be configured via a configuration profile:**
@@ -229,17 +229,9 @@ value:	a dictionary containing the server information:
 		Please see https://tools.ietf.org/html/rfc5424#section-6.1 
 		for further information.
 
+## Sample configuration profiles
 
-
-
-
-
-
-
-
-
-
-Some example configuration profiles are available via the links below:
+Some sample configuration profiles are available via the links below:
 
 * [Privileges ExpirationInterval macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ExpirationInterval.mobileconfig)
 * [Privileges ExpirationIntervalMax macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ExpirationIntervalMax.mobileconfig)
@@ -251,8 +243,7 @@ Some example configuration profiles are available via the links below:
 * [Privileges RequireAuthentication macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_RequireAuthentication.mobileconfig)
 
 
-### Dock Icon
-===================================
+## Dock Icon
 
 The _Privileges_ app icon changes its appearance in the dock (screenshot below) if the app is managed by a macOS configuration profile that uses one or more of the following management keys:
 
