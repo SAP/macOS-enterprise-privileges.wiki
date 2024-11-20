@@ -239,7 +239,7 @@ value:	a dictionary containing the server information:
 
 
 
-Example configuration profiles are available via the links below:
+Some example configuration profiles are available via the links below:
 
 * [Privileges ExpirationInterval macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ExpirationInterval.mobileconfig)
 * [Privileges ExpirationIntervalMax macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ExpirationIntervalMax.mobileconfig)
@@ -247,8 +247,8 @@ Example configuration profiles are available via the links below:
 * [Privileges LimitToGroup macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_LimitToGroup.mobileconfig)
 * [Privileges LimitToUser macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_LimitToUser.mobileconfig)
 * [Privileges ReasonRequired macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ReasonRequired.mobileconfig)
-* [Privileges RemoteLogging macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/RemoteLogging/Example_RemoteLogging.mobileconfig)
-* [Privileges RequireAuthentication macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/RequireAuthentication/Example_RequireAuthentication.mobileconfig)
+* [Privileges RemoteLogging macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_RemoteLogging.mobileconfig)
+* [Privileges RequireAuthentication macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_RequireAuthentication.mobileconfig)
 
 
 ### Dock Icon
