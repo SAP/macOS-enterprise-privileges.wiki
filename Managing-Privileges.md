@@ -1,244 +1,244 @@
-![PrivilegesBanner](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/privileges_banner.gif)
+
+![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/github%20banner%20new.png)
+
 
 # Managing Privileges
+### Configuration Profiles
+
+
+**Here you can find information about all app settings that can be configured via a configuration profile:**
+
+---------------------------------------------------------------------------
+key:	ExpirationInterval
+value:	a positive integer
+
+Set a fixed time interval after which administrator privileges expire and revert to
+standard user rights. A value of 0 disables the timeout and allows the user to request
+permanent administrator privileges.
+
+---------------------------------------------------------------------------
+key:	ExpirationIntervalMax
+value:	a positive integer
+
+Set a maximum time interval for a user to request administrative privileges. This
+generally works the same way as "ExpirationInterval", but allows the user to choose
+any timeout value up to the specified one. So if the admin would set "ExpirationIntervalMax"
+to 20 minutes, the user can choose to set it to a value up to 20 minutes instead of being
+forced to use the 20 minute timeout. For usability reasons, we recommend using
+"ExpirationIntervalMax" instead of "ExpirationInterval". If both "ExpirationIntervalMax"
+and "ExpirationInterval" are set, the value of "ExpirationInterval" takes precedence over
+"ExpirationIntervalMax".
+
+---------------------------------------------------------------------------
+key:	EnforcePrivileges
+value:	a string containing the value "admin", "user" or "none"
+
+Enforces specific privileges. The privileges are immediately enforced by the Privileges Dock
+tile plugin (even if Privileges is not in Dock). If "EnforcePrivileges" is set to "none", it
+is no longer possible to change privileges with the Privileges application or any of its
+bundled applications.
+
+---------------------------------------------------------------------------
+key:	RequireAuthentication
+value:	a boolean
+
+Specifies whether authentication is required to obtain administrator privileges. If set to
+true, the user is prompted for the account password (or Touch ID, if available). Note that
+once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu
+unless AllowCLIBiometricAuthentication is also enabled.
+
+---------------------------------------------------------------------------
+key:	AllowCLIBiometricAuthentication
+value:	a boolean
+
+Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator
+privileges. When set to true, the Privileges agent prompts the user for the account password
+(or Touch ID, if available).
+
+---------------------------------------------------------------------------
+key:	PostChangeExecutablePath
+value:	a string containing the absolute path to an application or script
+
+If set, the PrivilegesAgent executes the given application or script and provides the current user's
+user name ($1) and its privileges ("admin" or "user", $2) as launch arguments. If the application or
+script does not exist or is not executable, the launch operation fails silently.
+
+---------------------------------------------------------------------------
+key:	PostChangeActionOnGrantOnly
+value:	a boolean
 
-As of Privileges 1.5.0, it is possible to manage the following settings for **Privileges.app** or the **PrivilegesCLI** command line tool:
+If set to true, the application or script, specified in PostChangeExecutablePath, will only
+be executed if administrator privileges are granted to a user, but not the privileges
+are revoked.
 
-Preference domain: **corp.sap.privileges**
+---------------------------------------------------------------------------
+key:	RevokePrivilegesAtLogin
+value:	a boolean
 
-Key: **DockToggleTimeout**
+If set to true, the user's administrator privileges are revoked at login.
 
-Available for: Privileges 1.5.0 and later.
- 
-Value: **Integer**
- 
-Description: Set a fixed timeout, in minutes, for the Dock tile's `Toggle Privileges` command. After this time, the admin rights are removed and set back to standard user rights. A value of **0** disables the timeout and allows the user to permanently toggle privileges.
+---------------------------------------------------------------------------
+key:	HideOtherWindows
+value:	a boolean
+						
+By default, Privileges hides open windows to show the desktop and ensure that only the
+Privileges window is visible on the screen. Set HideOtherWindows to false to disable
+this function.
 
-<br>
+---------------------------------------------------------------------------
+key:	LimitToUser
+value:	a string containing the user's short name or an array of strings containing the
+user's short names
 
-Key: **DockToggleMaxTimeout**
+Restricts use of the application to the specified user or list of users. When used with a
+client management system that supports variables in configuration profiles, variables such
+as $USERNAME can be used here.
+
+---------------------------------------------------------------------------
+key:	LimitToGroup
+value:	a string containing the name of the group or an array of strings containing the
+group names
+
+Restricts use of the application to the specified group or list of groups.
+
+---------------------------------------------------------------------------
+key:	ReasonRequired
+value:	a boolean
+
+When set to true, the user must provide a reason for requesting administrator privileges.
+The reason is logged. Note that once this option is enabled, privileges cannot be changed
+from the Privileges Dock tile menu.
+
+---------------------------------------------------------------------------
+key:	ReasonMinLength
+value:	a positive integer below 255
+
+If "ReasonRequired" is set to true, this key specifies the minimum number 
+of characters the user has to enter as the reason for becoming an admin.
+If not set, the value defaults to 10. If a value < 1 is specified or
+if "ReasonMinLength" is > 254, the value is set to default.
+
+---------------------------------------------------------------------------
+key:	ReasonMaxLength
+value:	a positive integer <= 250
+
+If "ReasonRequired" is set to true, this key specifies the maximum number
+of characters the user can enter as the reason for becoming an admin.
+If not set, the value defaults to 250. If a value > 250 is specified or
+if "ReasonMaxLength" is <= "ReasonMinLength", the value is set to default.
+
+---------------------------------------------------------------------------
+key:	ReasonPresetList
+value:	an array of dictionaries
+
+If "ReasonRequired" is set to true, this key allows to pre-define a list
+of possible reasons (for becoming an admin) the user can choose from. If
+set, an additional pop-up menu will appear in the dialog box. This only
+works for the GUI version of Privileges.
+
+A dictionary should contain these keys and values:
+- a key containing the locale identifier for each language (for example, en or zh)
+- a value containing the localized reason string for that language
+- an optional key "default" with a value containing the unlocalized reason string
+
+If no exact match is found, the default localization is used. If there is no 
+default localization, the en localization is used. If there is no en localization, 
+the dictionary is skipped.
+
+---------------------------------------------------------------------------
+key:	ReasonCheckingEnabled
+value:	a boolean
+
+If set to true, the text the user enters for a reason is roughly parsedfor valid words. If the text does not contain any valid words, the"Request Privileges" button remains grayed out, even if the minimumnumber of characters has been entered. The test passes if the text contains any valid words, even if they don't make sense.
+
+This feature is experimental and disabled by default. If you enable it, please check carefully that it works as expected in your environment.
+
+---------------------------------------------------------------------------
+key:	HideSettingsButton
+value:	a boolean
+
+If set to true, the "Settings" button is no longer displayed in the app.
+
+---------------------------------------------------------------------------
+key:	HideSettingsFromDockMenu
+value:	a boolean
+
+If set to true, the "Settings" menu item is no longer displayed in the Dock tile's menu.
+
+---------------------------------------------------------------------------
+key:	RemoteLogging
+value:	a dictionary containing the server information:
+
+	key:	ServerType
+	value:	a string specifying the type of the logging server
+
+	At the moment "syslog" and "webhook" are the only supported
+	values.
+
+	key:	ServerAddress
+	value:	a string containing the address of the logging server
+
+	The server address can be an ip address or host name if a
+	syslog server is configured. For webhooks please provide a
+	http(s) url.
+
+	key:	SyslogOptions
+	value:	a dictionary containing syslog-specific options:
+
+		key:	ServerPort
+		value:	a integer specifying the port of the logging server.
+		
+		If not specified, the port defaults to 514 or to 6514 if
+		TLS is enabled.
+		
+		
+		key:	UseTLS
+		value:	a boolean
+		
+		If set to true, TLS is enabled for the connection. Please
+		make sure your clients have a certificate installed that
+		matches Apple's requirements.
+		
+		Please see https://support.apple.com/en-us/103769 for
+		further information.
+		
+		
+		key:	LogFacility
+		value:	an integer specifying the syslog facility
+		
+		If not specified, facility defaults to 4 (security).
+		Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 
+		for further information.
+		
+		
+		key:	LogSeverity
+		value:	an integer specifying the syslog severity
+		
+		If not specified, severity defaults to 6 (informational).
+		Please see https://tools.ietf.org/html/rfc5424#section-6.2.1
+		for further information.
+		
+		
+		key:	MaximumMessageSize
+		value:	an integer specifying the maximum size of the 
+				syslog message (header + event message)
+		
+		If not specified, the value defaults to 480 which is the 
+		minimum maximum message size a syslog server must support.
+		If the syslog message is larger than the specified maximum,
+		the message will be truncated at the end.
+		
+		Please see https://tools.ietf.org/html/rfc5424#section-6.1 
+		for further information.
 
-Available for: Privileges 1.5.2 and later.
- 
-Value: **Integer**
- 
-Description: Set a maximum timeout for the Dock tile's `Toggle Privileges` command. This generally works the same way as the `DockToggleTimeout` but allows the user to choose every timeout value up to the one specified. So if the admin would set `DockToggleMaxTimeout` to 20 minutes, the user may decide to set it to a value below 20 instead of being forced to use the 20 minute timeout. 
 
-**Note:** If `DockToggleMaxTimeout` and `DockToggleTimeout` values have both been set, the value set for `DockToggleTimeout` will override whatever is set for `DockToggleMaxTimeout`.
 
-<br>
 
 
-Key: **EnforcePrivileges**
 
-Available for: Privileges 1.5.0 and later.
- 
-Value: `admin`, `user` or `none`
 
-*Note: This is a string value.*
 
-Description: Enforces certain privileges. Whenever **Privileges.app** or the **PrivilegesCLI** command line tool are launched,the corresponding privileges are set.  
 
-* **admin**: administrator rights always set by Privileges.
-* **user**: standard user rights are always set by Privileges.
-* **none**: **Privileges.app** and the **PrivilegesCLI** command line tool are disabled and it is not possible to change user privileges using these tools.
-
-<br>
-
-
-Key: **LimitToGroup**
-
-Available for: Privileges 1.5.0 and later.
- 
-Value: a string containing the name of a specified group
-
-*Note: This is a string value.*
-
-Description: Limits the usage of **Privileges.app** to the given user group. 
-
-<br>
-
-Key: **LimitToUser**
- 
-Available for: Privileges 1.5.0 and later.
- 
-Value: a string containing a specified user account's short name
-
-*Note: This is a string value.*
-
-Description: Limits the usage of **Privileges.app** to the given user account. 
-
-*Note: If used with a client management system that supports variables in configuration profiles, variables like `$USERNAME` may be used here.*
-
-<br>
-
-
-Key: **ReasonRequired**
-
-Available for: Privileges 1.5.0 and later.
- 
-Value: `true` or `false`
-
-*Note: This is a boolean value.*
-
-
-Description: If `ReasonRequired` is set to `true`, the user must provide a reason for needing admin rights. 
-
-*Note: If setting `ReasonRequired`, the `Toggle Privileges` option is automatically disabled.*
-
-<br>
-
-Optional additional keys for `ReasonRequired`:
-
-Key: **ReasonMinLength**
-
-Available for: Privileges 1.5.0 and later.
-
-Value: **Integer**
-
-*Note: This must be a positive value below 100.*
-
-If the `ReasonRequired` key's value is set to `true`, this optional key specifies the minimum number of characters the user can enter as the reason for becoming an admin. If not set, the value defaults to 10. 
-
-The text field is limited to a maximum of 100 characters. If a value of greater than 100 is specified, the value of the `ReasonMinLength` key is set to the default value of 10.
-
-Key: **ReasonMaxLength**
-
-Available for: Privileges 1.5.3 and later.
-
-Value: **Integer**
-
-*Note: This must be a positive value below 100.*
-
-If the `ReasonRequired` key's value is set to `true`, this optional key specifies the maximum number of characters the user can enter as the reason for becoming an admin. If not set, the value defaults to 100. 
-
-If a value of greater than 100 is specified or if the `ReasonMaxLength` key is set to a value less than or equal to the value set for the `ReasonMinLength` key's value, the value of the `ReasonMaxLength` key is set to the default value of 100.
-
-
-Key: **ReasonPresetList**
-
-Available for: Privileges 1.5.3 and later.
-
-Value: a dictionary containing pre-determined reasons. Examples are shown below:
-
-```
-<array>
-	<dict>
-		<key>default</key>
-		<string>Just for fun</string>
-	</dict>
-	<dict>
-		<key>default</key>
-		<string>Installing software</string>
-	</dict>
-	<dict>
-		<key>default</key>
-		<string>Don't know</string>
-	</dict>
-</array>
-
-```
-If the `ReasonRequired` key's value is set to `true`, this optional key allows a pre-defined list of reasons for requesting admin privileges. If the `ReasonPresetList` key is set, a pop-up menu will appear in the window where the user enters reasons. This menu will contain all of the pre-defined reasons and an `Other` option. If `Other` is selected, a text field will appear where the user can enter a reason using text entry.
-
-*Note: The menu of pre-set reasons is only available in the Privileges GUI. It is not available when using the PrivilegesCLI tool.*
-
-
-<br>
-
-Key: **RemoteLogging**
-
-Available for: Privileges 1.5.0 and later.
- 
-Value: A dictionary array containing the relevant server information
-
-
-Accompanying Key: **ServerType**
-
-Value: a string specifying the type of the logging server
-
-*Note: This is a string value. As of now, `syslog` is the only supported value. Others may be supported in future releases.*
-
-Accompanying Key: **ServerAddress**
-
-Value: a string specifying the address of the logging server
-
-*Note: This is a string value. This will usually be an IP address, unless the syslog server is set up to respond using a DNS hostname.*
-
-Accompanying Key: **ServerPort**
-
-Value: **Integer**
-
-*Note: This is an integer specifying the port of the logging server. By default, port 514 is used.*
-
-
-Accompanying Key: **EnableTCP**
-
-Value: `true` or `false`
-
-*Note: This is a boolean value. If set to true, the log messages are sent via TCP instead of UDP. By default, messages are sent via UDP.*
-
-Accompanying Key: **SyslogOptions**
-
-Value: a dictionary containing syslog-specific options.
-
-Please see [https://tools.ietf.org/html/rfc5424#section-6.1 ](https://tools.ietf.org/html/rfc5424#section-6.1 )
-for further information on the options used in the `SyslogOptions` key.
-
-```
-key: LogFacility
-value: an integer specifying the syslog facility
-
-key: LogSeverity
-value: an integer specifying the syslog severity
-
-If not specified, facility defaults to 4 (security) and severity defaults to 6 (informational). Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 for further information.
-
-key: MaximumMessageSize
-value: an integer specifying the maximum size of the  syslog message (header + event message)
-
-If not specified, the value defaults to 480 which is the 
-minimum maximum message size a syslog server must support.
-If the syslog message is larger than the specified maximum,
-the message will be truncated at the end.
-```
-
-
-
-
-
-
-
-Description: If `RemoteLogging` is used, this will send the logging for **Privileges.app** to a remote syslog server. 
-
-If using `RemoteLogging`, then the following subsidiary keys must also be set:
-
-* `ServerType`
-* `ServerAddress`
-* `ServerPort`
-* `EnableTCP`
-* `SyslogOptions`
-* `LogFacility`
-* `LogSeverity`
-* `MaximumMessageSize`
-
-<br>
-
-
-Key: **RequireAuthentication**
-
-Available for: Privileges 1.5.0 and later.
- 
-Value: a string containing a specified user account's short name
-
-Value: `true` or `false`
-
-*Note: This is a boolean value.*
-
-Description: Requires authentication before using  **Privileges.app**. If set to `true`, the logged-in user is prompted to authenticate via Touch ID or by entering their account password.
-
-*Note: If setting `RequireAuthentication`, the `Toggle Privileges` option is automatically disabled.*
-
-<br>
 
 
 Example configuration profiles are available via the links below:
@@ -253,10 +253,10 @@ Example configuration profiles are available via the links below:
 * [Privileges RequireAuthentication macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/RequireAuthentication/Example_RequireAuthentication.mobileconfig)
 
 
-Dock Icon
+### Dock Icon
 ===================================
 
-The **Privileges.app** dock icon will change colors from the standard color scheme if **Privileges.app** is being managed by a macOS configuration profile which is using one or more of the following management keys:
+The _Privileges_ app icon changes its appearance in the dock (screenshot below) if the app is managed by a macOS configuration profile that uses one or more of the following management keys:
 
 * **EnforcePrivileges**
 * **LimitToGroup**
@@ -268,22 +268,133 @@ The **Privileges.app** dock icon will change colors from the standard color sche
 *Note: The `DockToggleTimeout` and `DockToggleMaxTimeout` management keys do not trigger the custom color scheme.*
 
 
-The icon is black with a green outline and displays a locked padlock icon when you are a standard user.
+![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/ManagedDockIcons.png)
 
-Icon for macOS Catalina and earlier:
+## Privileges Settings
 
-![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/application_management/readme_images/icon_bk1_catalina.png)
+To enable e.g. notifications or allow the PrivilegesAgent and Daemon to run without needing permission from the user, settings have to be pushed via configuration profile. You can see an example below:
 
-Icon for macOS Big Sur and later:
+```<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadContent</key>
+			<dict>
+				<key>corp.sap.privileges</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+								<key>RevokePrivilegesAtLogin</key>
+								<true/>
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+			<key>PayloadDescription</key>
+			<string></string>
+			<key>PayloadDisplayName</key>
+			<string>Privileges configuration</string>
+			<key>PayloadEnabled</key>
+			<true/>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.ManagedClient.preferences.36132147-235E-4663-ADA8-2664C67C4DD2</string>
+			<key>PayloadOrganization</key>
+			<string>SAP SE</string>
+			<key>PayloadType</key>
+			<string>com.apple.ManagedClient.preferences</string>
+			<key>PayloadUUID</key>
+			<string>36132147-235E-4663-ADA8-2664C67C4DD2</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>NotificationSettings</key>
+			<array>
+				<dict>
+					<key>AlertType</key>
+					<integer>1</integer>
+					<key>BadgesEnabled</key>
+					<false/>
+					<key>BundleIdentifier</key>
+					<string>corp.sap.privileges.agent</string>
+					<key>NotificationsEnabled</key>
+					<true/>
+					<key>ShowInLockScreen</key>
+					<false/>
+					<key>ShowInNotificationCenter</key>
+					<false/>
+					<key>SoundsEnabled</key>
+					<false/>
+				</dict>
+			</array>
+			<key>PayloadDisplayName</key>
+			<string>Notifications Payload</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.notificationsettings.82F3A882-88ED-4B92-8A03-332A9874FDD0</string>
+			<key>PayloadOrganization</key>
+			<string>SAP SE</string>
+			<key>PayloadType</key>
+			<string>com.apple.notificationsettings</string>
+			<key>PayloadUUID</key>
+			<string>82F3A882-88ED-4B92-8A03-332A9874FDD0</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Service Management Payload</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.servicemanagement.AD895F7A-40F5-454A-B70F-6AA00C3738CF</string>
+			<key>PayloadOrganization</key>
+			<string>SAP SE</string>
+			<key>PayloadType</key>
+			<string>com.apple.servicemanagement</string>
+			<key>PayloadUUID</key>
+			<string>AD895F7A-40F5-454A-B70F-6AA00C3738CF</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>Rules</key>
+			<array>
+				<dict>
+					<key>Comment</key>
+					<string>Approves Privileges and its components</string>
+					<key>RuleType</key>
+					<string>TeamIdentifier</string>
+					<key>RuleValue</key>
+					<string>7R5ZEU67FQ</string>
+				</dict>
+			</array>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string></string>
+	<key>PayloadDisplayName</key>
+	<string>SAP Privileges Settings</string>
+	<key>PayloadEnabled</key>
+	<true/>
+	<key>PayloadIdentifier</key>
+	<string>408756F8-4B31-4296-84BA-6B4B8A73E085</string>
+	<key>PayloadOrganization</key>
+	<string>SAP SE</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>67923C22-5FCA-4F48-A63C-02A160A9F089</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
+```
 
-![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/application_management/readme_images/icon_bk1.png)
 
-The icon is black with a yellow outline and displays an unlocked padlock icon when you are an administrator.
-
-Icon for macOS Catalina and earlier:
-
-![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/application_management/readme_images/icon_bk2_catalina.png)
-
-Icon for macOS Big Sur and later:
-
-![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/application_management/readme_images/icon_bk2.png)
