@@ -242,7 +242,7 @@ value:	a dictionary containing the server information:
 
 Example configuration profiles are available via the links below:
 
-* [Privileges DockToggleTimeout macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/DockToggleTimeout/Example_DockToggleTimeout.mobileconfig)
+* [Privileges ExpirationIntervalMax macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ExpirationIntervalMax.mobileconfig)
 * [Privileges DockToggleMaxTimeout macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/DockToggleMaxTimeout/Example_DockToggleMaxTimeout.mobileconfig)
 * [Privileges EnforcePrivileges macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/EnforcePrivileges/Example_EnforcePrivileges.mobileconfig)
 * [Privileges LimitToGroup macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/LimitToGroup/Example_LimitToGroup.mobileconfig)
