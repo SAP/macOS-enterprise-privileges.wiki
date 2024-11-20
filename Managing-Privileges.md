@@ -171,8 +171,7 @@ value:	a dictionary containing the server information:
 	key:	ServerType
 	value:	a string specifying the type of the logging server
 
-	At the moment "syslog" and "webhook" are the only supported
-	values.
+	At the moment "syslog" and "webhook" are the only supported values.
 
 	key:	ServerAddress
 	value:	a string containing the address of the logging server
