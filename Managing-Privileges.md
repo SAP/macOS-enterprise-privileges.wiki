@@ -262,7 +262,7 @@ The _Privileges_ app icon changes its appearance in the dock (screenshot below) 
 * **LimitToUser**
 
 
-*Note: The `DockToggleTimeout` and `DockToggleMaxTimeout` management keys do not trigger the custom color scheme.*
+*Note: Other management keys do not trigger the icon change.*
 
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/ManagedDockIcons.png)
