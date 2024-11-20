@@ -70,6 +70,14 @@ You can select an application or script that runs after privileges have changed.
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RunAppWhenPrivilegeChange.gif)
 
+### How to use _Privileges_ from the command line
+
+_Privileges_ supports command line use. To use the _PrivilegesCLI_ command line tool, run **PrivilegesCLI**. The following window should appear:
+
+
+![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/CommandLine.png)
+
+
 
 
 
