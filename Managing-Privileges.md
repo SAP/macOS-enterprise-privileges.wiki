@@ -243,7 +243,7 @@ Example configuration profiles are available via the links below:
 
 * [Privileges ExpirationInterval macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ExpirationInterval.mobileconfig)
 * [Privileges ExpirationIntervalMax macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ExpirationIntervalMax.mobileconfig)
-* [Privileges EnforcePrivileges macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/EnforcePrivileges/Example_EnforcePrivileges.mobileconfig)
+* [Privileges EnforcePrivileges macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_EnforcePrivileges.mobileconfig)
 * [Privileges LimitToGroup macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/LimitToGroup/Example_LimitToGroup.mobileconfig)
 * [Privileges LimitToUser macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/LimitToUser/Example_LimitToUser.mobileconfig)
 * [Privileges ReasonRequired macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/ReasonRequired/Example_ReasonRequired.mobileconfig)
