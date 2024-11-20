@@ -14,9 +14,7 @@ key:	ExpirationInterval
 value:	a positive integer
 ```
 
-Set a fixed time interval after which administrator privileges expire and revert to
-standard user rights. A value of 0 disables the timeout and allows the user to request
-permanent administrator privileges.
+Set a fixed time interval after which administrator privileges expire and revert to standard user rights. A value of 0 disables the timeout and allows the user to request permanent administrator privileges.
 
 ---------------------------------------------------------------------------
 ```
@@ -24,14 +22,8 @@ key:	ExpirationIntervalMax
 value:	a positive integer
 ```
 
-Set a maximum time interval for a user to request administrative privileges. This
-generally works the same way as "ExpirationInterval", but allows the user to choose
-any timeout value up to the specified one. So if the admin would set "ExpirationIntervalMax"
-to 20 minutes, the user can choose to set it to a value up to 20 minutes instead of being
-forced to use the 20 minute timeout. For usability reasons, we recommend using
-"ExpirationIntervalMax" instead of "ExpirationInterval". If both "ExpirationIntervalMax"
-and "ExpirationInterval" are set, the value of "ExpirationInterval" takes precedence over
-"ExpirationIntervalMax".
+Set a maximum time interval for a user to request administrative privileges. This generally works the same way as "ExpirationInterval", but allows the user to choose any timeout value up to the specified one. So if the admin would set "ExpirationIntervalMax"
+to 20 minutes, the user can choose to set it to a value up to 20 minutes instead of being forced to use the 20 minute timeout. For usability reasons, we recommend using "ExpirationIntervalMax" instead of "ExpirationInterval". If both "ExpirationIntervalMax" and "ExpirationInterval" are set, the value of "ExpirationInterval" takes precedence over "ExpirationIntervalMax".
 
 ---------------------------------------------------------------------------
 ```
