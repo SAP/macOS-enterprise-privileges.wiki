@@ -9,8 +9,8 @@
 **Here you can find information about all app settings that can be configured via a configuration profile:**
 
 ---------------------------------------------------------------------------
-```key:	ExpirationInterval
-value:	a positive integer```
+`key:	ExpirationInterval
+value:	a positive integer`
 
 Set a fixed time interval after which administrator privileges expire and revert to
 standard user rights. A value of 0 disables the timeout and allows the user to request
