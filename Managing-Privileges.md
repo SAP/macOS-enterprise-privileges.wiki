@@ -84,18 +84,24 @@ By default, Privileges hides open windows to show the desktop and ensure that on
 ---------------------------------------------------------------------------
 ```
 key:	LimitToUser
-value:	a string containing the user's short name or an array of strings containing the user's short names
+value:	a string containing the user's short name or an array of strings 
+        containing the user's short names
 ```
 
 Restricts use of the application to the specified user or list of users. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 
+**Note: Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.**
+
 ---------------------------------------------------------------------------
 ```
 key:	LimitToGroup
-value:	a string containing the name of the group or an array of strings containing the group names
+value:	a string containing the name of the group or an array of strings 
+        containing the group names
 ```
 
 Restricts use of the application to the specified group or list of groups.
+
+**Note: Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.**
 
 ---------------------------------------------------------------------------
 ```
