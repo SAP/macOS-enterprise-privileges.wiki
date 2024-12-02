@@ -142,6 +142,27 @@ A dictionary should contain these keys and values:
 
 If no exact match is found, the default localization is used. If there is no default localization, the en localization is used. If there is no en localization, the dictionary is skipped.
 
+```
+<key>ReasonPresetList</key>
+<array>
+   <dict>
+        <key>de</key>
+        <string>Um Software zu installieren</string>
+        <key>en</key>
+        <string>For installing software</string>
+        <key>es</key>
+        <string>Para la instalación de software</string>
+        <key>it</key>
+        <string>Per l'installazione del software</string>
+        <key>default</key>
+        <string>For installing software</string>
+    </dict>
+    <dict>
+      …
+    </dict>
+</array>
+```
+
 ---------------------------------------------------------------------------
 ```
 key:	ReasonCheckingEnabled
