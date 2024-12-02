@@ -145,6 +145,7 @@ If no exact match is found, the default localization is used. If there is no def
 ```
 <key>ReasonPresetList</key>
 <array>
+
    <dict>
         <key>de</key>
         <string>Um Software zu installieren</string>
@@ -157,9 +158,11 @@ If no exact match is found, the default localization is used. If there is no def
         <key>default</key>
         <string>For installing software</string>
     </dict>
+
     <dict>
       …
     </dict>
+
 </array>
 ```
 
