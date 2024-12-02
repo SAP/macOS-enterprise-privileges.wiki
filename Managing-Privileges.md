@@ -140,7 +140,7 @@ A dictionary should contain these keys and values:
 * a value containing the localized reason string for that language
 * an optional key `default` with a value containing the unlocalized reason string
 
-If no exact match is found, the default localization is used. If there is no default localization, the en localization is used. If there is no en localization, the dictionary is skipped.
+If no exact match is found, the default localization is used. If there is no default localization, the en localization is used. If there is no en localization, the dictionary is skipped. Here's how the general structure should look like:
 
 ```
 <key>ReasonPresetList</key>
