@@ -73,8 +73,7 @@ value:	a boolean
 
 If set to true, the user's administrator privileges are revoked at login.
 
-For those who use fixed admin accounts on their machines: 
-If you want to enable this feature, please make sure you exclude the admin account(s) using the `RevokeAtLoginExcludedUsers` key. Otherwise these accounts become standard user accounts at next log in.
+**For those who use fixed admin accounts on their machines: If you want to enable this feature, please make sure you exclude the admin account(s) using the `RevokeAtLoginExcludedUsers` key. Otherwise these accounts become standard user accounts at next log in.**
 
 ---------------------------------------------------------------------------
 ```
