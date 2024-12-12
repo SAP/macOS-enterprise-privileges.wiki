@@ -17,7 +17,6 @@
 * /Applications/Privileges.app
 * /Library/LaunchAgents/corp.sap.privileges.agent.plist
 * /Library/LaunchDaemons/corp.sap.privileges.daemon.plist
-* /Library/Preferences/corp.sap.PrivilegesDaemon.plist
 * /Library/Scripts/VoiceOver/Privileges\ Time\ Left.scpt
 * /private/etc/paths.d/PrivilegesCLI
 * ~/Library/Containers/corp.sap.privileges.*
