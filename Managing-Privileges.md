@@ -172,7 +172,7 @@ key:	ReasonCheckingEnabled
 value:	a boolean
 ```
 
-If set to true, the text the user enters for a reason is roughly parsedfor valid words. If the text does not contain any valid words, the `Request Privileges` button remains grayed out, even if the minimum number of characters has been entered. The test passes if the text contains any valid words, even if they don't make sense.
+If set to true, the text the user enters for a reason is roughly parsed for valid words. If the text does not contain any valid words, the `Request Privileges` button remains grayed out, even if the minimum number of characters has been entered. The test passes if the text contains any valid words, even if they don't make sense.
 
 This feature is experimental and disabled by default. If you enable it, please check carefully that it works as expected in your environment.
 
