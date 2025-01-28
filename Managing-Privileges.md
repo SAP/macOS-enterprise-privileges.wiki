@@ -27,6 +27,22 @@ to 20 minutes, the user can choose to set it to a value up to 20 minutes instead
 
 ---------------------------------------------------------------------------
 ```
+key:	AllowPrivilegeRenewal
+value:	a boolean
+```
+
+Specifies whether expiring administrator privileges can be renewed. If set to true, the user will receive a notification one minute before administrator privileges expire. The notification includes a `Renew` button that can be used to renew administrator privileges.
+
+---------------------------------------------------------------------------
+```
+key:	RenewalFollowsAuthSetting
+value:	a boolean
+```
+
+If set to true, renewing privileges requires the same kind of authentication as initially requesting administrator privileges.
+
+---------------------------------------------------------------------------
+```
 key:	EnforcePrivileges
 value:	a string containing the value `admin`, `user` or `none`
 ```
@@ -59,6 +75,14 @@ If set, the PrivilegesAgent executes the given application or script and provide
 
 ---------------------------------------------------------------------------
 ```
+key:	PassReasonToExecutable
+value:	a boolean
+```
+
+Specifies whether the reason that the user entered when requesting administrator privileges should be passed to the executable configured with the PostChangeExecutablePath key. This is disabled by default. If enabled, the reason is passed to the executable as $3.
+
+---------------------------------------------------------------------------
+```
 key:	PostChangeActionOnGrantOnly
 value:	a boolean
 ```
@@ -72,6 +96,16 @@ value:	a boolean
 ```
 
 If set to true, the user's administrator privileges are revoked at login.
+
+**For those who use fixed admin accounts on their machines: If you want to enable this feature, please make sure you exclude the admin account(s) using the RevokeAtLoginExcludedUsers key. Otherwise these accounts become standard user accounts at next log in.**
+
+---------------------------------------------------------------------------
+```
+key:	RevokeAtLoginExcludedUsers
+value:	an array of strings containing the short names of the users
+```
+						
+If RevokePrivilegesAtLogin is set to true, the specified users are excluded from privilege revocation at login. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 
 ---------------------------------------------------------------------------
 ```
@@ -191,6 +225,38 @@ value:	a boolean
 ```
 
 If set to true, the `Settings` menu item is no longer displayed in the Dock tile's menu.
+
+---------------------------------------------------------------------------
+```
+key:	HideSettingsFromStatusItem
+value:	a boolean
+```
+
+If set to true, the `Settings` menu item is no longer displayed in the status item's menu.
+
+---------------------------------------------------------------------------
+```
+key:	HideHelpButton
+value:	a boolean
+```
+
+If set to true, the `Help (?)` button is no longer displayed in the app.
+
+---------------------------------------------------------------------------
+```
+key:	HelpButtonCustomURL
+value:	a string containing a http(s) url
+```
+
+If specified, this url is called instead of the Privileges GitHub url if the user clicks the help button. Malformed urls and non-http(s) urls are ignored.
+
+---------------------------------------------------------------------------
+```
+key:	ShowInMenuBar
+value:	a boolean
+```
+
+If set to true, a Privileges status item is displayed in the Menu Bar.
 
 ---------------------------------------------------------------------------
 ```
