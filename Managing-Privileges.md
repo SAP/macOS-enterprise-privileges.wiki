@@ -34,7 +34,7 @@
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
 [RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
 [ShowInMenuBar](#ShowInMenuBar)   
-\
+<br/>
 <a name="ExpirationInterval"/>
 
 ---------------------------------------------------------------------------
@@ -345,17 +345,12 @@ key:	RemoteLogging
 value:	a dictionary containing the server information
 ```
 
-At the moment, the following keys are supported:
+The following keys are supported:
 
 [ServerType](#ServerType)    
 [ServerAddress](#ServerAddress)    
 [WebhookCustomData](#WebhookCustomData)    
 [SyslogOptions](#SyslogOptions)    
-	[ServerPort](#ServerPort)    
-	[UseTLS](#UseTLS)    
-	[LogFacility](#LogFacility)    
-	[LogSeverity](#LogSeverity)    
-	[MaximumMessageSize](#MaximumMessageSize)    
 
 <a name="ServerType"/>
 
@@ -414,54 +409,71 @@ The json then would look like this:
 }
 ```
 
-	key:	SyslogOptions
-	value:	a dictionary containing syslog-specific options:
+<a name="SyslogOptions"/>
 
-		key:	ServerPort
-		value:	a integer specifying the port of the logging server.
+---------------------------------------------------------------------------
+```
+key:	SyslogOptions
+value:	a dictionary containing syslog-specific options
+```
+
+The following keys are supported:
+
+[ServerPort](#ServerPort)    
+[UseTLS](#UseTLS)    
+[LogFacility](#LogFacility)    
+[LogSeverity](#LogSeverity)    
+[MaximumMessageSize](#MaximumMessageSize)    
+
+<a name="ServerPort"/>
+
+---------------------------------------------------------------------------
+```
+key:	ServerPort
+value:	an integer specifying the port of the logging server
+```
+
+If not specified, the port defaults to 514 or to 6514 if TLS is enabled.
+
+<a name="UseTLS"/>
+
+---------------------------------------------------------------------------
+```
+key:	UseTLS
+value:	a boolean
+```
+
+If set to true, TLS is enabled for the connection. Please make sure your clients have a certificate installed that matches Apple's requirements. Please see https://support.apple.com/en-us/103769 for further information.
+
+<a name="LogFacility"/>
+
+---------------------------------------------------------------------------
+```		
+key:	LogFacility
+value:	an integer specifying the syslog facility
+```
+	
+If not specified, facility defaults to 4 (security). Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 for further information.
 		
-		If not specified, the port defaults to 514 or to 6514 if
-		TLS is enabled.
-		
-		
-		key:	UseTLS
-		value:	a boolean
-		
-		If set to true, TLS is enabled for the connection. Please
-		make sure your clients have a certificate installed that
-		matches Apple's requirements.
-		
-		Please see https://support.apple.com/en-us/103769 for
-		further information.
-		
-		
-		key:	LogFacility
-		value:	an integer specifying the syslog facility
-		
-		If not specified, facility defaults to 4 (security).
-		Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 
-		for further information.
-		
-		
-		key:	LogSeverity
-		value:	an integer specifying the syslog severity
-		
-		If not specified, severity defaults to 6 (informational).
-		Please see https://tools.ietf.org/html/rfc5424#section-6.2.1
-		for further information.
-		
-		
-		key:	MaximumMessageSize
-		value:	an integer specifying the maximum size of the 
-				syslog message (header + event message)
-		
-		If not specified, the value defaults to 480 which is the 
-		minimum maximum message size a syslog server must support.
-		If the syslog message is larger than the specified maximum,
-		the message will be truncated at the end.
-		
-		Please see https://tools.ietf.org/html/rfc5424#section-6.1 
-		for further information.
+<a name="LogSeverity"/>
+
+---------------------------------------------------------------------------
+```		
+key:	LogSeverity
+value:	an integer specifying the syslog severity
+```
+	
+If not specified, severity defaults to 6 (informational). Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 for further information.
+
+<a name="MaximumMessageSize"/>
+
+---------------------------------------------------------------------------
+```	
+key:	MaximumMessageSize
+value:	an integer specifying the maximum size of the syslog message (header + event message)
+```
+
+If not specified, the value defaults to 480 which is the minimum maximum message size a syslog server must support. If the syslog message is larger than the specified maximum, the message will be truncated at the end. Please see https://tools.ietf.org/html/rfc5424#section-6.1 for further information.<br/><br/>
 
 ## Sample configuration profiles
 
@@ -475,7 +487,7 @@ Some sample configuration profiles are available via the links below:
 * [Privileges ReasonRequired macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ReasonRequired.mobileconfig)
 * [Privileges RemoteLogging macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_RemoteLogging.mobileconfig)
 * [Privileges RequireAuthentication macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_RequireAuthentication.mobileconfig)
-
+<br/><br/>
 
 ## Dock Icon
 
@@ -485,11 +497,12 @@ The _Privileges_ app icon changes its appearance in the dock (screenshot below) 
 * **LimitToGroup**
 * **LimitToUser**
 
-
-*Note: Other management keys do not trigger the icon change.*
+>[!NOTE]
+>Other management keys do not trigger the icon change.
 
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/ManagedDockIcons.png)
+<br/><br/>
 
 ## Privileges Settings
 
