@@ -82,7 +82,7 @@ If set to true, renewing privileges requires the same kind of authentication as 
 ---------------------------------------------------------------------------
 ```
 key:	EnforcePrivileges
-value:	a string containing the value `admin`, `user` or `none`
+value:	a string containing the value "admin", "user" or "none"
 ```
 
 Enforces specific privileges. The privileges are immediately enforced by the Privileges Dock tile plugin (even if Privileges is not in Dock). If `EnforcePrivileges` is set to `none`, it is no longer possible to change privileges with the Privileges application or any of its bundled applications.
