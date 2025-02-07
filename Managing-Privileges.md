@@ -12,8 +12,28 @@
 [EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
+[HelpButtonCustomURL](#HelpButtonCustomURL)   
+[HideHelpButton](#HideHelpButton)   
+[HideOtherWindows](#HideOtherWindows)   
+[HideSettingsButton](#HideSettingsButton)   
+[HideSettingsFromDockMenu](#HideSettingsFromDockMenu)   
+[HideSettingsFromStatusItem](#HideSettingsFromStatusItem)   
+[LimitToGroup](#LimitToGroup)   
+[LimitToUser](#LimitToUser)   
+[PassReasonToExecutable](#PassReasonToExecutable)   
+[PostChangeActionOnGrantOnly](#PostChangeActionOnGrantOnly)   
+[PostChangeExecutablePath](#PostChangeExecutablePath)   
+[ReasonCheckingEnabled](#ReasonCheckingEnabled)   
+[ReasonMaxLength](#ReasonMaxLength)   
+[ReasonMinLength](#ReasonMinLength)   
+[ReasonPresetList](#ReasonPresetList)   
+[ReasonRequired](#ReasonRequired)   
+[RemoteLogging](#RemoteLogging)   
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
 [RequireAuthentication](#RequireAuthentication)   
+[RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
+[RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
+[ShowInMenuBar](#ShowInMenuBar)   
 \
 <a name="ExpirationInterval"/>
 
@@ -86,6 +106,8 @@ value:	a boolean
 
 Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator privileges. When set to true, the Privileges agent prompts the user for the account password (or Touch ID, if available).
 
+<a name="PostChangeExecutablePath"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	PostChangeExecutablePath
@@ -93,6 +115,8 @@ value:	a string containing the absolute path to an application or script
 ```
 
 If set, the PrivilegesAgent executes the given application or script and provides the current user's user name ($1) and its privileges (`admin` or `user`, $2) as launch arguments. If the application or script does not exist or is not executable, the launch operation fails silently.
+
+<a name="PassReasonToExecutable"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -102,6 +126,8 @@ value:	a boolean
 
 Specifies whether the reason that the user entered when requesting administrator privileges should be passed to the executable configured with the PostChangeExecutablePath key. This is disabled by default. If enabled, the reason is passed to the executable as $3.
 
+<a name="PostChangeActionOnGrantOnly"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	PostChangeActionOnGrantOnly
@@ -109,6 +135,8 @@ value:	a boolean
 ```
 
 If set to true, the application or script, specified in PostChangeExecutablePath, will only be executed if administrator privileges are granted to a user, but not the privileges are revoked.
+
+<a name="RevokePrivilegesAtLogin"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -120,6 +148,8 @@ If set to true, the user's administrator privileges are revoked at login.
 >[!WARNING]
 >For those who use fixed admin accounts on their machines: If you want to enable this feature, please make sure you exclude the admin account(s) using the RevokeAtLoginExcludedUsers key. Otherwise these accounts become standard user accounts at next log in.
 
+<a name="RevokeAtLoginExcludedUsers"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	RevokeAtLoginExcludedUsers
@@ -128,6 +158,8 @@ value:	an array of strings containing the short names of the users
 						
 If RevokePrivilegesAtLogin is set to true, the specified users are excluded from privilege revocation at login. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 
+<a name="HideOtherWindows"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	HideOtherWindows
@@ -135,6 +167,8 @@ value:	a boolean
 ```
 						
 By default, Privileges hides open windows to show the desktop and ensure that only the Privileges window is visible on the screen. Set HideOtherWindows to false to disable this function.
+
+<a name="LimitToUser"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -147,6 +181,8 @@ Restricts use of the application to the specified user or list of users. When us
 >[!NOTE]
 >Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.
 
+<a name="LimitToGroup"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	LimitToGroup
@@ -158,6 +194,8 @@ Restricts use of the application to the specified group or list of groups.
 >[!NOTE]
 >Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.
 
+<a name="ReasonRequired"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	ReasonRequired
@@ -165,6 +203,8 @@ value:	a boolean
 ```
 
 When set to true, the user must provide a reason for requesting administrator privileges. The reason is logged. Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu.
+
+<a name="ReasonMinLength"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -174,6 +214,8 @@ value:	a positive integer below 255
 
 If `ReasonRequired` is set to true, this key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to 10. If a value < 1 is specified or if `ReasonMinLength` is > 254, the value is set to default.
 
+<a name="ReasonMaxLength"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	ReasonMaxLength
@@ -181,6 +223,8 @@ value:	a positive integer <= 250
 ```
 
 If `ReasonRequired` is set to true, this key specifies the maximum number of characters the user can enter as the reason for becoming an admin. If not set, the value defaults to 250. If a value > 250 is specified or if `ReasonMaxLength` is <= `ReasonMinLength`, the value is set to default.
+
+<a name="ReasonPresetList"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -221,6 +265,8 @@ If no exact match is found, the default localization is used. If there is no def
 </array>
 ```
 
+<a name="ReasonCheckingEnabled"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	ReasonCheckingEnabled
@@ -231,6 +277,8 @@ If set to true, the text the user enters for a reason is roughly parsed for vali
 >[!CAUTION]
 >This feature is experimental and disabled by default. If you enable it, please check carefully that it works as expected in your environment.
 
+<a name="HideSettingsButton"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	HideSettingsButton
@@ -238,6 +286,8 @@ value:	a boolean
 ```
 
 If set to true, the `Settings` button is no longer displayed in the app.
+
+<a name="HideSettingsFromDockMenu"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -247,6 +297,8 @@ value:	a boolean
 
 If set to true, the `Settings` menu item is no longer displayed in the Dock tile's menu.
 
+<a name="HideSettingsFromStatusItem"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	HideSettingsFromStatusItem
@@ -254,6 +306,8 @@ value:	a boolean
 ```
 
 If set to true, the `Settings` menu item is no longer displayed in the status item's menu.
+
+<a name="HideHelpButton"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -263,6 +317,8 @@ value:	a boolean
 
 If set to true, the `Help (?)` button is no longer displayed in the app.
 
+<a name="HelpButtonCustomURL"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	HelpButtonCustomURL
@@ -271,6 +327,8 @@ value:	a string containing a http(s) url
 
 If specified, this url is called instead of the Privileges GitHub url if the user clicks the help button. Malformed urls and non-http(s) urls are ignored.
 
+<a name="ShowInMenuBar"/>
+
 ---------------------------------------------------------------------------
 ```
 key:	ShowInMenuBar
@@ -278,6 +336,8 @@ value:	a boolean
 ```
 
 If set to true, a Privileges status item is displayed in the Menu Bar.
+
+<a name="RemoteLogging"/>
 
 ---------------------------------------------------------------------------
 ```
