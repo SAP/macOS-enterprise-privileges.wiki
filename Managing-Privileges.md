@@ -342,52 +342,77 @@ If set to true, a Privileges status item is displayed in the Menu Bar.
 ---------------------------------------------------------------------------
 ```
 key:	RemoteLogging
-value:	a dictionary containing the server information:
+value:	a dictionary containing the server information
 ```
 
-	key:	ServerType
-	value:	a string specifying the type of the logging server
+At the moment, the following keys are supported:
 
-	At the moment `syslog` and `webhook` are the only supported values.
+[ServerType](#ServerType)    
+[ServerAddress](#ServerAddress)    
+[WebhookCustomData](#WebhookCustomData)    
+[SyslogOptions](#SyslogOptions)    
+	[ServerPort](#ServerPort)    
+	[UseTLS](#UseTLS)    
+	[LogFacility](#LogFacility)    
+	[LogSeverity](#LogSeverity)    
+	[MaximumMessageSize](#MaximumMessageSize)    
 
-	key:	ServerAddress
-	value:	a string containing the address of the logging server
+<a name="ServerType"/>
 
-	The server address can be an ip address or host name if a
-	syslog server is configured. For webhooks please provide a
-	http(s) url.
+---------------------------------------------------------------------------
+```
+key:	ServerType
+value:	a string specifying the type of the logging server
+```
 
-	key:    WebhookCustomData
-	value:  a dictionary
-	
-	You may use this dictionary to pass custom data (like the machine name,
-	serial number, Jamf Pro ID, etc.) to the webhook. This data is added to
-	the webhook's json as "custom_data". So for an MDM server that supports
-	variables, the dictionary could look like this:
+At the moment `syslog` and `webhook` are the only supported values.
 
-	<dict>
-		<key>name</key>
-		<string>$COMPUTERNAME</string>
-		<key>serial</key>
-		<string>$SERIALNUMBER</string>
-	</dict>
+<a name="ServerAddress"/>
 
+---------------------------------------------------------------------------
+```
+key:	ServerAddress
+value:	a string containing the address of the logging server
+```
 
-	The json then would look like this:
+The server address can be an ip address or host name if a syslog server is configured. For webhooks please provide a http(s) url.
 
-	{
-	   "admin":true,
-	   "custom_data": {
-		  "name":"Testuser's Mac",
-		  "serial":"XYZ1234567"
-	   },
-	   "event":"corp.sap.privileges.granted",
-	   "expires":"2024-11-28T07:40:59Z",
-	   "machine":"E60E8CCB-32F1-4495-A436-BD1939C2BC32",
-	   "reason":"",
-	   "timestamp":"2024-11-28T07:20:59Z",
-	   "user":"testuser"
-	}
+<a name="WebhookCustomData"/>
+
+---------------------------------------------------------------------------
+```
+key:    WebhookCustomData
+value:  a dictionary
+```
+
+You may use this dictionary to pass custom data (like the machine name, serial number, Jamf Pro ID, etc.) to the webhook. This data is added to the webhook's json as `custom_data`. So for an MDM server that supports variables, the dictionary could look like this:
+
+```
+<dict>
+	 <key>name</key>
+	 <string>$COMPUTERNAME</string>
+	 <key>serial</key>
+	 <string>$SERIALNUMBER</string>
+</dict>
+```
+
+The json then would look like this:
+
+```
+{
+	"admin":true,
+	"custom_data": {
+		"name":"Testuser's Mac",
+		"serial":"XYZ1234567"
+	},
+	"event":"corp.sap.privileges.granted",
+	"expires":"2024-11-28T07:40:59Z",
+	"machine":"E60E8CCB-32F1-4495-A436-BD1939C2BC32",
+	"reason":"",
+	"timestamp":"2024-11-28T07:20:59Z",
+	"user":"testuser"
+}
+```
 
 	key:	SyslogOptions
 	value:	a dictionary containing syslog-specific options:
