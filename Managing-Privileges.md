@@ -9,6 +9,7 @@
  
 [AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
 [AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
+[EnableSmartCardSupport (_BETA_)](#EnableSmartCardSupport)   
 [EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
@@ -106,6 +107,17 @@ value:	a boolean
 
 Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator privileges. When set to true, the Privileges agent prompts the user for the account password (or Touch ID, if available).
 
+<a name="EnableSmartCardSupport"/>
+
+---------------------------------------------------------------------------
+```
+key:	EnableSmartCardSupport
+value:	a boolean
+```
+
+Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services.
+>[!IMPORTANT]
+> This key is available in the current beta version of Privileges 2.2
 <a name="PostChangeExecutablePath"/>
 
 ---------------------------------------------------------------------------
