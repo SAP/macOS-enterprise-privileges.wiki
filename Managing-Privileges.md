@@ -7,13 +7,13 @@
 
 **Here you can find information about all app settings that can be configured via a configuration profile:**
  
+[AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
+[AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
+[EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
-[AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
-[EnforcePrivileges](#EnforcePrivileges)   
 [RequireAuthentication](#RequireAuthentication)   
-[AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
 
 <a name="ExpirationInterval"/>
 
