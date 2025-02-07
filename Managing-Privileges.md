@@ -117,8 +117,8 @@ value:	a boolean
 ```
 
 If set to true, the user's administrator privileges are revoked at login.
-
-**For those who use fixed admin accounts on their machines: If you want to enable this feature, please make sure you exclude the admin account(s) using the RevokeAtLoginExcludedUsers key. Otherwise these accounts become standard user accounts at next log in.**
+>[!CAUTION]
+>For those who use fixed admin accounts on their machines: If you want to enable this feature, please make sure you exclude the admin account(s) using the RevokeAtLoginExcludedUsers key. Otherwise these accounts become standard user accounts at next log in.
 
 ---------------------------------------------------------------------------
 ```
@@ -144,8 +144,8 @@ value:	a string containing the user's short name (deprecated)
 ```
 
 Restricts use of the application to the specified user or list of users. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
-
-**Note: Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.**
+> [!NOTE]
+>Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.
 
 ---------------------------------------------------------------------------
 ```
@@ -155,8 +155,8 @@ value:	a string containing the name of the group (deprecated)
 ```
 
 Restricts use of the application to the specified group or list of groups.
-
-**Note: Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.**
+> [!NOTE]
+>Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.
 
 ---------------------------------------------------------------------------
 ```
