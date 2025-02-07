@@ -14,7 +14,7 @@
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
 [RequireAuthentication](#RequireAuthentication)   
-
+\
 <a name="ExpirationInterval"/>
 
 ---------------------------------------------------------------------------
