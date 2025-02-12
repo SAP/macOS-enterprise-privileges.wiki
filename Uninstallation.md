@@ -1,5 +1,6 @@
 ![PrivilegesBanner](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/github%20banner%20new.png)
 
+<br/>
 
 # Uninstallation
 
