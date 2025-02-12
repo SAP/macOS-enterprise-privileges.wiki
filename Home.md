@@ -1,6 +1,8 @@
 
 ![Privileges Banner](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/github%20banner%20new.png)
 
+<br/>
+
 # Home
 
 Welcome to the _Privileges_ wiki! Please see the links below for assistance with the following topics:
