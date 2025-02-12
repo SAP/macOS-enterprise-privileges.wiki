@@ -1,5 +1,6 @@
 ![Privileges Banner](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/github%20banner%20new.png)
 
+<br/>
 
 # Frequently Asked Questions
 ### Why does the icon for Privileges.app change colors in the Dock?
