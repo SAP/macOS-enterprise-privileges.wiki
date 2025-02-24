@@ -117,8 +117,7 @@ value:	a boolean
 ```
 
 Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services.
->[!IMPORTANT]
-> This key is available in the current beta version of Privileges 2.2
+
 <a name="PostChangeExecutablePath"/>
 
 ---------------------------------------------------------------------------
