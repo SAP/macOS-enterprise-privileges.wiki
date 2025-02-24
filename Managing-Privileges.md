@@ -10,7 +10,7 @@
  
 [AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
 [AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
-[_EnableSmartCardSupport (BETA)_](#EnableSmartCardSupport)   
+[EnableSmartCardSupport](#EnableSmartCardSupport)   
 [EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
