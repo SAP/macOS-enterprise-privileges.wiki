@@ -4,7 +4,7 @@
 <br/>
 
 # Managing Privileges
-## Configuration Profile Keys
+## Configuration profile keys
 
 **Here you can find information about all app settings that can be configured via a configuration profile:**
  
@@ -505,7 +505,7 @@ Some sample configuration profiles are available via the links below:
 * [Privileges RequireAuthentication macOS Configuration Profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_RequireAuthentication.mobileconfig)
 <br/><br/>
 
-## Dock Icon
+## Dock icon
 
 The _Privileges_ app icon changes its appearance in the dock (screenshot below) if the app is managed by a macOS configuration profile that uses one or more of the following management keys:
 
@@ -520,7 +520,7 @@ The _Privileges_ app icon changes its appearance in the dock (screenshot below) 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/ManagedDockIcons.png)
 <br/><br/>
 
-## Privileges Settings
+## Privileges settings
 
 To enable e.g. notifications or allow the PrivilegesAgent and Daemon to run without needing permission from the user, settings have to be pushed via configuration profile. You can see an example below:
 
