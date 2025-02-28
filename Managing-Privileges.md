@@ -487,7 +487,11 @@ value:	an integer specifying the maximum size of the syslog message (header + ev
 
 If not specified, the value defaults to 480 which is the minimum maximum message size a syslog server must support. If the syslog message is larger than the specified maximum, the message will be truncated at the end. Please see https://tools.ietf.org/html/rfc5424#section-6.1 for further information.<br/><br/>
 
-## Sample configuration profiles
+## JSON Schema manifest for Jamf Pro
+
+A [JSON Schema manifest](https://learn.jamf.com/en-US/bundle/technical-paper-json-schema-current/page/Introduction.html) allows you to easily create a configuration for Privileges in your environment. You can download the Privileges 2 manifest here.<br/><br/>
+
+## Sample configuration profil
 
 Some sample configuration profiles are available via the links below:
 
