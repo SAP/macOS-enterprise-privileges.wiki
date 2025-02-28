@@ -224,7 +224,7 @@ key:	ReasonMinLength
 value:	a positive integer below 255
 ```
 
-If `ReasonRequired` is set to true, this key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to 10. If a value < 1 is specified or if `ReasonMinLength` is > 254, the value is set to default.
+If `ReasonRequired` is set to true, this key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to 10. If a value < 1 is specified or if `ReasonMinLength` is > 250, the value is set to default.
 
 <a name="ReasonMaxLength"/>
 
