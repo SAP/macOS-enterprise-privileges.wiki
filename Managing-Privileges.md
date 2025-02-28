@@ -489,7 +489,7 @@ If not specified, the value defaults to 480 which is the minimum maximum message
 
 ## JSON Schema manifest for Jamf Pro
 
-A [JSON Schema manifest](https://learn.jamf.com/en-US/bundle/technical-paper-json-schema-current/page/Introduction.html) allows you to easily create a configuration for Privileges in your environment. You can download the Privileges 2 manifest here.<br/><br/>
+A [JSON Schema manifest](https://learn.jamf.com/en-US/bundle/technical-paper-json-schema-current/page/Introduction.html) allows you to easily create a configuration for Privileges in your environment. You can download the Privileges 2 manifest [here](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/Privileges2_manifest.json).<br/><br/>
 
 ## Sample configuration profil
 
