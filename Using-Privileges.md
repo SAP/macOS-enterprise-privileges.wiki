@@ -79,11 +79,11 @@ If you have selected a time, a countdown will start once administrator rights ha
 
 Enabling this option allows you to renew administrator privileges before they expire. You can either wait for the notification that appears one minute before administrator privileges expire, or you can renew administrator privileges at any time using the Privileges app, the Dock tile, the status item, or PrivilegesCLI as follows:
 
-`Privileges app`: Run the app while you have administrator privileges. If the Revoke Privileges dialog appears, simply hold down the Option key and the Revoke Privileges button will change to Renew Privileges. Press the button while still holding the Option key to renew privileges.
+_Privileges_ app: Run the app while you have administrator privileges. If the Revoke Privileges dialog appears, simply hold down the Option key and the Revoke Privileges button will change to Renew Privileges. Press the button while still holding the Option key to renew privileges.
 
-`Dock Tile` and `Status Item`: Right-click the Dock tile while you have administrator privileges. When the menu appears, hold down the Option key and the menu item Revoke Privileges will change to Renew Privileges. To renew privileges, click the menu item while still holding the Option key.
+_Dock Tile_ and _Status Item_: Right-click the Dock tile while you have administrator privileges. When the menu appears, hold down the Option key and the menu item Revoke Privileges will change to Renew Privileges. To renew privileges, click the menu item while still holding the Option key.
 
-`PrivilegesCLI`: As long as you have administrator privileges, run PrivilegesCLI with the `-a` or `--add` argument, and your privileges will be renewed.
+_PrivilegesCLI_: As long as you have administrator privileges, run PrivilegesCLI with the `-a` or `--add` argument, and your privileges will be renewed.
 
 ### Revoke administrator rights at login
 
@@ -100,7 +100,7 @@ You can select an application or script that runs after privileges have changed.
 
 ## Command line
 
-_Privileges_ supports command line use. To use the _PrivilegesCLI_ command line tool, run **PrivilegesCLI**. The following window should appear:
+_Privileges_ supports command line use. To use the _PrivilegesCLI_ command line tool, run `PrivilegesCLI` from Terminal. The following window should appear:
 
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/CommandLine.png)
