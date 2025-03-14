@@ -39,6 +39,8 @@ If you are a standard user and want admin rights, verify that _Privileges_ is in
 >[!NOTE]
 >You can revert privileges via the app icon in the Dock. Simply right-click the icon and select **Revert Privileges**.
 
+<br/>
+
 ## Privileges Settings
 
 ### Choose time after which privileges expire
@@ -73,7 +75,9 @@ You can select an application or script that runs after privileges have changed.
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RunAppWhenPrivilegeChange.gif)
 
-### How to use _Privileges_ from the command line
+<br/>
+
+## Command line
 
 _Privileges_ supports command line use. To use the _PrivilegesCLI_ command line tool, run **PrivilegesCLI**. The following window should appear:
 
