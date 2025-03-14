@@ -15,9 +15,10 @@ If you are a standard user and want admin rights, verify that _Privileges_ is in
 ![RequestPrivilegesWindow](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RequestPrivilegesWindow.png)
 
 3. Click on **Request Privileges**.
-4. The _Privileges_ dock icon should change to look like an orange padlock. A notification should appear, saying that "administrator privileges were successfully granted". The looged-in account should have admin rights.
+4. The _Privileges_ Dock icon should change to look like an orange padlock. A notification should appear, saying that "Administrator privileges were successfully granted". The looged-in user should now have admin rights.
 
-_Note_: You can also request privileges via the app icon in the dock. Simply right-click the icon and select **Request Privileges**.
+>[!NOTE]
+>You can also request privileges via the app icon in the Dock. Simply right-click the icon and select **Request Privileges**.
 
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/DemoGIFviaDock.gif)
@@ -33,9 +34,10 @@ _Note_: You can also request privileges via the app icon in the dock. Simply rig
 
 
 3. Click on **Revert Privileges**.
-4. The _Privileges_ dock icon should change to look like a green locked padlock. A notification should appear, saying that "administrator privileges were successfully revoked". The logged-in account should have standard rights.
+4. The _Privileges_ Dock icon should change to look like a green locked padlock. A notification should appear, saying that "administrator privileges were successfully revoked". The logged-in account should have standard rights.
 
-_Note_: You can revert privileges via the app icon in the dock. Simply right-click the icon and select **Revert Privileges**.
+>[!NOTE]
+>You can revert privileges via the app icon in the Dock. Simply right-click the icon and select **Revert Privileges**.
 
 ## Privileges Settings
 
