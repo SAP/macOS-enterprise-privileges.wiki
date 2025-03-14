@@ -3,8 +3,6 @@
 
 <br/>
 
-# Home
-
 Welcome to the _Privileges_ wiki! Please see the links below for assistance with the following topics:
 
 <br/>
