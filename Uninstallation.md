@@ -2,8 +2,6 @@
 
 <br/>
 
-# Uninstallation
-
 1. To uninstall _Privileges_, open **Finder**.
 2. Go to **Applications** > **Privileges.app**.
 3. Right-click _Privileges_ and select **Move to Trash**.
