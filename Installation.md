@@ -2,8 +2,6 @@
 
 <br/>
 
-# Installation
-
 1. Download and install the _Privileges_ installer package.
 2. When launching the application you should see the following window:
 
