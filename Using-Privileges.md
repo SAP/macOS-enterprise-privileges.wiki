@@ -41,8 +41,11 @@ If you are a standard user and want admin rights, verify that _Privileges_ is in
 
 <br/>
 
-## Privileges Settings
+## Privileges settings
 
+### General settings
+
+![RequestPrivilegesWindow](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/settings_general.png)
 ### Choose time after which privileges expire
 
 Administrator rights can expire after a certain time. You can choose between the following times after which the rights should expire:
