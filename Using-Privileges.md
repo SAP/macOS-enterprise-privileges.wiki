@@ -3,9 +3,7 @@
 
 <br/>
 
-# Using Privileges
-
-### How to request admin rights
+## How to request admin rights
 
 If you are a standard user and want admin rights, verify that _Privileges_ is installed. Then follow the steps below:
 
@@ -24,7 +22,7 @@ If you are a standard user and want admin rights, verify that _Privileges_ is in
 
 <br/>
 
-### How to revert admin rights
+## How to revert admin rights
 
 1. Launch _Privileges_.
 2. You should see the following window:
@@ -46,11 +44,14 @@ If you are a standard user and want admin rights, verify that _Privileges_ is in
 ### General tab
 
 ![RequestPrivilegesWindow](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/settings_general.png)
-### Hide windows of other applications
+
+**Hide windows of other applications**
 
 By default, _Privileges_ hides the windows of other applications to display the desktop and ensure that only the _Privileges_ window is visible on the screen. You can disable this option in the settings.
 
-### Show in menu bar
+<br/>
+
+**Show in menu bar**
 
 If enabled, a _Privileges_ status item is displayed in the Menu Bar.
 
@@ -59,7 +60,8 @@ If enabled, a _Privileges_ status item is displayed in the Menu Bar.
 ### Privileges tab
 
 ![RequestPrivilegesWindow](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/settings_privileges.png)
-### Choose time after which privileges expire
+
+**Choose time after which privileges expire**
 
 Administrator rights can expire after a certain time. You can choose between the following times after which the rights should expire:
 
@@ -75,7 +77,9 @@ If you have selected a time, a countdown will start once administrator rights ha
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/DockIconCountDown%201.png)
 
-### Allow expiring administrator privileges to be renewed
+<br/>
+
+**Allow expiring administrator privileges to be renewed**
 
 Enabling this option allows you to renew administrator privileges before they expire. You can either wait for the notification that appears one minute before administrator privileges expire, or you can renew administrator privileges at any time using the Privileges app, the Dock tile, the status item, or PrivilegesCLI as follows:
 
@@ -85,14 +89,17 @@ _Dock Tile_ and _Status Item_: Right-click the Dock tile while you have administ
 
 _PrivilegesCLI_: As long as you have administrator privileges, run PrivilegesCLI with the `-a` or `--add` argument, and your privileges will be renewed.
 
-### Revoke administrator rights at login
+<br/>
+
+**Revoke administrator rights at login**
 
 To ensure that you are always a standard user after a restart, _Privileges_ can automatically revoke administrator rights privileges after a restart.
 
-### Run an action after privilege change
+<br/>
+
+**Run an action after privilege change**
 
 You can select an application or script that runs after privileges have changed. Alternatively, you can specify that the application or script should only run after privileges have been granted. See a quick demo below:
-
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RunAppWhenPrivilegeChange.gif)
 
