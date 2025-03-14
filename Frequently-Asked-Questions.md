@@ -2,7 +2,6 @@
 
 <br/>
 
-# Frequently Asked Questions
 ### Why does the icon for Privileges.app change colors in the Dock?
 
 This is by design. The icon is green and displays a locked padlock when you are a standard user. It looks like this:
