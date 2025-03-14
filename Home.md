@@ -13,7 +13,7 @@ Welcome to the _Privileges_ wiki! Please see the links below for assistance with
 
 📚 [Using Privileges](https://github.com/SAP/macOS-enterprise-privileges/wiki/Using-Privileges)
 
-🌐 [Managing Privileges](https://github.com/SAP/macOS-enterprise-privileges/wiki/Managing-Privileges)
+🔒 [Managing Privileges](https://github.com/SAP/macOS-enterprise-privileges/wiki/Managing-Privileges)
 
 🤔 [Frequently Asked Questions](https://github.com/SAP/macOS-enterprise-privileges/wiki/Frequently-Asked-Questions)
 
