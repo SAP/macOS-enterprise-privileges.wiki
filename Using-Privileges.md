@@ -20,9 +20,9 @@ If you are a standard user and want admin rights, verify that _Privileges_ is in
 >[!NOTE]
 >You can also request privileges via the app icon in the Dock. Simply right-click the icon and select **Request Privileges**.
 
-
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/DemoGIFviaDock.gif)
 
+<br/>
 
 ### How to revert admin rights
 
