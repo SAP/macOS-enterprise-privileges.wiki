@@ -3,7 +3,7 @@
 
 <br/>
 
-Welcome to the _Privileges_ wiki! Please see the links below for assistance with the following topics:
+Welcome to the _Privileges_ Wiki! Please use the links below to find help on the following topics:
 
 <br/>
 
