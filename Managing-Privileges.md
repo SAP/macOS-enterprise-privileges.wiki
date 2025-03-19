@@ -86,7 +86,36 @@ key:	RenewalCustomAction
 value:	a dictionary
 ```
 
-Specifies a custom action to notify the user about expiring administrator privileges.
+Specifies a custom action to notify the user about expiring administrator privileges. So you can inform your users using a dialog or whatever you want. You could e.g. just run the following script:
+ 
+``` 
+#!/bin/bash
+
+privilegesPath="/Applications/Privileges.app"
+
+buttonPressed=$(/usr/bin/osascript << EOF
+tell application "System Events"
+try
+activate
+display dialog "Your administrator privileges are about to expire. Do you want to renew them?" with \
+icon (get first file of folder "${privilegesPath%%/}/Contents/Resources" whose name extension is "icns") \
+buttons {"Cancel", "Renew"} default button 2 giving up after 60
+return (button returned of the result)
+end try
+end tell
+EOF
+)
+
+if [[ "$buttonPressed" = "Renew" ]]; then
+   "${privilegesPath%%/}/Contents/MacOS/PrivilegesCLI" -a
+fi
+
+exit 0
+```
+
+to get something like this:
+
+
 
 The following keys are supported:
 
