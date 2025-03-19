@@ -133,7 +133,7 @@ key:	ActionExecutablePath
 value:	a string containing the absolute path to an application or script
 ```
 
-If configured, the default expiration notifications are disabled and the specified executable is launched instead.
+If configured, the default renewal notifications are disabled and the specified executable is launched instead.
 
 <a name="ActionNotificationInterval"/>
 
