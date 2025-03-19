@@ -30,6 +30,7 @@
 [ReasonPresetList](#ReasonPresetList)   
 [ReasonRequired](#ReasonRequired)   
 [RemoteLogging](#RemoteLogging)   
+[RenewalCustomAction (_BETA_)](#RenewalCustomAction)    
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
 [RequireAuthentication](#RequireAuthentication)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
@@ -76,6 +77,44 @@ value:	a boolean
 ```
 
 If set to true, renewing privileges requires the same kind of authentication as initially requesting administrator privileges.
+
+<a name="RenewalCustomAction"/>
+
+---------------------------------------------------------------------------
+```
+key:	RenewalCustomAction
+value:	a dictionary
+```
+
+Specifies a custom action to notify the user about expiring administrator privileges.
+
+The following keys are supported:
+
+[ActionExecutablePath](#ActionExecutablePath)    
+[ActionNotificationInterval](#ActionNotificationInterval)  
+
+>[!NOTE]
+>This key is available in Privileges 2.3.0b1979 or later.
+
+<a name="ActionExecutablePath"/>
+
+---------------------------------------------------------------------------
+```
+key:	ActionExecutablePath
+value:	a string containing the absolute path to an application or script
+```
+
+If configured, the default expiration notifications are disabled and the specified executable is launched instead.
+
+<a name="ActionNotificationInterval"/>
+
+---------------------------------------------------------------------------
+```
+key:	ActionNotificationInterval
+value:	an integer
+```
+
+This optional value can be configured to specify how many minutes before the admin privileges expire the executable should be launched. If not configured, or the configured value is smaller than 1 or bigger than the expiration interval - 1, it defaults to 1 minute. The notification interval is also passed to the executable configured using `ActionExecutablePath` as the $1 argument.
 
 <a name="EnforcePrivileges"/>
 
