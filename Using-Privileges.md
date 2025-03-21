@@ -61,7 +61,7 @@ If enabled, a _Privileges_ status item is displayed in the Menu Bar.
 
 ![RequestPrivilegesWindow](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/settings_privileges.png)
 
-**Choose time after which privileges expire**
+**Choose a time after which privileges expire**
 
 Administrator rights can expire after a certain time. You can choose between the following times after which the rights should expire:
 
