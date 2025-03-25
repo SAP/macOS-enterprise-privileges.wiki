@@ -86,7 +86,7 @@ key:	RenewalCustomAction
 value:	a dictionary
 ```
 
-Specifies a custom action to notify the user about expiring administrator privileges. So you can inform your users using a dialog or whatever you want. You could e.g. just run the following script:
+Specifies a custom action to notify the user about expiring administrator privileges. So you can inform your users using a dialog or whatever you want. You could e.g. just run the following script…
  
 ``` 
 #!/bin/bash
@@ -113,7 +113,7 @@ fi
 exit 0
 ```
 
-to get something like this:
+…to get something like this:
 
 ![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/renewal_custom.png)
 
