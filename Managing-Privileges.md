@@ -513,6 +513,8 @@ value:	an integer specifying the port of the logging server
 ```
 
 If not specified, the port defaults to 514 or to 6514 if TLS is enabled.
+>[!IMPORTANT]
+>Starting with version 2, Privileges no longer supports syslog over UDP. So please make sure your syslog server accepts TCP connections when upgrading to Privileges 2. The old `EnableTCP` configuration key is no longer supported and has no effect.
 
 <a name="UseTLS"/>
 
