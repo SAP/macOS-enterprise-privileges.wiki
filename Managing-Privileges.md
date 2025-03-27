@@ -565,7 +565,7 @@ key:	MessageFormat
 value:	an integer specifying the format of the syslog message
 ```
 
-If not specified, the value defaults to 1, which means non-transparent framing is used. Set this value to 2 if you want to use octet counting. A value of 0 creates an RFC 5424-compliant message, which could be used if the syslog message is to be sent over UDP, although this is no longer supported since Privileges 2. Please see https://tools.ietf.org/html/rfc6587#section-3.4.1 and https://tools.ietf.org/html/rfc5424#section-6.1 for further information.
+If not specified, the value defaults to 1, which describes an RFC 5424 compliant syslog message that uses non-transparent framing. Set this value to 2 if you want to create RFC 5424 compliant syslog messages that use octet counting. Please see https://tools.ietf.org/html/rfc6587#section-3.4.1 and https://tools.ietf.org/html/rfc5424#section-6.1 for further information.
 
 >[!NOTE]
 >This key is available in Privileges 2.3.0b1995 or later.
