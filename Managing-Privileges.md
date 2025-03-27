@@ -426,10 +426,10 @@ value:	a dictionary containing the server information
 
 The following keys are supported:
 
-[ServerType](#ServerType)    
 [ServerAddress](#ServerAddress)    
-[WebhookCustomData](#WebhookCustomData)    
+[ServerType](#ServerType)    
 [SyslogOptions](#SyslogOptions)    
+[WebhookCustomData](#WebhookCustomData)    
 
 <a name="ServerType"/>
 
@@ -498,12 +498,12 @@ value:	a dictionary containing syslog-specific options
 
 The following keys are supported:
 
-[ServerPort](#ServerPort)    
-[UseTLS](#UseTLS)    
 [LogFacility](#LogFacility)    
 [LogSeverity](#LogSeverity)    
 [MaximumMessageSize](#MaximumMessageSize)    
 [MessageFormat _(BETA)_](#MessageFormat)    
+[ServerPort](#ServerPort)    
+[UseTLS](#UseTLS)    
 
 <a name="ServerPort"/>
 
