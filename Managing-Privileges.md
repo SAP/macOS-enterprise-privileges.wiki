@@ -30,7 +30,7 @@
 [ReasonPresetList](#ReasonPresetList)   
 [ReasonRequired](#ReasonRequired)   
 [RemoteLogging](#RemoteLogging)   
-[RenewalCustomAction (_BETA_)](#RenewalCustomAction)    
+[RenewalCustomAction _(BETA)_](#RenewalCustomAction)    
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
 [RequireAuthentication](#RequireAuthentication)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
@@ -503,6 +503,7 @@ The following keys are supported:
 [LogFacility](#LogFacility)    
 [LogSeverity](#LogSeverity)    
 [MaximumMessageSize](#MaximumMessageSize)    
+[MessageFormat _(BETA)_](#MessageFormat)    
 
 <a name="ServerPort"/>
 
@@ -554,7 +555,22 @@ key:	MaximumMessageSize
 value:	an integer specifying the maximum size of the syslog message (header + event message)
 ```
 
-If not specified, the value defaults to 480 which is the minimum maximum message size a syslog server must support. If the syslog message is larger than the specified maximum, the message will be truncated at the end. Please see https://tools.ietf.org/html/rfc5424#section-6.1 for further information.<br/><br/>
+If not specified, the value defaults to 480 which is the minimum maximum message size a syslog server must support. If the syslog message is larger than the specified maximum, the message will be truncated at the end. Please see https://tools.ietf.org/html/rfc5424#section-6.1 for further information.
+
+<a name="MessageFormat"/>
+
+---------------------------------------------------------------------------
+```	
+key:	MessageFormat
+value:	an integer specifying the format of the syslog message
+```
+
+If not specified, the value defaults to 1, which means non-transparent framing is used. Set this value to 2 if you want to use octet counting. A value of 0 creates an RFC 5424-compliant message, which could be used if the syslog message is to be sent over UDP, although this is no longer supported since Privileges 2. Please see https://tools.ietf.org/html/rfc6587#section-3.4.1 and https://tools.ietf.org/html/rfc5424#section-6.1 for further information.
+
+>[!NOTE]
+>This key is available in Privileges 2.3.0b1995 or later.
+
+<br/>
 
 ## JSON Schema manifest for Jamf Pro
 
