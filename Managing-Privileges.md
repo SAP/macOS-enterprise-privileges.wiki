@@ -581,7 +581,7 @@ value:	a dictionary containing structured data elements
 
 Each SD element contains an SD id (which is the name of the element in the form of a string) and SD parameters. SD parameters are defined in a dictionary. The values of this dictionary must be of type string. Keys must be US-ASCII. Spaces and some special characters are not allowed. Please see https://datatracker.ietf.org/doc/html/rfc5424#section-6.3 for further information.
 
-Here is an example of what a configuration might look like in general:
+The following example shows a dictionary with two structured data elements:
 
 ```
 <key>StructuredData</key>
