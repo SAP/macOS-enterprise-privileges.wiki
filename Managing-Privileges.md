@@ -463,10 +463,10 @@ You may use this dictionary to pass custom data (like the machine name, serial n
 
 ```
 <dict>
-	 <key>name</key>
-	 <string>$COMPUTERNAME</string>
-	 <key>serial</key>
-	 <string>$SERIALNUMBER</string>
+   <key>name</key>
+    <string>$COMPUTERNAME</string>
+    <key>serial</key>
+    <string>$SERIALNUMBER</string>
 </dict>
 ```
 
@@ -580,6 +580,31 @@ value:	a dictionary containing structured data elements
 ```
 
 Each SD element contains an SD id (which is the name of the element in the form of a string) and SD parameters. SD parameters are defined in a dictionary. The values of this dictionary must be of type string. Keys must be US-ASCII. Spaces and some special characters are not allowed. Please see https://datatracker.ietf.org/doc/html/rfc5424#section-6.3 for further information.
+
+Here is an example of what a configuration might look like in general:
+
+```
+<key>StructuredData</key>
+<dict>
+
+    <key>exampleSDID@32473</key>
+    <dict>
+        <key>iut</key>
+        <string>3</string>
+        <key>eventSource</key>
+        <string>Application</string>
+        <key>eventID</key>
+        <string>1011</string>
+    </dict>
+
+    <key>examplePriority@32473</key>
+    <dict>
+        <key>class</key>
+        <string>high</string>
+    </dict>
+
+</dict>
+```
 
 >[!NOTE]
 >This key is available in Privileges 2.3.0b1999 or later.
