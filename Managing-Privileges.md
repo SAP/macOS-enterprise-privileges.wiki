@@ -503,6 +503,7 @@ The following keys are supported:
 [MaximumMessageSize](#MaximumMessageSize)    
 [MessageFormat _(BETA)_](#MessageFormat)    
 [ServerPort](#ServerPort)    
+[StructuredData](#StructuredData)    
 [UseTLS](#UseTLS)    
 
 <a name="ServerPort"/>
@@ -569,6 +570,19 @@ If not specified, the value defaults to 1, which describes an RFC 5424 compliant
 
 >[!NOTE]
 >This key is available in Privileges 2.3.0b1995 or later.
+
+<a name="StructuredData"/>
+
+---------------------------------------------------------------------------
+```	
+key:	StructuredData
+value:	a dictionary containing structured data elements
+```
+
+Each SD element contains an SD id (which is the name of the element in the form of a string) and SD parameters. SD parameters are defined in a dictionary. The values of this dictionary must be of type string. Keys must be US-ASCII. Spaces and some special characters are not allowed. Please see https://datatracker.ietf.org/doc/html/rfc5424#section-6.3 for further information.
+
+>[!NOTE]
+>This key is available in Privileges 2.3.0b1999 or later.
 
 <br/>
 
