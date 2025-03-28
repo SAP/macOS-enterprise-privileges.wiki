@@ -503,7 +503,7 @@ The following keys are supported:
 [MaximumMessageSize](#MaximumMessageSize)    
 [MessageFormat _(BETA)_](#MessageFormat)    
 [ServerPort](#ServerPort)    
-[StructuredData](#StructuredData)    
+[StructuredData _(BETA)_](#StructuredData)    
 [UseTLS](#UseTLS)    
 
 <a name="ServerPort"/>
