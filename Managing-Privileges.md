@@ -449,7 +449,7 @@ key:	ServerAddress
 value:	a string containing the address of the logging server
 ```
 
-The server address can be an ip address or host name if a syslog server is configured. For webhooks please provide a http(s) url.
+The server address can be an ip address or a fully-qualified domain name (FQDN) if a syslog server is configured. For webhooks please provide a http(s) url.
 
 <a name="WebhookCustomData"/>
 
