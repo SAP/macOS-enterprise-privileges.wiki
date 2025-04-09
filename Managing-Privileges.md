@@ -617,6 +617,11 @@ A [JSON Schema manifest](https://learn.jamf.com/en-US/bundle/technical-paper-jso
 
 You can download the Privileges 2 manifest [here](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/Privileges2_manifest.json).<br/><br/>
 
+>[!NOTE]
+>Starting with version 2.3 of Privileges, we provide a more dynamic manifest to help you create better configurations for Privileges. Configurations created with this manifest include a `_manifestSelectedType` key that is required for the manifest to work and can be ignored. The key has no effect on the Privileges configuration.
+
+<br/>
+
 ## Sample configuration profiles
 
 Some sample configuration profiles are available via the links below:
