@@ -613,7 +613,7 @@ The following example shows a dictionary with two structured data elements:
 
 ## JSON Schema manifest for Jamf Pro
 
-A [JSON Schema manifest](https://learn.jamf.com/en-US/bundle/technical-paper-json-schema-current/page/Introduction.html) allows you to easily create a Privileges configuration for your environment. Unfortunately, Jamf Pro currently only supports JSON Schema Draft 4 and is therefore relatively limited. We have an open feature request with Jamf asking them to support Draft 7 or newer, as this would give us much more power to create more convenient and intelligent manifests.
+A [JSON Schema manifest](https://learn.jamf.com/en-US/bundle/technical-paper-json-schema-current/page/Introduction.html) allows you to easily create a Privileges configuration for your environment. Unfortunately, Jamf Pro currently only supports JSON Schema Draft 4 and is therefore quite limited. It also turned out that the implementation in Jamf Pro is buggy in some places and therefore some things don't work as they should. We have some open feature requests and bugs with Jamf and hope that Jamf will eventually work on them so that we can create a more convenient and intelligent manifest for you.
 
 You can download the Privileges 2 manifest [here](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/Privileges2_manifest.json).<br/><br/>
 
