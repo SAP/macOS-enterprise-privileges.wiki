@@ -37,6 +37,7 @@
 [RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
 [ShowInMenuBar](#ShowInMenuBar)   
 <br/>
+<a href="#ExpirationInterval" id="ExpirationInterval"/>
 <a name="ExpirationInterval"/>
 
 ---------------------------------------------------------------------------
