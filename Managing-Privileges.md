@@ -30,7 +30,7 @@
 [ReasonPresetList](#ReasonPresetList)   
 [ReasonRequired](#ReasonRequired)   
 [RemoteLogging](#RemoteLogging)   
-[RenewalCustomAction _(BETA)_](#RenewalCustomAction)    
+[RenewalCustomAction](#RenewalCustomAction)    
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
 [RequireAuthentication](#RequireAuthentication)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
@@ -121,9 +121,6 @@ The following keys are supported:
 
 [ActionExecutablePath](#ActionExecutablePath)    
 [ActionNotificationInterval](#ActionNotificationInterval)  
-
->[!NOTE]
->This key is available in Privileges 2.3.0b1979 or later.
 
 <a name="ActionExecutablePath"/>
 
@@ -501,9 +498,9 @@ The following keys are supported:
 [LogFacility](#LogFacility)    
 [LogSeverity](#LogSeverity)    
 [MaximumMessageSize](#MaximumMessageSize)    
-[MessageFormat _(BETA)_](#MessageFormat)    
+[MessageFormat](#MessageFormat)    
 [ServerPort](#ServerPort)    
-[StructuredData _(BETA)_](#StructuredData)    
+[StructuredData](#StructuredData)    
 [UseTLS](#UseTLS)    
 
 <a name="ServerPort"/>
@@ -568,9 +565,6 @@ value:	an integer specifying the format of the syslog message
 
 If not specified, the value defaults to 1, which describes an RFC 5424 compliant syslog message that uses non-transparent framing. Set this value to 2 if you want to create RFC 5424 compliant syslog messages that use octet counting. Please see https://tools.ietf.org/html/rfc6587#section-3.4.1 and https://tools.ietf.org/html/rfc5424#section-6 for further information.
 
->[!NOTE]
->This key is available in Privileges 2.3.0b1995 or later.
-
 <a name="StructuredData"/>
 
 ---------------------------------------------------------------------------
@@ -605,9 +599,6 @@ The following example shows a dictionary with two structured data elements:
 
 </dict>
 ```
-
->[!NOTE]
->This key is available in Privileges 2.3.0b1999 or later.
 
 <br/>
 
