@@ -11,7 +11,7 @@
 
 
 
-**The following files must be deleted to completely uninstall _Privileges_**:
+**The following files and folders must be deleted to completely uninstall _Privileges_**:
 
 ```
 /Applications/Privileges.app
