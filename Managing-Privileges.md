@@ -278,7 +278,7 @@ key:	ReasonRequired
 value:	a boolean
 ```
 
-When set to true, the user must provide a reason for requesting administrator privileges. The reason is logged. Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu or status item.
+When set to true, the user must provide a reason for requesting administrator privileges. The reason is logged. Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu or the status item menu.
 
 <a name="ReasonMinLength"/>
 
