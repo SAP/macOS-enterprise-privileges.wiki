@@ -59,6 +59,19 @@ value:	a positive integer
 Set a maximum time interval for a user to request administrator privileges. This generally works the same way as `ExpirationInterval`, but allows the user to choose any timeout value up to the specified one. So if the admin would set `ExpirationIntervalMax`
 to 20 minutes, the user can choose to set it to a value up to 20 minutes instead of being forced to use the 20 minute timeout. For usability reasons, we recommend using `ExpirationIntervalMax` instead of `ExpirationInterval`. If both `ExpirationIntervalMax` and `ExpirationInterval` are set, the value of `ExpirationInterval` takes precedence over `ExpirationIntervalMax`.
 
+<a name="MaxIntervalInitial"/>
+
+---------------------------------------------------------------------------
+```
+key:	MaxIntervalInitial
+value:	a positive integer
+```
+
+Sets the initial time interval if `ExpirationIntervalMax` has been configured. If not set and the user never selected an expiration interval, the initial expiration interval is set to 20 minutes. If you want to define an expiration interval that is less than the maximum expiration interval, use this option to define it. As mentioned earlier, this option has no effect if a user has already selected an expiration interval.
+
+>[!NOTE]
+>This key is supported in Privileges 2.4.0b2043 or newer.
+
 <a name="AllowPrivilegeRenewal"/>
 
 ---------------------------------------------------------------------------
