@@ -21,6 +21,7 @@
 [HideSettingsFromStatusItem](#HideSettingsFromStatusItem)   
 [LimitToGroup](#LimitToGroup)   
 [LimitToUser](#LimitToUser)   
+[MaxIntervalInitial _(BETA)_](#MaxIntervalInitial)   
 [PassReasonToExecutable](#PassReasonToExecutable)   
 [PostChangeActionOnGrantOnly](#PostChangeActionOnGrantOnly)   
 [PostChangeExecutablePath](#PostChangeExecutablePath)   
@@ -423,6 +424,8 @@ value:	a dictionary containing the server information
 
 The following keys are supported:
 
+[QueuedEventsMax _(BETA)_](#QueuedEventsMax)    
+[QueueUnsentEvents _(BETA)_](#QueueUnsentEvents)    
 [ServerAddress](#ServerAddress)    
 [ServerType](#ServerType)    
 [SyslogOptions](#SyslogOptions)    
