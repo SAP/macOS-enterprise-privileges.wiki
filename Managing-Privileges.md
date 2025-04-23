@@ -459,7 +459,7 @@ When set to true, syslog and webhook events that could not be sent are queued. W
 - If, due to configuration changes, webhook and syslog events are mixed in the event queue, only the events that match the currently configured logging type are resent. Events of a different logging type are discarded.
 - We make sure that the events are sent in the correct order. So the current event will be sent after the queued events.
 - Webhook events have a new `delayed` key, that is set to `true` for queued events. This makes it relatively easy for the receiver to identify these events.
-- Events that still could not be sent are returned to the event queue. If the number of unsent events is greater than `QueuedEventsMax`, the oldest events are discarded. Setting `QueuedEventsMax` to `0` means that an unlimited number of events will be queued (not recommended).
+- Events that still could not be sent are returned to the event queue. If the number of unsent events is greater than `QueuedEventsMax`, the oldest events are discarded. Setting `QueuedEventsMax` to 0 means that an unlimited number of events will be queued (not recommended).
 
 >[!NOTE]
 >This key is supported in Privileges 2.4.0b2043 or newer.
