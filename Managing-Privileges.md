@@ -452,13 +452,13 @@ key:	QueueUnsentEvents
 value:	a boolean
 ```
 
-When set to true, syslog and webhook events that could not be sent are queued. When a user changes privileges, _PrivilegesAgent_ attempts to resend these events. For webhook events, these resent events have the `delayed` key set to true. The maximum number of queued events can be set using the `QueuedEventsMax` key. If not set, a maximum of 20 events will be queued. Event queueing works as follows:
+When set to true, syslog and webhook events that could not be sent are queued. When a user changes privileges, _PrivilegesAgent_ attempts to resend these events. The maximum number of queued events can be set using the `QueuedEventsMax` key. If not set, a maximum of 20 events will be queued. Event queueing works as follows:
 
 - If an event (syslog or webhook) cannot be sent, it will be stored locally in `/Library/Application Support/Privileges/QueuedEvents.plist`.
 - The next time any user changes their admin rights via Privileges, an attempt will be made to resend the queued events.
 - If, due to configuration changes, webhook and syslog events are mixed in the event queue, only the events that match the currently configured logging type are resent. Events of a different logging type are discarded.
 - We make sure that the events are sent in the correct order. So the current event will be sent after the queued events.
-- Webhook events have a new `delayed` key, that is set to `true` for queued events. This makes it relatively easy for the receiver to identify these events.
+- The `delayed` key of a webhook event is set to `true` for queued events. This makes it relatively easy for the receiver to identify these events.
 - Events that still could not be sent are returned to the event queue. If the number of unsent events is greater than `QueuedEventsMax`, the oldest events are discarded. Setting `QueuedEventsMax` to 0 means that an unlimited number of events will be queued (not recommended).
 
 >[!NOTE]
