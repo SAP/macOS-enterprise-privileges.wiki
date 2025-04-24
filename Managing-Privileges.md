@@ -525,6 +525,7 @@ The json then would look like this:
       "name":"Testuser's Mac",
       "serial":"XYZ1234567"
    },
+   "delayed":false,
    "event":"corp.sap.privileges.granted",
    "expires":"2024-11-28T07:40:59Z",
    "machine":"E60E8CCB-32F1-4495-A436-BD1939C2BC32",
