@@ -184,7 +184,7 @@ key:	AllowCLIBiometricAuthentication
 value:	a boolean
 ```
 
-Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator privileges. When set to true, the Privileges agent prompts the user for the account password (or Touch ID, if available).
+Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator privileges. When set to true, the Privileges agent prompts the user for the account password (or Touch ID, if available). To make this option work, you must enable the `RequireAuthentication` option.
 
 <a name="EnableSmartCardSupport"/>
 
@@ -194,7 +194,7 @@ key:	EnableSmartCardSupport
 value:	a boolean
 ```
 
-Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services.
+Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services. To make this option work, you must enable the `RequireAuthentication` option.
 
 <a name="PostChangeExecutablePath"/>
 
