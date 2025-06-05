@@ -34,6 +34,7 @@
 [RenewalCustomAction](#RenewalCustomAction)    
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
 [RequireAuthentication](#RequireAuthentication)   
+[RequireBiometricAuthentication _(BETA)_](#RequireBiometricAuthentication)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
 [RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
 [ShowInMenuBar](#ShowInMenuBar)   
@@ -185,6 +186,19 @@ value:	a boolean
 ```
 
 Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator privileges. When set to true, the Privileges agent prompts the user for the account password (or Touch ID, if available). To make this option work, you must enable the `RequireAuthentication` option.
+
+<a name="RequireBiometricAuthentication"/>
+
+---------------------------------------------------------------------------
+```
+key:	RequireBiometricAuthentication
+value:	a boolean
+```
+
+Specifies whether biometric authentication is required to obtain administrator privileges. If set to true, the `PrivilegesAgent` prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
+
+>[!NOTE]
+>This key is supported in Privileges 2.4.0b2051 or newer.
 
 <a name="EnableSmartCardSupport"/>
 
