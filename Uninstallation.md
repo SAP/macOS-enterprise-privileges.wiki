@@ -2,8 +2,10 @@
 
 <br/>
 
-1. To uninstall _Privileges_, open **Finder**.
-2. Go to **Applications**.
+You can uninstall _Privileges_ either by using our [uninstall script for _Privileges 2_](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/Privileges2_Uninstall.sh) or by following these steps:
+
+1. Go to **Finder**.
+2. Open the **Applications** folder.
 3. Right-click _Privileges_ and select **Move to Trash**.
 
 
