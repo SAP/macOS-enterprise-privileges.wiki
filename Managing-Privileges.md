@@ -21,7 +21,7 @@
 [HideSettingsFromStatusItem](#HideSettingsFromStatusItem)   
 [LimitToGroup](#LimitToGroup)   
 [LimitToUser](#LimitToUser)   
-[MaxIntervalInitial _(BETA)_](#MaxIntervalInitial)   
+[MaxIntervalInitial(#MaxIntervalInitial)   
 [PassReasonToExecutable](#PassReasonToExecutable)   
 [PostChangeActionOnGrantOnly](#PostChangeActionOnGrantOnly)   
 [PostChangeExecutablePath](#PostChangeExecutablePath)   
@@ -34,7 +34,7 @@
 [RenewalCustomAction](#RenewalCustomAction)    
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
 [RequireAuthentication](#RequireAuthentication)   
-[RequireBiometricAuthentication _(BETA)_](#RequireBiometricAuthentication)   
+[RequireBiometricAuthentication(#RequireBiometricAuthentication)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
 [RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
 [ShowInMenuBar](#ShowInMenuBar)   
@@ -69,9 +69,6 @@ value:	a positive integer
 ```
 
 Sets the initial time interval if `ExpirationIntervalMax` has been configured. If not set and the user never selected an expiration interval, the initial expiration interval is set to 20 minutes. If you want to define an expiration interval that is less than the maximum expiration interval, use this option to define it. As mentioned earlier, this option has no effect if a user has already selected an expiration interval.
-
->[!NOTE]
->This key is supported in Privileges 2.4.0b2043 or newer.
 
 <a name="AllowPrivilegeRenewal"/>
 
@@ -196,9 +193,6 @@ value:	a boolean
 ```
 
 Specifies whether biometric authentication is required to obtain administrator privileges. If set to true, the `PrivilegesAgent` prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
-
->[!NOTE]
->This key is supported in Privileges 2.4.0b2051 or newer.
 
 <a name="EnableSmartCardSupport"/>
 
