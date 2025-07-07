@@ -182,7 +182,7 @@ key:	AllowCLIBiometricAuthentication
 value:	a boolean
 ```
 
-Specifies whether to allow biometric authentication in the PrivilegesCLI to obtain administrator privileges. When set to true, the Privileges agent prompts the user for the account password (or Touch ID, if available). To make this option work, you must enable the `RequireAuthentication` option.
+Specifies whether to allow biometric authentication in the _PrivilegesCLI_ to obtain administrator privileges. When set to true, the _PrivilegesAgent_ prompts the user for the account password (or Touch ID, if available). To make this option work, you must enable the `RequireAuthentication` option.
 
 <a name="RequireBiometricAuthentication"/>
 
@@ -192,7 +192,7 @@ key:	RequireBiometricAuthentication
 value:	a boolean
 ```
 
-Specifies whether biometric authentication is required to obtain administrator privileges. If set to true, the `PrivilegesAgent` prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
+Specifies whether biometric authentication is required to obtain administrator privileges. If set to true, the _PrivilegesAgent_ prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
 
 <a name="EnableSmartCardSupport"/>
 
@@ -212,7 +212,7 @@ key:	PostChangeExecutablePath
 value:	a string containing the absolute path to an application or script
 ```
 
-If set, the PrivilegesAgent executes the given application or script and provides the current user's user name ($1) and its privileges (`admin` or `user`, $2) as launch arguments. If the application or script does not exist or is not executable, the launch operation fails silently.
+If set, the _PrivilegesAgent_ executes the given application or script and provides the current user's user name ($1) and its privileges (`admin` or `user`, $2) as launch arguments. If the application or script does not exist or is not executable, the launch operation fails silently.
 
 <a name="PassReasonToExecutable"/>
 
@@ -254,7 +254,7 @@ key:	RevokeAtLoginExcludedUsers
 value:	an array of strings containing the short names of the users
 ```
 						
-If RevokePrivilegesAtLogin is set to true, the specified users are excluded from privilege revocation at login. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
+If `RevokePrivilegesAtLogin` is set to true, the specified users are excluded from privilege revocation at login. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 
 <a name="HideOtherWindows"/>
 
@@ -264,7 +264,7 @@ key:	HideOtherWindows
 value:	a boolean
 ```
 						
-By default, Privileges hides open windows to show the desktop and ensure that only the Privileges window is visible on the screen. Set HideOtherWindows to false to disable this function.
+By default, _Privileges_ hides open windows to show the desktop and ensure that only the _Privileges_ window is visible on the screen. Set HideOtherWindows to false to disable this function.
 
 <a name="LimitToUser"/>
 
@@ -277,7 +277,7 @@ value:	a string containing the user's short name (deprecated)
 
 Restricts use of the application to the specified user or list of users. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 >[!NOTE]
->Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.
+>Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of _Privileges_.
 
 <a name="LimitToGroup"/>
 
@@ -290,7 +290,7 @@ value:	a string containing the name of the group (deprecated)
 
 Restricts use of the application to the specified group or list of groups.
 >[!NOTE]
->Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of Privileges.
+>Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of _Privileges_.
 
 <a name="ReasonRequired"/>
 
@@ -300,7 +300,7 @@ key:	ReasonRequired
 value:	a boolean
 ```
 
-When set to true, the user must provide a reason for requesting administrator privileges. The reason is logged. Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu or the status item menu.
+When set to true, the user must provide a reason for requesting administrator privileges. The reason is logged. Note that once this option is enabled, privileges cannot be changed from the _Privileges_ Dock tile menu or the status item menu.
 
 <a name="ReasonMinLength"/>
 
@@ -330,7 +330,7 @@ key:	ReasonPresetList
 value:	an array of dictionaries
 ```
 
-If `ReasonRequired` is set to true, this key allows to pre-define a list of possible reasons (for becoming an admin) the user can choose from. If set, an additional pop-up menu will appear in the dialog box. This only works for the GUI version of Privileges.
+If `ReasonRequired` is set to true, this key allows to pre-define a list of possible reasons (for becoming an admin) the user can choose from. If set, an additional pop-up menu will appear in the dialog box. This only works for the GUI version of _Privileges_.
 
 A dictionary should contain these keys and values:
 * a key containing the locale identifier for each language (for example, en or zh)
@@ -423,7 +423,7 @@ key:	HelpButtonCustomURL
 value:	a string containing a http(s) url
 ```
 
-If specified, this url is called instead of the Privileges GitHub url if the user clicks the help button. Malformed urls and non-http(s) urls are ignored.
+If specified, this url is called instead of the _Privileges_ GitHub url if the user clicks the help button. Malformed urls and non-http(s) urls are ignored.
 
 <a name="ShowInMenuBar"/>
 
@@ -433,7 +433,7 @@ key:	ShowInMenuBar
 value:	a boolean
 ```
 
-If set to true, a Privileges status item is displayed in the Menu Bar.
+If set to true, a _Privileges_ status item is displayed in the Menu Bar.
 
 <a name="RemoteLogging"/>
 
@@ -463,14 +463,11 @@ value:	a boolean
 When set to true, syslog and webhook events that could not be sent are queued. When a user changes privileges, _PrivilegesAgent_ attempts to resend these events. The maximum number of queued events can be set using the `QueuedEventsMax` key. If not set, a maximum of 20 events will be queued. Event queueing works as follows:
 
 - If an event (syslog or webhook) cannot be sent, it will be stored locally in `/Library/Application Support/Privileges/QueuedEvents.plist`.
-- The next time any user changes their admin rights via Privileges, an attempt will be made to resend the queued events.
+- The next time any user changes their admin rights via _Privileges_, an attempt will be made to resend the queued events.
 - If, due to configuration changes, webhook and syslog events are mixed in the event queue, only the events that match the currently configured logging type are resent. Events of a different logging type are discarded.
 - We make sure that the events are sent in the correct order. So the current event will be sent after the queued events.
 - The `delayed` key of a webhook event is set to `true` for queued events. This makes it relatively easy for the receiver to identify these events.
 - Events that still could not be sent are returned to the event queue. If the number of unsent events is greater than `QueuedEventsMax`, the oldest events are discarded. Setting `QueuedEventsMax` to 0 means that an unlimited number of events will be queued (not recommended).
-
->[!NOTE]
->This key is supported in Privileges 2.4.0b2043 or newer.
 
 <a name="QueuedEventsMax"/>
 
@@ -481,9 +478,6 @@ value:	a positive integer
 ```
 
 Specifies the maximum number of queued events. If not set, a maximum of 20 events will be queued. If set to 0, an unlimited number of events will be queued.
-
->[!NOTE]
->This key is supported in Privileges 2.4.0b2043 or newer.
 
 <a name="ServerType"/>
 
@@ -571,7 +565,7 @@ value:	an integer specifying the port of the logging server
 
 If not specified, the port defaults to 514 or to 6514 if TLS is enabled.
 >[!IMPORTANT]
->Starting with version 2, Privileges no longer supports syslog over UDP. So please make sure your syslog server accepts TCP connections when upgrading to Privileges 2. The old `EnableTCP` configuration key is no longer supported and has no effect.
+>Starting with version 2, _Privileges_ no longer supports syslog over UDP. So please make sure your syslog server accepts TCP connections when upgrading to _Privileges 2_. The old `EnableTCP` configuration key is no longer supported and has no effect.
 
 <a name="UseTLS"/>
 
@@ -662,10 +656,10 @@ The following example shows a dictionary with two structured data elements:
 
 ## JSON Schema manifest for Jamf Pro
 
-A [JSON Schema manifest](https://learn.jamf.com/en-US/bundle/technical-paper-json-schema-current/page/Introduction.html) allows you to easily create a Privileges configuration for your environment. You can download the Privileges 2 manifest [here](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/Privileges2_manifest.json).<br/><br/>
+A [JSON Schema manifest](https://learn.jamf.com/en-US/bundle/technical-paper-json-schema-current/page/Introduction.html) allows you to easily create a _Privileges_ configuration for your environment. You can download the _Privileges 2_ manifest [here](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/Privileges2_manifest.json).<br/><br/>
 
 >[!NOTE]
->Starting with version 2.3 of Privileges, we provide a more dynamic manifest to help you create better configurations for Privileges. Configurations created with this manifest include a `_manifestSelectedType` key that is required for the manifest to work and can be ignored. The key has no effect on the Privileges configuration.
+>Starting with version 2.3 of _Privileges_, we provide a more dynamic manifest to help you create better configurations for _Privileges_. Configurations created with this manifest include a `_manifestSelectedType` key that is required for the manifest to work and can be ignored. The key has no effect on the Privileges configuration.
 
 >[!CAUTION]
 >Unfortunately, it turned out that the JSON Schema implementation in Jamf Pro is buggy in some places, so some things don't work as they should. For example, property validation does not work properly in complex manifests, custom error messages are not displayed, and the `unique` keyword cannot be used because it throws an error. We have some open feature requests and bugs with Jamf and hope that they will eventually work on them so that we can create a more convenient and intelligent manifest for you.
@@ -703,7 +697,7 @@ The _Privileges_ app icon changes its appearance in the dock (screenshot below) 
 
 ## Privileges settings
 
-To enable e.g. notifications or allow the PrivilegesAgent and Daemon to run without needing permission from the user, settings have to be pushed via configuration profile. You can see an example below:
+To enable e.g. notifications or allow the _PrivilegesAgent_ and _PrivilegesDaemon_ to run without needing permission from the user, settings have to be pushed via configuration profile. You can see an example below:
 
 ```<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
