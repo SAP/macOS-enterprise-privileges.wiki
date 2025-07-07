@@ -222,7 +222,7 @@ key:	PassReasonToExecutable
 value:	a boolean
 ```
 
-Specifies whether the reason that the user entered when requesting administrator privileges should be passed to the executable configured with the PostChangeExecutablePath key. This is disabled by default. If enabled, the reason is passed to the executable as $3.
+Specifies whether the reason that the user entered when requesting administrator privileges should be passed to the executable configured with the `PostChangeExecutablePath` key. This is disabled by default. If enabled, the reason is passed to the executable as $3.
 
 <a name="PostChangeActionOnGrantOnly"/>
 
@@ -232,7 +232,7 @@ key:	PostChangeActionOnGrantOnly
 value:	a boolean
 ```
 
-If set to true, the application or script, specified in PostChangeExecutablePath, will only be executed if administrator privileges are granted to a user, but not the privileges are revoked.
+If set to true, the application or script, specified in `PostChangeExecutablePath`, will only be executed if administrator privileges are granted to a user, but not the privileges are revoked.
 
 <a name="RevokePrivilegesAtLogin"/>
 
@@ -244,7 +244,7 @@ value:	a boolean
 
 If set to true, the user's administrator privileges are revoked at login.
 >[!WARNING]
->For those who use fixed admin accounts on their machines: If you want to enable this feature, please make sure you exclude the admin account(s) using the RevokeAtLoginExcludedUsers key. Otherwise these accounts become standard user accounts at next log in.
+>For those who use fixed admin accounts on their machines: If you want to enable this feature, please make sure you exclude the admin account(s) using the `RevokeAtLoginExcludedUsers` key. Otherwise these accounts become standard user accounts at next log in.
 
 <a name="RevokeAtLoginExcludedUsers"/>
 
@@ -264,7 +264,7 @@ key:	HideOtherWindows
 value:	a boolean
 ```
 						
-By default, _Privileges_ hides open windows to show the desktop and ensure that only the _Privileges_ window is visible on the screen. Set HideOtherWindows to false to disable this function.
+By default, _Privileges_ hides open windows to show the desktop and ensure that only the _Privileges_ window is visible on the screen. Set `HideOtherWindows` to false to disable this function.
 
 <a name="LimitToUser"/>
 
