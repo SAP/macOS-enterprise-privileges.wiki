@@ -172,7 +172,7 @@ key:	RequireAuthentication
 value:	a boolean
 ```
 
-Specifies whether authentication is required to obtain administrator privileges. If set to true, the user is prompted for the account password (or Touch ID, if available). Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu unless AllowCLIBiometricAuthentication is also enabled.
+Specifies whether authentication is required to obtain administrator privileges. If set to true, the user is prompted for the account password (or Touch ID, if available). Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu unless `AllowCLIBiometricAuthentication` is also enabled.
 
 <a name="AllowCLIBiometricAuthentication"/>
 
