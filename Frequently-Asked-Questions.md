@@ -24,7 +24,7 @@ The icon is orange and displays an unlocked padlock icon when you are an adminis
 
 
 ### By default, is there a time limit on the admin rights granted by _Privileges_?
-Yes. By default, administrator privileges are granted for 20 minutes (if not configured otherwise). However, if necessary, you can configure Privileges not to remove administrator privileges by setting the expiration interval to “Never” in the app's settings.
+Yes. By default, administrator privileges are granted for 20 minutes (if not configured otherwise). However, if necessary, you can configure _Privileges_ not to remove administrator privileges by setting the expiration interval to `Never` in the app's settings.
 
 ### How do I access logs for _Privileges_?
 _Privileges_ uses the system log for logging. To see all logs for _Privileges_ in the _Console_ app, you can filter
