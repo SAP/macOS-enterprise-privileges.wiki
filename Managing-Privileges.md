@@ -38,6 +38,7 @@
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
 [RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
 [ShowInMenuBar](#ShowInMenuBar)   
+[ShowRemainingTimeInMenuBar _(BETA)_](#ShowRemainingTimeInMenuBar)   
 <br/>
 <a name="ExpirationInterval"/>
 
@@ -78,7 +79,7 @@ key:	AllowPrivilegeRenewal
 value:	a boolean
 ```
 
-Specifies whether expiring administrator privileges can be renewed. If set to true, the user will receive a notification one minute before administrator privileges expire. The notification includes a `Renew` button that can be used to renew administrator privileges.
+Specifies whether expiring administrator privileges can be renewed. When set to true, the user will receive a notification one minute before administrator privileges expire. The notification includes a `Renew` button that can be used to renew administrator privileges.
 
 <a name="RenewalFollowsAuthSetting"/>
 
@@ -88,7 +89,7 @@ key:	RenewalFollowsAuthSetting
 value:	a boolean
 ```
 
-If set to true, renewing privileges requires the same kind of authentication as initially requesting administrator privileges.
+When set to true, renewing privileges requires the same kind of authentication as initially requesting administrator privileges.
 
 <a name="RenewalCustomAction"/>
 
@@ -172,7 +173,7 @@ key:	RequireAuthentication
 value:	a boolean
 ```
 
-Specifies whether authentication is required to obtain administrator privileges. If set to true, the user is prompted for the account password (or Touch ID, if available). Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu unless `AllowCLIBiometricAuthentication` is also enabled.
+Specifies whether authentication is required to obtain administrator privileges. When set to true, the user is prompted for the account password (or Touch ID, if available). Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu unless `AllowCLIBiometricAuthentication` is also enabled.
 
 <a name="AllowCLIBiometricAuthentication"/>
 
@@ -192,7 +193,7 @@ key:	RequireBiometricAuthentication
 value:	a boolean
 ```
 
-Specifies whether biometric authentication is required to obtain administrator privileges. If set to true, the _PrivilegesAgent_ prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
+Specifies whether biometric authentication is required to obtain administrator privileges. When set to true, the _PrivilegesAgent_ prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
 
 <a name="EnableSmartCardSupport"/>
 
@@ -212,7 +213,7 @@ key:	PostChangeExecutablePath
 value:	a string containing the absolute path to an application or script
 ```
 
-If set, the _PrivilegesAgent_ executes the given application or script and provides the current user's user name ($1) and its privileges (`admin` or `user`, $2) as launch arguments. If the application or script does not exist or is not executable, the launch operation fails silently.
+When set, the _PrivilegesAgent_ executes the given application or script and provides the current user's user name ($1) and its privileges (`admin` or `user`, $2) as launch arguments. If the application or script does not exist or is not executable, the launch operation fails silently.
 
 <a name="PassReasonToExecutable"/>
 
@@ -232,7 +233,7 @@ key:	PostChangeActionOnGrantOnly
 value:	a boolean
 ```
 
-If set to true, the application or script, specified in `PostChangeExecutablePath`, will only be executed if administrator privileges are granted to a user, but not the privileges are revoked.
+When set to true, the application or script, specified in `PostChangeExecutablePath`, will only be executed if administrator privileges are granted to a user, but not the privileges are revoked.
 
 <a name="RevokePrivilegesAtLogin"/>
 
@@ -242,7 +243,7 @@ key:	RevokePrivilegesAtLogin
 value:	a boolean
 ```
 
-If set to true, the user's administrator privileges are revoked at login.
+When set to true, the user's administrator privileges are revoked at login.
 >[!WARNING]
 >For those who use fixed admin accounts on their machines: If you want to enable this feature, please make sure you exclude the admin account(s) using the `RevokeAtLoginExcludedUsers` key. Otherwise these accounts become standard user accounts at next log in.
 
@@ -330,7 +331,7 @@ key:	ReasonPresetList
 value:	an array of dictionaries
 ```
 
-If `ReasonRequired` is set to true, this key allows to pre-define a list of possible reasons (for becoming an admin) the user can choose from. If set, an additional pop-up menu will appear in the dialog box. This only works for the GUI version of _Privileges_.
+If `ReasonRequired` is set to true, this key allows to pre-define a list of possible reasons (for becoming an admin) the user can choose from. When set, an additional pop-up menu will appear in the dialog box. This only works for the GUI version of _Privileges_.
 
 A dictionary should contain these keys and values:
 * a key containing the locale identifier for each language (for example, en or zh)
@@ -371,7 +372,7 @@ key:	ReasonCheckingEnabled
 value:	a boolean
 ```
 
-If set to true, the text the user enters for a reason is roughly parsed for valid words. If the text does not contain any valid words, the `Request Privileges` button remains grayed out, even if the minimum number of characters has been entered. The test passes if the text contains any valid words, even if they don't make sense.
+When set to true, the text the user enters for a reason is roughly parsed for valid words. If the text does not contain any valid words, the `Request Privileges` button remains grayed out, even if the minimum number of characters has been entered. The test passes if the text contains any valid words, even if they don't make sense.
 >[!CAUTION]
 >This feature is experimental and disabled by default. If you enable it, please check carefully that it works as expected in your environment.
 
@@ -383,7 +384,7 @@ key:	HideSettingsButton
 value:	a boolean
 ```
 
-If set to true, the `Settings` button is no longer displayed in the app.
+When set to true, the `Settings` button is no longer displayed in the app.
 
 <a name="HideSettingsFromDockMenu"/>
 
@@ -393,7 +394,7 @@ key:	HideSettingsFromDockMenu
 value:	a boolean
 ```
 
-If set to true, the `Settings` menu item is no longer displayed in the Dock tile's menu.
+When set to true, the `Settings` menu item is no longer displayed in the Dock tile's menu.
 
 <a name="HideSettingsFromStatusItem"/>
 
@@ -403,7 +404,7 @@ key:	HideSettingsFromStatusItem
 value:	a boolean
 ```
 
-If set to true, the `Settings` menu item is no longer displayed in the status item's menu.
+When set to true, the `Settings` menu item is no longer displayed in the status item's menu.
 
 <a name="HideHelpButton"/>
 
@@ -413,7 +414,7 @@ key:	HideHelpButton
 value:	a boolean
 ```
 
-If set to true, the `Help (?)` button is no longer displayed in the app.
+When set to true, the `Help (?)` button is no longer displayed in the app.
 
 <a name="HelpButtonCustomURL"/>
 
@@ -433,7 +434,23 @@ key:	ShowInMenuBar
 value:	a boolean
 ```
 
-If set to true, a _Privileges_ status item is displayed in the Menu Bar.
+When set to true, a _Privileges_ status item is displayed in the Menu Bar.
+
+<a name="ShowRemainingTimeInMenuBar"/>
+
+---------------------------------------------------------------------------
+```
+key:	ShowRemainingTimeInMenuBar
+value:	a boolean
+```
+
+When set to true, a timer displaying the remaining admin time is shown in the _Privileges_ status item.
+
+>[!IMPORTANT]
+>We recommend leaving the timer disabled for efficiency reasons.
+
+>[!NOTE]
+>This setting is available in Privileges 2.4.1b2067 and newer.
 
 <a name="RemoteLogging"/>
 
@@ -477,7 +494,7 @@ key:	QueuedEventsMax
 value:	a positive integer
 ```
 
-Specifies the maximum number of queued events. If not set, a maximum of 20 events will be queued. If set to 0, an unlimited number of events will be queued.
+Specifies the maximum number of queued events. If not set, a maximum of 20 events will be queued. When set to 0, an unlimited number of events will be queued.
 
 <a name="ServerType"/>
 
@@ -575,7 +592,7 @@ key:	UseTLS
 value:	a boolean
 ```
 
-If set to true, TLS is enabled for the connection. Please make sure your clients have a certificate installed that matches Apple's requirements. Please see https://support.apple.com/en-us/103769 for further information.
+When set to true, TLS is enabled for the connection. Please make sure your clients have a certificate installed that matches Apple's requirements. Please see https://support.apple.com/en-us/103769 for further information.
 
 <a name="LogFacility"/>
 
