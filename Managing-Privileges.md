@@ -462,8 +462,8 @@ value:	a dictionary containing the server information
 
 The following keys are supported:
 
-[QueuedEventsMax _(BETA)_](#QueuedEventsMax)    
-[QueueUnsentEvents _(BETA)_](#QueueUnsentEvents)    
+[QueuedEventsMax](#QueuedEventsMax)    
+[QueueUnsentEvents](#QueueUnsentEvents)    
 [ServerAddress](#ServerAddress)    
 [ServerType](#ServerType)    
 [SyslogOptions](#SyslogOptions)    
