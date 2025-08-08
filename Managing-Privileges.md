@@ -50,7 +50,7 @@ key:	ExpirationInterval
 value:	a positive integer
 ```
 
-Set a fixed time interval after which administrator privileges expire and revert to standard user rights. A value of 0 disables the timeout and allows the user to request permanent administrator privileges.
+Set a fixed time interval after which administrator privileges expire and revert to standard user rights. A value of `0` disables the timeout and allows the user to request permanent administrator privileges.
 
 <a name="ExpirationIntervalMax"/>
 
