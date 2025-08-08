@@ -81,7 +81,7 @@ key:	AllowPrivilegeRenewal
 value:	a boolean
 ```
 
-Specifies whether expiring administrator privileges can be renewed. When set to true, the user will receive a notification one minute before administrator privileges expire. The notification includes a `Renew` button that can be used to renew administrator privileges.
+Specifies whether expiring administrator privileges can be renewed. When set to `true`, the user will receive a notification one minute before administrator privileges expire. The notification includes a `Renew` button that can be used to renew administrator privileges.
 
 <a name="RenewalFollowsAuthSetting"/>
 
@@ -91,7 +91,7 @@ key:	RenewalFollowsAuthSetting
 value:	a boolean
 ```
 
-When set to true, renewing privileges requires the same kind of authentication as initially requesting administrator privileges.
+When set to `true`, renewing privileges requires the same kind of authentication as initially requesting administrator privileges.
 
 <a name="RenewalCustomAction"/>
 
@@ -175,7 +175,7 @@ key:	RequireAuthentication
 value:	a boolean
 ```
 
-Specifies whether authentication is required to obtain administrator privileges. When set to true, the user is prompted for the account password (or Touch ID, if available). Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu unless `AllowCLIBiometricAuthentication` is also enabled.
+Specifies whether authentication is required to obtain administrator privileges. When set to `true`, the user is prompted for the account password (or Touch ID, if available). Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu unless `AllowCLIBiometricAuthentication` is also enabled.
 
 <a name="AllowCLIBiometricAuthentication"/>
 
@@ -185,7 +185,7 @@ key:	AllowCLIBiometricAuthentication
 value:	a boolean
 ```
 
-Specifies whether to allow biometric authentication in the _PrivilegesCLI_ to obtain administrator privileges. When set to true, the _PrivilegesAgent_ prompts the user for the account password (or Touch ID, if available). To make this option work, you must enable the `RequireAuthentication` option.
+Specifies whether to allow biometric authentication in the _PrivilegesCLI_ to obtain administrator privileges. When set to `true`, the _PrivilegesAgent_ prompts the user for the account password (or Touch ID, if available). To make this option work, you must enable the `RequireAuthentication` option.
 
 <a name="RequireBiometricAuthentication"/>
 
@@ -195,7 +195,7 @@ key:	RequireBiometricAuthentication
 value:	a boolean
 ```
 
-Specifies whether biometric authentication is required to obtain administrator privileges. When set to true, the _PrivilegesAgent_ prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
+Specifies whether biometric authentication is required to obtain administrator privileges. When set to `true`, the _PrivilegesAgent_ prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
 
 <a name="EnableSmartCardSupport"/>
 
@@ -235,7 +235,7 @@ key:	PostChangeActionOnGrantOnly
 value:	a boolean
 ```
 
-When set to true, the application or script, specified in `PostChangeExecutablePath`, will only be executed if administrator privileges are granted to a user, but not the privileges are revoked.
+When set to `true`, the application or script, specified in `PostChangeExecutablePath`, will only be executed if administrator privileges are granted to a user, but not the privileges are revoked.
 
 <a name="RevokePrivilegesAtLogin"/>
 
@@ -245,7 +245,7 @@ key:	RevokePrivilegesAtLogin
 value:	a boolean
 ```
 
-When set to true, the user's administrator privileges are revoked at login.
+When set to `true`, the user's administrator privileges are revoked at login.
 >[!WARNING]
 >For those who use fixed admin accounts on their machines: If you want to enable this feature, please make sure you exclude the admin account(s) using the `RevokeAtLoginExcludedUsers` key. Otherwise these accounts become standard user accounts at next log in.
 
@@ -257,7 +257,7 @@ key:	RevokeAtLoginExcludedUsers
 value:	an array of strings containing the short names of the users
 ```
 						
-If `RevokePrivilegesAtLogin` is set to true, the specified users are excluded from privilege revocation at login. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
+If `RevokePrivilegesAtLogin` is set to `true`, the specified users are excluded from privilege revocation at login. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 
 <a name="RevokePrivilegesAfterSystemTimeChange"/>
 
@@ -267,7 +267,7 @@ key:	RevokePrivilegesAfterSystemTimeChange
 value:	a boolean
 ```
 						
-When set to true, the user's administrator privileges are revoked if the system time did change. Enable this feature to prevent users from extending their admin time by adjusting the time on their Mac.
+When set to `true`, the user's administrator privileges are revoked if the system time did change. Enable this feature to prevent users from extending their admin time by adjusting the time on their Mac.
 
 >[!IMPORTANT]
 >We recommend keeping this feature disabled because users with admin rights can extend or retain their admin rights in various other ways. Therefore, this feature offers no protection against users misusing their admin rights.
@@ -283,7 +283,7 @@ key:	HideOtherWindows
 value:	a boolean
 ```
 						
-By default, _Privileges_ hides open windows to show the desktop and ensure that only the _Privileges_ window is visible on the screen. Set `HideOtherWindows` to false to disable this function.
+By default, _Privileges_ hides open windows to show the desktop and ensure that only the _Privileges_ window is visible on the screen. Set `HideOtherWindows` to `false` to disable this function.
 
 <a name="LimitToUser"/>
 
@@ -319,7 +319,7 @@ key:	ReasonRequired
 value:	a boolean
 ```
 
-When set to true, the user must provide a reason for requesting administrator privileges. The reason is logged. Note that once this option is enabled, privileges cannot be changed from the _Privileges_ Dock tile menu or the status item menu.
+When set to `true`, the user must provide a reason for requesting administrator privileges. The reason is logged. Note that once this option is enabled, privileges cannot be changed from the _Privileges_ Dock tile menu or the status item menu.
 
 <a name="ReasonMinLength"/>
 
@@ -329,7 +329,7 @@ key:	ReasonMinLength
 value:	a positive integer below 255
 ```
 
-If `ReasonRequired` is set to true, this key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to 10. If a value < 1 is specified or if `ReasonMinLength` is > 250, the value is set to default.
+If `ReasonRequired` is set to `true`, this key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to `10`. If a value < 1 is specified or if `ReasonMinLength` is > 250, the value is set to default.
 
 <a name="ReasonMaxLength"/>
 
@@ -339,7 +339,7 @@ key:	ReasonMaxLength
 value:	a positive integer <= 250
 ```
 
-If `ReasonRequired` is set to true, this key specifies the maximum number of characters the user can enter as the reason for becoming an admin. If not set, the value defaults to 250. If a value > 250 is specified or if `ReasonMaxLength` is <= `ReasonMinLength`, the value is set to default.
+If `ReasonRequired` is set to `true`, this key specifies the maximum number of characters the user can enter as the reason for becoming an admin. If not set, the value defaults to `250`. If a value > 250 is specified or if `ReasonMaxLength` is <= `ReasonMinLength`, the value is set to default.
 
 <a name="ReasonPresetList"/>
 
@@ -349,7 +349,7 @@ key:	ReasonPresetList
 value:	an array of dictionaries
 ```
 
-If `ReasonRequired` is set to true, this key allows to pre-define a list of possible reasons (for becoming an admin) the user can choose from. When set, an additional pop-up menu will appear in the dialog box. This only works for the GUI version of _Privileges_.
+If `ReasonRequired` is set to `true`, this key allows to pre-define a list of possible reasons (for becoming an admin) the user can choose from. When set, an additional pop-up menu will appear in the dialog box. This only works for the GUI version of _Privileges_.
 
 A dictionary should contain these keys and values:
 * a key containing the locale identifier for each language (for example, en or zh)
@@ -390,7 +390,7 @@ key:	ReasonCheckingEnabled
 value:	a boolean
 ```
 
-When set to true, the text the user enters for a reason is roughly parsed for valid words. If the text does not contain any valid words, the `Request Privileges` button remains grayed out, even if the minimum number of characters has been entered. The test passes if the text contains any valid words, even if they don't make sense.
+When set to `true`, the text the user enters for a reason is roughly parsed for valid words. If the text does not contain any valid words, the `Request Privileges` button remains grayed out, even if the minimum number of characters has been entered. The test passes if the text contains any valid words, even if they don't make sense.
 >[!CAUTION]
 >This feature is experimental and disabled by default. If you enable it, please check carefully that it works as expected in your environment.
 
@@ -402,7 +402,7 @@ key:	HideSettingsButton
 value:	a boolean
 ```
 
-When set to true, the `Settings` button is no longer displayed in the app.
+When set to `true`, the `Settings` button is no longer displayed in the app.
 
 <a name="HideSettingsFromDockMenu"/>
 
@@ -412,7 +412,7 @@ key:	HideSettingsFromDockMenu
 value:	a boolean
 ```
 
-When set to true, the `Settings` menu item is no longer displayed in the Dock tile's menu.
+When set to `true`, the `Settings` menu item is no longer displayed in the Dock tile's menu.
 
 <a name="HideSettingsFromStatusItem"/>
 
@@ -422,7 +422,7 @@ key:	HideSettingsFromStatusItem
 value:	a boolean
 ```
 
-When set to true, the `Settings` menu item is no longer displayed in the status item's menu.
+When set to `true`, the `Settings` menu item is no longer displayed in the status item's menu.
 
 <a name="HideHelpButton"/>
 
@@ -432,7 +432,7 @@ key:	HideHelpButton
 value:	a boolean
 ```
 
-When set to true, the `Help (?)` button is no longer displayed in the app.
+When set to `true`, the `Help (?)` button is no longer displayed in the app.
 
 <a name="HelpButtonCustomURL"/>
 
@@ -452,7 +452,7 @@ key:	ShowInMenuBar
 value:	a boolean
 ```
 
-When set to true, a _Privileges_ status item is displayed in the Menu Bar.
+When set to `true`, a _Privileges_ status item is displayed in the Menu Bar.
 
 <a name="ShowRemainingTimeInMenuBar"/>
 
@@ -462,7 +462,7 @@ key:	ShowRemainingTimeInMenuBar
 value:	a boolean
 ```
 
-When set to true, a timer displaying the remaining admin time is shown in the _Privileges_ status item.
+When set to `true`, a timer displaying the remaining admin time is shown in the _Privileges_ status item.
 
 >[!IMPORTANT]
 >We recommend leaving the timer disabled for efficiency reasons.
@@ -478,7 +478,7 @@ key:	ForceUpdatePrebootVolume
 value:	a boolean
 ```
 
-When set to true, the _PrivilegesDaemon_ runs the command `/usr/sbin/diskutil apfs updatePreboot /` whenever a user's privileges change. You should normally never have to enable this function because the preboot volume is updated automatically after a while. However, we implemented this feature because it seems to be needed in some environments.
+When set to `true`, the _PrivilegesDaemon_ runs the command `/usr/sbin/diskutil apfs updatePreboot /` whenever a user's privileges change. You should normally never have to enable this function because the preboot volume is updated automatically after a while. However, we implemented this feature because it seems to be needed in some environments.
 
 >[!IMPORTANT]
 >Please only enable this function if you know precisely why you are doing so.
@@ -511,14 +511,14 @@ key:	QueueUnsentEvents
 value:	a boolean
 ```
 
-When set to true, syslog and webhook events that could not be sent are queued. When a user changes privileges, _PrivilegesAgent_ attempts to resend these events. The maximum number of queued events can be set using the `QueuedEventsMax` key. If not set, a maximum of 20 events will be queued. Event queueing works as follows:
+When set to `true`, syslog and webhook events that could not be sent are queued. When a user changes privileges, _PrivilegesAgent_ attempts to resend these events. The maximum number of queued events can be set using the `QueuedEventsMax` key. If not set, a maximum of 20 events will be queued. Event queueing works as follows:
 
 - If an event (syslog or webhook) cannot be sent, it will be stored locally in `/Library/Application Support/Privileges/QueuedEvents.plist`.
 - The next time any user changes their admin rights via _Privileges_, an attempt will be made to resend the queued events.
 - If, due to configuration changes, webhook and syslog events are mixed in the event queue, only the events that match the currently configured logging type are resent. Events of a different logging type are discarded.
 - We make sure that the events are sent in the correct order. So the current event will be sent after the queued events.
 - The `delayed` key of a webhook event is set to `true` for queued events. This makes it relatively easy for the receiver to identify these events.
-- Events that still could not be sent are returned to the event queue. If the number of unsent events is greater than `QueuedEventsMax`, the oldest events are discarded. Setting `QueuedEventsMax` to 0 means that an unlimited number of events will be queued (not recommended).
+- Events that still could not be sent are returned to the event queue. If the number of unsent events is greater than `QueuedEventsMax`, the oldest events are discarded. Setting `QueuedEventsMax` to `0` means that an unlimited number of events will be queued (not recommended).
 
 <a name="QueuedEventsMax"/>
 
@@ -528,7 +528,7 @@ key:	QueuedEventsMax
 value:	a positive integer
 ```
 
-Specifies the maximum number of queued events. If not set, a maximum of 20 events will be queued. When set to 0, an unlimited number of events will be queued.
+Specifies the maximum number of queued events. If not set, a maximum of 20 events will be queued. When set to `0`, an unlimited number of events will be queued.
 
 <a name="ServerType"/>
 
@@ -614,7 +614,7 @@ key:	ServerPort
 value:	an integer specifying the port of the logging server
 ```
 
-If not specified, the port defaults to 514 or to 6514 if TLS is enabled.
+If not specified, the port defaults to `514` or to `6514` if TLS is enabled.
 >[!IMPORTANT]
 >Starting with version 2, _Privileges_ no longer supports syslog over UDP. So please make sure your syslog server accepts TCP connections when upgrading to _Privileges 2_. The old `EnableTCP` configuration key is no longer supported and has no effect.
 
@@ -626,7 +626,7 @@ key:	UseTLS
 value:	a boolean
 ```
 
-When set to true, TLS is enabled for the connection. Please make sure your clients have a certificate installed that matches Apple's requirements. Please see https://support.apple.com/en-us/103769 for further information.
+When set to `true`, TLS is enabled for the connection. Please make sure your clients have a certificate installed that matches Apple's requirements. Please see https://support.apple.com/en-us/103769 for further information.
 
 <a name="LogFacility"/>
 
@@ -636,7 +636,7 @@ key:	LogFacility
 value:	an integer specifying the syslog facility
 ```
 	
-If not specified, facility defaults to 4 (security). Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 for further information.
+If not specified, facility defaults to `4` (security). Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 for further information.
 		
 <a name="LogSeverity"/>
 
@@ -646,7 +646,7 @@ key:	LogSeverity
 value:	an integer specifying the syslog severity
 ```
 	
-If not specified, severity defaults to 6 (informational). Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 for further information.
+If not specified, severity defaults to `6` (informational). Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 for further information.
 
 <a name="MaximumMessageSize"/>
 
@@ -656,7 +656,7 @@ key:	MaximumMessageSize
 value:	an integer specifying the maximum size of the syslog message (header + event message)
 ```
 
-If not specified, the value defaults to 480 which is the minimum maximum message size a syslog server must support. If the syslog message is larger than the specified maximum, the message will be truncated at the end. Please see https://tools.ietf.org/html/rfc5424#section-6.1 for further information.
+If not specified, the value defaults to `480` which is the minimum maximum message size a syslog server must support. If the syslog message is larger than the specified maximum, the message will be truncated at the end. Please see https://tools.ietf.org/html/rfc5424#section-6.1 for further information.
 
 <a name="MessageFormat"/>
 
@@ -666,7 +666,7 @@ key:	MessageFormat
 value:	an integer specifying the format of the syslog message
 ```
 
-If not specified, the value defaults to 1, which describes an RFC 5424 compliant syslog message that uses non-transparent framing. Set this value to 2 if you want to create RFC 5424 compliant syslog messages that use octet counting. Please see https://tools.ietf.org/html/rfc6587#section-3.4.1 and https://tools.ietf.org/html/rfc5424#section-6 for further information.
+If not specified, the value defaults to `1`, which describes an RFC 5424 compliant syslog message that uses non-transparent framing. Set this value to `2` if you want to create RFC 5424 compliant syslog messages that use octet counting. Please see https://tools.ietf.org/html/rfc6587#section-3.4.1 and https://tools.ietf.org/html/rfc5424#section-6 for further information.
 
 <a name="StructuredData"/>
 
