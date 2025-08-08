@@ -37,6 +37,7 @@
 [RequireAuthentication](#RequireAuthentication)   
 [RequireBiometricAuthentication](#RequireBiometricAuthentication)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
+[RevokePrivilegesAfterSystemTimeChange _(BETA)_](#RevokePrivilegesAfterSystemTimeChange)   
 [RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
 [ShowInMenuBar](#ShowInMenuBar)   
 [ShowRemainingTimeInMenuBar _(BETA)_](#ShowRemainingTimeInMenuBar)   
@@ -257,6 +258,22 @@ value:	an array of strings containing the short names of the users
 ```
 						
 If `RevokePrivilegesAtLogin` is set to true, the specified users are excluded from privilege revocation at login. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
+
+<a name="RevokePrivilegesAfterSystemTimeChange"/>
+
+---------------------------------------------------------------------------
+```
+key:	RevokePrivilegesAfterSystemTimeChange
+value:	a boolean
+```
+						
+When set to true, the user's administrator privileges are revoked if the system time did change. Enable this feature to prevent users from extending their admin time by adjusting the time on their Mac.
+
+>[!IMPORTANT]
+>We recommend keeping this feature disabled because users with admin rights can extend or retain their admin rights in various other ways. Therefore, this feature offers no protection against users misusing their admin rights.
+
+>[!NOTE]
+>This setting is available in Privileges 2.4.1b2075 and newer.
 
 <a name="HideOtherWindows"/>
 
