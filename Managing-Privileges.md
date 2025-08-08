@@ -478,7 +478,7 @@ key:	ForceUpdatePrebootVolume
 value:	a boolean
 ```
 
-When set to true, the _PrivilegesDaemon_ runs the command `/usr/sbin/diskutil apfs updatePreboot /` whenever a user's privileges change. You should normally never have to enable this function because the Preboot Volume is updated automatically after a while. However, we implemented this feature because it seems to be needed in some environments.
+When set to true, the _PrivilegesDaemon_ runs the command `/usr/sbin/diskutil apfs updatePreboot /` whenever a user's privileges change. You should normally never have to enable this function because the preboot volume is updated automatically after a while. However, we implemented this feature because it seems to be needed in some environments.
 
 >[!IMPORTANT]
 >Please only enable this function if you know precisely why you are doing so.
