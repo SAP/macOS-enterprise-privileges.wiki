@@ -13,6 +13,7 @@
 [EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
+[ForceUpdatePrebootVolume _(BETA)_](#ForceUpdatePrebootVolume)   
 [HelpButtonCustomURL](#HelpButtonCustomURL)   
 [HideHelpButton](#HideHelpButton)   
 [HideOtherWindows](#HideOtherWindows)   
@@ -451,6 +452,22 @@ When set to true, a timer displaying the remaining admin time is shown in the _P
 
 >[!NOTE]
 >This setting is available in Privileges 2.4.1b2067 and newer.
+
+<a name="ForceUpdatePrebootVolume"/>
+
+---------------------------------------------------------------------------
+```
+key:	ForceUpdatePrebootVolume
+value:	a boolean
+```
+
+When set to true, the _PrivilegesDaemon_ runs the command `/usr/sbin/diskutil apfs updatePreboot /` whenever a user's privileges change. You should normally never have to enable this function because the Preboot Volume is updated automatically after a while. However, we implemented this feature because it seems to be needed in some environments.
+
+>[!IMPORTANT]
+>Please only enable this function if you know precisely why you are doing so.
+
+>[!NOTE]
+>This setting is available in Privileges 2.4.1b2073 and newer.
 
 <a name="RemoteLogging"/>
 
