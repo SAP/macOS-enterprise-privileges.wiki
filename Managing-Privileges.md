@@ -273,7 +273,7 @@ value:	a boolean
 When set to `true`, the user's administrator privileges are revoked if the system time did change. Enable this feature to prevent users from extending their admin time by adjusting the time on their Mac.
 
 >[!IMPORTANT]
->If you enable this feature, please be aware that users with admin rights can extend or retain their admin rights in various other ways. Therefore, this feature offers no protection against users misusing their admin rights.
+>If you enable this feature, please be aware that admin users can extend or retain their admin rights in various other ways. Therefore, this feature offers no protection against users misusing their admin rights.
 
 >[!NOTE]
 >This setting is available in Privileges 2.4.1b2075 and newer.
