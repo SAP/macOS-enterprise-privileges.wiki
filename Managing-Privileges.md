@@ -34,6 +34,7 @@
 [RemoteLogging](#RemoteLogging)   
 [RenewalCustomAction](#RenewalCustomAction)    
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
+[RenewalNotificationInterval _(BETA)_](#RenewalNotificationInterval)   
 [RequireAuthentication](#RequireAuthentication)   
 [RequireBiometricAuthentication](#RequireBiometricAuthentication)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
@@ -140,7 +141,20 @@ The following keys are supported:
 [ActionExecutablePath](#ActionExecutablePath)    
 [ActionNotificationInterval](#ActionNotificationInterval)  
 
-<a name="ActionExecutablePath"/>
+<a name="RenewalNotificationInterval"/>
+
+---------------------------------------------------------------------------
+```
+key:	RenewalNotificationInterval
+value:	a positive integer
+```
+
+Specifies the number of minutes before the expiration of administrator privileges when _Privileges_ should notify users to renew their privileges. This number must be lower than the expiration interval, otherwise it defaults to `1`. If a `RenewalCustomAction` is specified, its `ActionNotificationInterval` overwrites the configured RenewalNotificationInterval.
+
+>[!NOTE]
+>This setting is available in Privileges 2.4.1b2081 and newer.
+
+<a name="ActionNotificationInterval"/>
 
 ---------------------------------------------------------------------------
 ```
