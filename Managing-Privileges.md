@@ -149,7 +149,7 @@ key:	RenewalNotificationInterval
 value:	a positive integer
 ```
 
-Specifies the number of minutes before the expiration of administrator privileges when _Privileges_ should notify users to renew their privileges. This number must be lower than the expiration interval, otherwise it defaults to `1`. If a `RenewalCustomAction` is specified, its `ActionNotificationInterval` overwrites the configured RenewalNotificationInterval.
+Specifies the number of minutes before the expiration of administrator privileges when _Privileges_ should notify users to renew their privileges. This number must be lower than the expiration interval, otherwise it defaults to `1`. If a `RenewalCustomAction` is specified, its `ActionNotificationInterval` overwrites the configured `RenewalNotificationInterval`.
 
 >[!NOTE]
 >This setting is available in Privileges 2.4.1b2081 and newer.
