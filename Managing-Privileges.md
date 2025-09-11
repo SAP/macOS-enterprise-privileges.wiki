@@ -13,7 +13,7 @@
 [EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
-[ForceUpdatePrebootVolume _(BETA)_](#ForceUpdatePrebootVolume)   
+[ForceUpdatePrebootVolume](#ForceUpdatePrebootVolume)   
 [HelpButtonCustomURL](#HelpButtonCustomURL)   
 [HideHelpButton](#HideHelpButton)   
 [HideOtherWindows](#HideOtherWindows)   
@@ -34,14 +34,14 @@
 [RemoteLogging](#RemoteLogging)   
 [RenewalCustomAction](#RenewalCustomAction)    
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
-[RenewalNotificationInterval _(BETA)_](#RenewalNotificationInterval)   
+[RenewalNotificationInterval](#RenewalNotificationInterval)   
 [RequireAuthentication](#RequireAuthentication)   
 [RequireBiometricAuthentication](#RequireBiometricAuthentication)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
-[RevokePrivilegesAfterSystemTimeChange _(BETA)_](#RevokePrivilegesAfterSystemTimeChange)   
+[RevokePrivilegesAfterSystemTimeChange](#RevokePrivilegesAfterSystemTimeChange)   
 [RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
 [ShowInMenuBar](#ShowInMenuBar)   
-[ShowRemainingTimeInMenuBar _(BETA)_](#ShowRemainingTimeInMenuBar)   
+[ShowRemainingTimeInMenuBar](#ShowRemainingTimeInMenuBar)   
 <br/>
 <a name="ExpirationInterval"/>
 
@@ -150,9 +150,6 @@ value:	a positive integer
 ```
 
 Specifies the number of minutes before the expiration of administrator privileges when _Privileges_ should notify users to renew their privileges. This number must be lower than the expiration interval, otherwise it defaults to `1`. If a `RenewalCustomAction` is specified, its `ActionNotificationInterval` overwrites the configured `RenewalNotificationInterval`.
-
->[!NOTE]
->This setting is available in Privileges 2.4.1b2081 and newer.
 
 <a name="ActionNotificationInterval"/>
 
@@ -288,9 +285,6 @@ When set to `true`, the user's administrator privileges are revoked if the syste
 
 >[!IMPORTANT]
 >If you enable this feature, please be aware that admin users can extend or retain their admin rights in various other ways. Therefore, this feature offers no protection against users misusing their admin rights.
-
->[!NOTE]
->This setting is available in Privileges 2.4.1b2075 and newer.
 
 <a name="HideOtherWindows"/>
 
@@ -481,9 +475,6 @@ value:	a boolean
 
 When set to `true`, a timer displaying the remaining admin time is shown in the _Privileges_ status item.
 
->[!NOTE]
->This setting is available in Privileges 2.4.1b2067 and newer.
-
 <a name="ForceUpdatePrebootVolume"/>
 
 ---------------------------------------------------------------------------
@@ -496,9 +487,6 @@ When set to `true`, the _PrivilegesDaemon_ runs the command `/usr/sbin/diskutil 
 
 >[!IMPORTANT]
 >Please only enable this function if you know precisely why you are doing so.
-
->[!NOTE]
->This setting is available in Privileges 2.4.1b2073 and newer.
 
 <a name="RemoteLogging"/>
 
