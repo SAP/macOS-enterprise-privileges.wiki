@@ -9,6 +9,7 @@
  
 [AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
 [AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
+[BiometricsFallbackType _(BETA)_](#BiometricsFallbackType)   
 [EnableSmartCardSupport](#EnableSmartCardSupport)   
 [EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
@@ -210,6 +211,28 @@ value:	a boolean
 ```
 
 Specifies whether biometric authentication is required to obtain administrator privileges. When set to `true`, the _PrivilegesAgent_ prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
+
+<a name="BiometricsFallbackType"/>
+
+---------------------------------------------------------------------------
+```
+key:	BiometricsFallbackType
+value:	a positive integer
+```
+
+This specifies the fallback strategy when `RequireBiometricAuthentication` is enabled. By default, users are prompted to enter their username and password if biometric authentication is not configured or is unavailable. However, this may not be the desired behavior in all environments. It can be changed as follows:
+
+`0`:  If biometric authentication is unavailable or not configured, the user will be prompted to enter their username and password. (default)
+
+`1`:  If biometric authentication is unavailable, the user will be prompted to enter their username and password. If biometric authentication is available but has not been configured, authentication will fail.
+
+`2`:  If biometric authentication is unavailable or not configured, authentication will fail.
+
+>[!IMPORTANT]
+>PrivilegesCLI does not use biometric authentication by default. Therefore, the `BiometricsFallbackType` setting will be ignored unless the `AllowCLIBiometricAuthentication` setting is enabled.
+
+>[!NOTE]
+>This setting is available in Privileges 2.4.2b2091 and newer.
 
 <a name="EnableSmartCardSupport"/>
 
