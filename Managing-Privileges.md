@@ -9,7 +9,7 @@
  
 [AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
 [AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
-[BiometricsFallbackType _(BETA)_](#BiometricsFallbackType)   
+[BiometricsFallbackType](#BiometricsFallbackType)   
 [EnableSmartCardSupport](#EnableSmartCardSupport)   
 [EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
@@ -230,9 +230,6 @@ This specifies the fallback strategy when `RequireBiometricAuthentication` is en
 
 >[!IMPORTANT]
 >PrivilegesCLI does not use biometric authentication by default. Therefore, the `BiometricsFallbackType` setting will be ignored unless the `AllowCLIBiometricAuthentication` setting is enabled.
-
->[!NOTE]
->This setting is available in Privileges 2.4.2b2091 and newer.
 
 <a name="EnableSmartCardSupport"/>
 
