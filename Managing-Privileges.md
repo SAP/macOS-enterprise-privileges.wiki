@@ -11,6 +11,7 @@
 [AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
 [BiometricsFallbackType](#BiometricsFallbackType)   
 [EnableSmartCardSupport](#EnableSmartCardSupport)   
+[EnableSystemExtension _(BETA)_](#EnableSystemExtension)   
 [EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
@@ -507,6 +508,22 @@ When set to `true`, the _PrivilegesDaemon_ runs the command `/usr/sbin/diskutil 
 
 >[!IMPORTANT]
 >Please only enable this function if you know precisely why you are doing so.
+
+<a name="EnableSystemExtension"/>
+
+---------------------------------------------------------------------------
+```
+key:	EnableSystemExtension
+value:	a boolean
+```
+
+When set to `true`, the _Privileges_ system extension is enabled during installation of the _Privileges_ installer package. It also ensures that the extension is enabled correctly if _PrivilegesCLI_ is run with the `-e managed` argument. Once this key has been set, it is no longer possible to enable or disable the extension using _PrivilegesCLI_. If this key is not set before installation, the installer only enables the system extension if it was running beforehand. Therefore, to ensure the extension is enabled at installation time, deploy the configuration profile prior to installation.
+
+>[!IMPORTANT]
+>Please make sure you grant the _Privileges_ system extension full disk access, otherwise it will not work.
+
+>[!NOTE]
+>This setting is available in _Privileges_ 2.5b2119 or newer.
 
 <a name="RemoteLogging"/>
 
