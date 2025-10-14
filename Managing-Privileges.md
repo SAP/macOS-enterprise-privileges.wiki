@@ -770,7 +770,7 @@ The _Privileges_ app icon changes its appearance in the dock (screenshot below) 
 
 ## Privileges settings
 
-To enable e.g. notifications or allow the _PrivilegesAgent_ and _PrivilegesDaemon_ to run without needing permission from the user, settings have to be pushed via configuration profile. You can see an example below:
+Some settings must be pushed to your clients via a configuration profile to enable notifications or allow the _PrivilegesAgent_ and _PrivilegesDaemon_ to run without user permission. You can download a [sample profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ApprovePrivileges.mobileconfig) or see an example below:
 
 ```<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
