@@ -76,8 +76,6 @@ If you have selected a time, a countdown will start once administrator rights ha
 
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/DockIconCountDown.png" width="311">
 
-<br/>
-
 **Allow expiring administrator privileges to be renewed**
 
 Enabling this option allows you to renew administrator privileges before they expire. You can either wait for the notification that appears one minute before administrator privileges expire, or you can renew administrator privileges at any time using the Privileges app, the Dock tile, the status item, or PrivilegesCLI as follows:
