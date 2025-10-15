@@ -10,7 +10,7 @@ If you are a standard user and want admin rights, verify that _Privileges_ is in
 1. Launch _Privileges_.
 2. You should see the following window:
 
-![RequestPrivilegesWindow](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RequestPrivilegesWindow.png)
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RequestPrivilegesWindow.png" width="350">
 
 3. Click on **Request Privileges**.
 4. The _Privileges_ Dock icon should change to look like an orange padlock. A notification should appear, saying that "Administrator privileges were successfully granted". The looged-in user should now have admin rights.
