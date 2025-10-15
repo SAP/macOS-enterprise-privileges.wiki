@@ -43,7 +43,7 @@ If you are a standard user and want admin rights, verify that _Privileges_ is in
 
 ### General tab
 
-![RequestPrivilegesWindow](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/settings_general.png)
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/settings_general.png" width="612">
 
 **Hide windows of other applications**
 
