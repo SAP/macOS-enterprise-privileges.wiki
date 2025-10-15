@@ -6,8 +6,8 @@
 
 This is by design. The icon is green and displays a locked padlock when you are a standard user. It looks like this:
 
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/locked.png" width="300">
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/locked_managed.png" width="300">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/locked.png" width="256">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/locked_managed.png" width="256">
 
 The icon is orange and displays an unlocked padlock icon when you are an administrator. It looks like this:
 
