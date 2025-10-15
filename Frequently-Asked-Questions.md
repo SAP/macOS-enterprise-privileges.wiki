@@ -75,7 +75,7 @@ for the `Privileges` process.
 To see only the logging associated with changing admin rights in the _Console_ app, you can filter for log messages
 containing `SAPCorp`.
 
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/console_show_privileges_process_filtered_for_admin.png" width="600">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/console_show_privileges_process_filtered_for_admin.png" width="1199">
 
 To access the same logs from the command line, the `log` command can be used. To see all logs for _Privileges_ using the `log` command, the following command can be used:
 
