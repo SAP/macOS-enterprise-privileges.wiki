@@ -83,9 +83,7 @@ To access the same logs from the command line, the `log` command can be used. To
 log show --style syslog --predicate 'process BEGINSWITH "Privileges"'
 ```
 
-![log_show_privileges_process](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process.png)
-
-
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process.png" width="1112">
 
 To see only the logging associated with changing admin rights, the following command can be used:
 
@@ -93,7 +91,7 @@ To see only the logging associated with changing admin rights, the following com
 log show --style syslog --predicate 'process == "PrivilegesDaemon" && eventMessage BEGINSWITH
 "SAPCorp: U"'
 ```
-![log_show_privileges_process_filtered_for_admin](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process_filtered_for_admin.png)
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process_filtered_for_admin.png" width="1112">
 
 ### How do the app components communicate with each other?
 
