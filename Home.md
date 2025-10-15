@@ -1,6 +1,8 @@
 
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/banner.png" width="879"><br/>
 
+<br/>
+
 Welcome to the _Privileges_ wiki! Please use the links below to find help on the following topics:
 
 <br/>
