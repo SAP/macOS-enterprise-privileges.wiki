@@ -72,7 +72,7 @@ Administrator rights can expire after a certain time. You can choose between the
 * 1 hour
 * Never
 
-If you have selected a time, a countdown will start once administrator rights have been granted. The countdown is displayed on the icon in the dock. It should look like this:
+If you have selected a time, a countdown will start once administrator rights have been granted. The countdown is displayed on the icon in the dock. It should look like this:<br/>
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/DockIconCountDown.png" width="311">
 
 <br/>
