@@ -76,8 +76,8 @@ If you have selected a time, a countdown will start once administrator rights ha
 
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/DockIconCountDown.png" width="311">
 
-<br/>
 
+<br/>
 
 **Allow expiring administrator privileges to be renewed**
 
