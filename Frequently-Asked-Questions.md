@@ -99,6 +99,6 @@ log show --style syslog --predicate 'process == "PrivilegesDaemon" && eventMessa
 
 In this illustration you can get an overview of how the different app components communicate with each other:
 
-![IllustrationAppComponents](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/IllustrationAppComponents.png)
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/IllustrationAppComponents.png" width="796">
 
 <br/>
