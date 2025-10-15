@@ -70,12 +70,12 @@ No. _Privileges_ is an application for macOS which allows users to work as a s
 _Privileges_ uses the system log for logging. To see all logs for _Privileges_ in the _Console_ app, you can filter
 for the `Privileges` process.
 
-![console_show_privileges_process](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/console_show_privileges_process.png)
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/console_show_privileges_process.png" width="600">
 
 To see only the logging associated with changing admin rights in the _Console_ app, you can filter for log messages
 containing `SAPCorp`.
 
-![console_show_privileges_process_filtered_for_admin](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/console_show_privileges_process_filtered_for_admin.png)
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/console_show_privileges_process_filtered_for_admin.png" width="600">
 
 To access the same logs from the command line, the `log` command can be used. To see all logs for _Privileges_ using the `log` command, the following command can be used:
 
