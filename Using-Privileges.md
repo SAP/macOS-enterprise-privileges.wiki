@@ -59,7 +59,7 @@ If enabled, a _Privileges_ status item is displayed in the Menu Bar.
 
 ### Privileges tab
 
-![RequestPrivilegesWindow](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/settings_privileges.png)
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/settings_privileges.png" width="612">
 
 **Choose a time after which privileges expire**
 
