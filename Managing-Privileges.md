@@ -135,7 +135,7 @@ exit 0
 
 …to get something like this:
 
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/renewal_custom.png" width="516"><br/>
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/renewal_custom.png" width="525"><br/>
 
 The following keys are supported:
 
