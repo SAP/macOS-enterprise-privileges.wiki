@@ -135,7 +135,7 @@ exit 0
 
 …to get something like this:
 
-![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/renewal_custom.png)
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/renewal_custom" width="516"><br/>
 
 The following keys are supported:
 
