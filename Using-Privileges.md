@@ -94,9 +94,7 @@ To ensure that you are always a standard user after a restart, _Privileges_ can 
 
 **Run an action after privilege change**
 
-You can select an application or script that runs after privileges have changed. Alternatively, you can specify that the application or script should only run after privileges have been granted. See a quick demo below:
-
-![](https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RunAppWhenPrivilegeChange.gif)
+You can select an application or script that runs after privileges have changed. Alternatively, you can specify that the application or script should only run after privileges have been granted.
 
 <br/>
 
