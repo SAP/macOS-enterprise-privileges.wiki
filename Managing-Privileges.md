@@ -780,8 +780,8 @@ The _Privileges_ app icon changes its appearance in the dock (screenshot below) 
 >[!NOTE]
 >Other management keys do not trigger the icon change.
 
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/unlocked_managed.png" width="256">
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/locked_managed.png" width="256">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/unlocked_managed.png" width="256">
 <br/><br/>
 
 ## Privileges settings
