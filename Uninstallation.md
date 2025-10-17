@@ -8,10 +8,7 @@ You can uninstall _Privileges_ either by using our [uninstall script for _Privil
 2. Open the **Applications** folder.
 3. Right-click _Privileges_ and select **Move to Trash**.
 
-
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/UninstallationWindow.png" width="1032">
-
-
 
 **The following files and folders must be deleted to completely uninstall _Privileges_**:
 
