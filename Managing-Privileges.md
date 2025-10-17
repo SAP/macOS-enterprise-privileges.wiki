@@ -394,21 +394,21 @@ If no exact match is found, the default localization is used. If there is no def
 <array>
 
    <dict>
-        <key>de</key>
-        <string>Um Software zu installieren</string>
-        <key>en</key>
-        <string>For installing software</string>
-        <key>es</key>
-        <string>Para la instalación de software</string>
-        <key>it</key>
-        <string>Per l'installazione del software</string>
-        <key>default</key>
-        <string>For installing software</string>
-    </dict>
+      <key>de</key>
+      <string>Um Software zu installieren</string>
+      <key>en</key>
+      <string>For installing software</string>
+      <key>es</key>
+      <string>Para la instalación de software</string>
+      <key>it</key>
+      <string>Per l'installazione del software</string>
+      <key>default</key>
+      <string>For installing software</string>
+   </dict>
 
-    <dict>
+   <dict>
       …
-    </dict>
+   </dict>
 
 </array>
 ```
@@ -601,9 +601,9 @@ You may use this dictionary to pass custom data (like the machine name, serial n
 ```
 <dict>
    <key>name</key>
-    <string>$COMPUTERNAME</string>
-    <key>serial</key>
-    <string>$SERIALNUMBER</string>
+   <string>$COMPUTERNAME</string>
+   <key>serial</key>
+   <string>$SERIALNUMBER</string>
 </dict>
 ```
 
@@ -722,21 +722,21 @@ The following example shows a dictionary with two structured data elements:
 <key>StructuredData</key>
 <dict>
 
-    <key>exampleSDID@32473</key>
-    <dict>
-        <key>iut</key>
-        <string>3</string>
-        <key>eventSource</key>
-        <string>Application</string>
-        <key>eventID</key>
-        <string>1011</string>
-    </dict>
+   <key>exampleSDID@32473</key>
+   <dict>
+      <key>iut</key>
+      <string>3</string>
+      <key>eventSource</key>
+      <string>Application</string>
+      <key>eventID</key>
+      <string>1011</string>
+   </dict>
 
-    <key>examplePriority@32473</key>
-    <dict>
-        <key>class</key>
-        <string>high</string>
-    </dict>
+   <key>examplePriority@32473</key>
+   <dict>
+      <key>class</key>
+      <string>high</string>
+   </dict>
 
 </dict>
 ```
