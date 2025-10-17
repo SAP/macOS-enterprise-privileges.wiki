@@ -10,9 +10,9 @@ Welcome to the _Privileges_ wiki! Please use the links below to find help on the
 
 🗑️ [Uninstallation](https://github.com/SAP/macOS-enterprise-privileges/wiki/Uninstallation)
 
-📚 [Using Privileges](https://github.com/SAP/macOS-enterprise-privileges/wiki/Using-Privileges)
+📚 [Using _Privileges_](https://github.com/SAP/macOS-enterprise-privileges/wiki/Using-Privileges)
 
-🔒 [Managing Privileges](https://github.com/SAP/macOS-enterprise-privileges/wiki/Managing-Privileges)
+🔒 [Managing _Privileges_](https://github.com/SAP/macOS-enterprise-privileges/wiki/Managing-Privileges)
 
 🤔 [Frequently Asked Questions](https://github.com/SAP/macOS-enterprise-privileges/wiki/Frequently-Asked-Questions)
 
