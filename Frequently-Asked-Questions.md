@@ -2,7 +2,7 @@
 
 <br/>
 
-### Why does the icon for _Privileges_ change colors in the Dock?
+## Why does the icon for _Privileges_ change colors in the Dock?
 
 This is by design. The icon is green and displays a locked padlock when you are a standard user. It looks like this:
 
