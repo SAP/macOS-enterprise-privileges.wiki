@@ -343,6 +343,8 @@ Specifies whether the reason that the user entered when requesting administrator
 ```
 key:	PostChangeActionOnGrantOnly
 value:	a boolean
+
+Privileges 2.0.0+
 ```
 
 When set to `true`, the application or script, specified in `PostChangeExecutablePath`, will only be executed if administrator privileges are granted to a user, but not the privileges are revoked.
@@ -353,6 +355,8 @@ When set to `true`, the application or script, specified in `PostChangeExecutabl
 ```
 key:	RevokePrivilegesAtLogin
 value:	a boolean
+
+Privileges 2.0.0+
 ```
 
 When set to `true`, the user's administrator privileges are revoked at login.
