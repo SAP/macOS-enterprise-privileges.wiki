@@ -264,6 +264,8 @@ Specifies whether authentication is required to obtain administrator privileges.
 ```
 key:	AllowCLIBiometricAuthentication
 value:	a boolean
+
+Privileges 2.0.0+
 ```
 
 Specifies whether to allow biometric authentication in the _PrivilegesCLI_ to obtain administrator privileges. When set to `true`, the _PrivilegesAgent_ prompts the user for the account password (or Touch ID, if available). To make this option work, you must enable the `RequireAuthentication` option.
