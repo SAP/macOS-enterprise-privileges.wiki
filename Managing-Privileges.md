@@ -154,6 +154,20 @@ The following keys are supported:
 [ActionExecutablePath](#ActionExecutablePath)    
 [ActionNotificationInterval](#ActionNotificationInterval)  
 
+<br/>
+
+The dictionary could look like this:
+
+```
+<key>RenewalCustomAction</key>
+<dict>
+   <key>ActionExecutablePath</key>
+   <string>/Library/Application Support/Privileges/privileges_renewal.sh</string>
+   <key>ActionNotificationInterval</key>
+   <integer>5</integer>
+</dict>
+```
+
 <a name="ActionNotificationInterval"/>
 
 ---------------------------------------------------------------------------
@@ -618,7 +632,7 @@ key:    WebhookCustomData
 value:  a dictionary
 ```
 
-You may use this dictionary to pass custom data (like the machine name, serial number, Jamf Pro ID, etc.) to the webhook. This data is added to the webhook's json as `custom_data`. So for an MDM server that supports variables, the dictionary could look like this:
+You may use this dictionary to pass custom data (like the machine name, serial number, Jamf Pro ID, etc.) to the webhook. This data is added to the webhook's JSON as `custom_data`. So for an MDM server that supports variables, the dictionary could look like this:
 
 ```
 <dict>
@@ -629,7 +643,7 @@ You may use this dictionary to pass custom data (like the machine name, serial n
 </dict>
 ```
 
-The json then would look like this:
+The JSON then would look like this:
 
 ```
 {
