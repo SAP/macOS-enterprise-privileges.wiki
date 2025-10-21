@@ -515,6 +515,8 @@ If no exact match is found, the default localization is used. If there is no def
 ```
 key:	ReasonCheckingEnabled
 value:	a boolean
+
+Privileges 2.0.0+
 ```
 
 When set to `true`, the text the user enters for a reason is roughly parsed for valid words. If the text does not contain any valid words, the `Request Privileges` button remains grayed out, even if the minimum number of characters has been entered. The test passes if the text contains any valid words, even if they don't make sense.
@@ -527,6 +529,8 @@ When set to `true`, the text the user enters for a reason is roughly parsed for 
 ```
 key:	HideSettingsButton
 value:	a boolean
+
+Privileges 2.0.0+
 ```
 
 When set to `true`, the `Settings` button is no longer displayed in the app.
@@ -537,6 +541,8 @@ When set to `true`, the `Settings` button is no longer displayed in the app.
 ```
 key:	HideSettingsFromDockMenu
 value:	a boolean
+
+Privileges 2.0.0+
 ```
 
 When set to `true`, the `Settings` menu item is no longer displayed in the Dock tile's menu.
