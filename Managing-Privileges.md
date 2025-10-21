@@ -9,6 +9,8 @@
 [AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
 [AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
 [BiometricsFallbackType](#BiometricsFallbackType)   
+[DockToggleTimeout _(DEPRECATED)_](#DockToggleTimeout)   
+[DockToggleMaxTimeout _(DEPRECATED)_](#DockToggleMaxTimeout)   
 [EnableSmartCardSupport](#EnableSmartCardSupport)   
 [EnableSystemExtension _(BETA)_](#EnableSystemExtension)   
 [EnforcePrivileges](#EnforcePrivileges)   
@@ -83,6 +85,34 @@ Privileges 2.4.0+
 ```
 
 Sets the initial time interval if `ExpirationIntervalMax` has been configured. If not set and the user never selected an expiration interval, the initial expiration interval is set to 20 minutes. If you want to define an expiration interval that is less than the maximum expiration interval, use this option to define it. As mentioned earlier, this option has no effect if a user has already selected an expiration interval.
+
+<a name="DockToggleTimeout"/>
+
+---------------------------------------------------------------------------
+```
+key:	DockToggleTimeout
+value:	a positive integer
+
+Privileges 1.0.5 - 1.5.4
+```
+
+Set a fixed time interval after which administrator privileges expire and revert to standard user rights. A value of `0` disables the timeout and allows the user to request permanent administrator privileges.
+
+<a name="DockToggleMaxTimeout"/>
+
+---------------------------------------------------------------------------
+```
+key:	DockToggleMaxTimeout
+value:	a positive integer
+
+Privileges 1.0.5 - 1.5.4
+```
+
+Set a maximum time interval for a user to request administrator privileges. This generally works the same way as `DockToggleTimeout`, but allows the user to choose any timeout value up to the specified one. So if the admin would set `DockToggleMaxTimeout`
+to 20 minutes, the user can choose to set it to a value up to 20 minutes instead of being forced to use the 20 minute timeout.
+
+>[!IMPORTANT]
+>For usability reasons, we recommend using `DockToggleMaxTimeout` instead of `DockToggleTimeout`. If both `DockToggleMaxTimeout` and `DockToggleTimeout` are set, the value of `DockToggleTimeout` takes precedence over `DockToggleMaxTimeout`.
 
 <a name="AllowPrivilegeRenewal"/>
 
@@ -361,14 +391,13 @@ By default, _Privileges_ hides open windows to show the desktop and ensure that 
 ---------------------------------------------------------------------------
 ```
 key:	LimitToUser
-value:	a string containing the user's short name (deprecated) 
-        or an array of strings containing the user's short names
+value:	a string containing the user's short name or an array of strings containing the user's short names
 
 Privileges 1.5.0+
 ```
 
 Restricts use of the application to the specified user or list of users. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
->[!NOTE]
+>[!IMPORTANT]
 >Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of _Privileges_.
 
 <a name="LimitToGroup"/>
@@ -376,14 +405,13 @@ Restricts use of the application to the specified user or list of users. When us
 ---------------------------------------------------------------------------
 ```
 key:	LimitToGroup
-value:	a string containing the name of the group (deprecated) 
-        or an array of strings containing the group names
+value:	a string containing the name of the group or an array of strings containing the group names
 
 Privileges 1.5.0+
 ```
 
 Restricts use of the application to the specified group or list of groups.
->[!NOTE]
+>[!IMPORTANT]
 >Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of _Privileges_.
 
 <a name="ReasonRequired"/>
@@ -416,6 +444,8 @@ If `ReasonRequired` is set to `true`, this key specifies the minimum number of c
 ```
 key:	ReasonMaxLength
 value:	a positive integer <= 250
+
+Privileges 1.5.3+
 ```
 
 If `ReasonRequired` is set to `true`, this key specifies the maximum number of characters the user can enter as the reason for becoming an admin. If not set, the value defaults to `250`. If a value > 250 is specified or if `ReasonMaxLength` is <= `ReasonMinLength`, the value is set to default.
@@ -426,6 +456,8 @@ If `ReasonRequired` is set to `true`, this key specifies the maximum number of c
 ```
 key:	ReasonPresetList
 value:	an array of dictionaries
+
+Privileges 1.5.3+
 ```
 
 If `ReasonRequired` is set to `true`, this key allows to pre-define a list of possible reasons (for becoming an admin) the user can choose from. When set, an additional pop-up menu will appear in the dialog box. This only works for the GUI version of _Privileges_.
