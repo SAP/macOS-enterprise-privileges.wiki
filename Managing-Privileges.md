@@ -637,9 +637,6 @@ When set to `true`, the _Privileges_ system extension is enabled. The system ext
 >[!IMPORTANT]
 >Please make sure you grant the _Privileges_ system extension full disk access, otherwise it will not work.
 
->[!NOTE]
->This setting is available in _Privileges_ 2.5b2119 or newer.
-
 <a name="RemoteLogging"/>
 
 ---------------------------------------------------------------------------
