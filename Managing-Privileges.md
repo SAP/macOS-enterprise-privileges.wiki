@@ -5,7 +5,7 @@
 ## Configuration profile keys
 
 **Here you can find information about all app settings that can be configured using a configuration profile:**
- 
+
 [AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
 [AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
 [BiometricsFallbackType](#BiometricsFallbackType)   
