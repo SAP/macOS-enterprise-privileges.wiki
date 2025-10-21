@@ -601,6 +601,8 @@ When set to `true`, a _Privileges_ status item is displayed in the Menu Bar.
 ```
 key:	ShowRemainingTimeInMenuBar
 value:	a boolean
+
+Privileges 2.4.1+
 ```
 
 When set to `true`, a timer displaying the remaining admin time is shown in the _Privileges_ status item.
@@ -626,6 +628,8 @@ When set to `true`, the _PrivilegesDaemon_ runs the command `/usr/sbin/diskutil 
 ```
 key:	EnableSystemExtension
 value:	a boolean
+
+Privileges 2.5.0+
 ```
 
 When set to `true`, the _Privileges_ system extension is enabled. The system extension protects the _Privileges_ application and its components against unauthorized modifications, deactivation, or uninstallation. Once this key has been set, it is no longer possible to enable or disable the extension using _PrivilegesCLI_.
@@ -803,6 +807,8 @@ If set to `true`, the log messages are sent via TCP instead of UDP.
 ```
 key:	UseTLS
 value:	a boolean
+
+Privileges 2.0.0+
 ```
 
 When set to `true`, TLS is enabled for the connection. Please make sure your clients have a certificate installed that matches Apple's requirements. Please see https://support.apple.com/en-us/103769 for further information.
@@ -849,6 +855,8 @@ If not specified, the value defaults to `480` which is the minimum maximum messa
 ```	
 key:	MessageFormat
 value:	an integer specifying the format of the syslog message
+
+Privileges 2.3.0+
 ```
 
 If not specified, the value defaults to `1`, which describes an RFC 5424 compliant syslog message that uses non-transparent framing. Set this value to `2` if you want to create RFC 5424 compliant syslog messages that use octet counting. Please see https://tools.ietf.org/html/rfc6587#section-3.4.1 and https://tools.ietf.org/html/rfc5424#section-6 for further information.
@@ -859,6 +867,8 @@ If not specified, the value defaults to `1`, which describes an RFC 5424 complia
 ```	
 key:	StructuredData
 value:	a dictionary containing structured data elements
+
+Privileges 2.3.0+
 ```
 
 Each SD element contains an SD id (which is the name of the element in the form of a string) and SD parameters. SD parameters are defined in a dictionary. The values of this dictionary must be of type string. Keys must be US-ASCII. Spaces and some special characters are not allowed. Please see https://datatracker.ietf.org/doc/html/rfc5424#section-6.3 for further information.
