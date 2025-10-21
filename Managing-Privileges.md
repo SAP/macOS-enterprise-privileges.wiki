@@ -396,6 +396,8 @@ When set to `true`, the user's administrator privileges are revoked if the syste
 ```
 key:	HideOtherWindows
 value:	a boolean
+
+Privileges 2.0.0+
 ```
 						
 By default, _Privileges_ hides open windows to show the desktop and ensure that only the _Privileges_ window is visible on the screen. Set `HideOtherWindows` to `false` to disable this function.
