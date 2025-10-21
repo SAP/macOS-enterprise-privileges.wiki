@@ -222,6 +222,8 @@ Immediately enforces specific privileges. If `EnforcePrivileges` is set to `none
 ```
 key:	RequireAuthentication
 value:	a boolean
+
+Privileges 1.5.0+
 ```
 
 Specifies whether authentication is required to obtain administrator privileges. When set to `true`, the user is prompted for the account password (or Touch ID, if available). Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu unless `AllowCLIBiometricAuthentication` is also enabled.
@@ -361,6 +363,8 @@ By default, _Privileges_ hides open windows to show the desktop and ensure that 
 key:	LimitToUser
 value:	a string containing the user's short name (deprecated) 
         or an array of strings containing the user's short names
+
+Privileges 1.5.0+
 ```
 
 Restricts use of the application to the specified user or list of users. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
@@ -374,6 +378,8 @@ Restricts use of the application to the specified user or list of users. When us
 key:	LimitToGroup
 value:	a string containing the name of the group (deprecated) 
         or an array of strings containing the group names
+
+Privileges 1.5.0+
 ```
 
 Restricts use of the application to the specified group or list of groups.
@@ -386,6 +392,8 @@ Restricts use of the application to the specified group or list of groups.
 ```
 key:	ReasonRequired
 value:	a boolean
+
+Privileges 1.5.0+
 ```
 
 When set to `true`, the user must provide a reason for requesting administrator privileges. The reason is logged. Note that once this option is enabled, privileges cannot be changed from the _Privileges_ Dock tile menu or the status item menu.
@@ -396,6 +404,8 @@ When set to `true`, the user must provide a reason for requesting administrator 
 ```
 key:	ReasonMinLength
 value:	a positive integer below 255
+
+Privileges 1.5.0+
 ```
 
 If `ReasonRequired` is set to `true`, this key specifies the minimum number of characters the user has to enter as the reason for becoming an admin. If not set, the value defaults to `10`. If a value < 1 is specified or if `ReasonMinLength` is > 250, the value is set to default.
@@ -568,6 +578,8 @@ When set to `true`, the _Privileges_ system extension is enabled. The system ext
 ```
 key:	RemoteLogging
 value:	a dictionary containing the server information
+
+Privileges 1.5.0+
 ```
 
 The following keys are supported:
@@ -612,6 +624,8 @@ Specifies the maximum number of queued events. If not set, a maximum of 20 event
 ```
 key:	ServerType
 value:	a string specifying the type of the logging server
+
+Privileges 1.5.0+
 ```
 
 At the moment `syslog` and `webhook` are the only supported values.
@@ -622,6 +636,8 @@ At the moment `syslog` and `webhook` are the only supported values.
 ```
 key:	ServerAddress
 value:	a string containing the address of the logging server
+
+Privileges 1.5.0+
 ```
 
 The server address can be an ip address or a fully-qualified domain name (FQDN) if a syslog server is configured. For webhooks please provide a http(s) url.
@@ -670,6 +686,8 @@ The JSON then would look like this:
 ```
 key:	SyslogOptions
 value:	a dictionary containing syslog-specific options
+
+Privileges 1.5.0+
 ```
 
 The following keys are supported:
@@ -688,6 +706,8 @@ The following keys are supported:
 ```
 key:	ServerPort
 value:	an integer specifying the port of the logging server
+
+Privileges 1.5.0+
 ```
 
 If not specified, the port defaults to `514` or to `6514` if TLS is enabled.
@@ -710,6 +730,8 @@ When set to `true`, TLS is enabled for the connection. Please make sure your cli
 ```		
 key:	LogFacility
 value:	an integer specifying the syslog facility
+
+Privileges 1.5.0+
 ```
 	
 If not specified, facility defaults to `4` (security). Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 for further information.
@@ -720,6 +742,8 @@ If not specified, facility defaults to `4` (security). Please see https://tools.
 ```		
 key:	LogSeverity
 value:	an integer specifying the syslog severity
+
+Privileges 1.5.0+
 ```
 	
 If not specified, severity defaults to `6` (informational). Please see https://tools.ietf.org/html/rfc5424#section-6.2.1 for further information.
@@ -730,6 +754,8 @@ If not specified, severity defaults to `6` (informational). Please see https://t
 ```	
 key:	MaximumMessageSize
 value:	an integer specifying the maximum size of the syslog message (header + event message)
+
+Privileges 1.5.0+
 ```
 
 If not specified, the value defaults to `480` which is the minimum maximum message size a syslog server must support. If the syslog message is larger than the specified maximum, the message will be truncated at the end. Please see https://tools.ietf.org/html/rfc5424#section-6.1 for further information.
