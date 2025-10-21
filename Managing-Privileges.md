@@ -154,6 +154,30 @@ The following keys are supported:
 [ActionExecutablePath](#ActionExecutablePath)    
 [ActionNotificationInterval](#ActionNotificationInterval)  
 
+<a name="ActionNotificationInterval"/>
+
+---------------------------------------------------------------------------
+```
+key:	ActionExecutablePath
+value:	a string containing the absolute path to an application or script
+
+Privileges 2.3.0+
+```
+
+If configured, the default renewal notifications are disabled and the specified executable is launched instead.
+
+<a name="ActionNotificationInterval"/>
+
+---------------------------------------------------------------------------
+```
+key:	ActionNotificationInterval
+value:	an integer
+
+Privileges 2.3.0+
+```
+
+This optional value can be configured to specify how many minutes before the admin privileges expire the executable should be launched. If not configured, or the configured value is smaller than 1 or bigger than the expiration interval - 1, it defaults to 1 minute. The notification interval is also passed to the executable configured using `ActionExecutablePath` as the $1 argument.
+
 <a name="RenewalNotificationInterval"/>
 
 ---------------------------------------------------------------------------
@@ -165,26 +189,6 @@ Privileges 2.4.1+
 ```
 
 Specifies the number of minutes before the expiration of administrator privileges when _Privileges_ should notify users to renew their privileges. This number must be lower than the expiration interval, otherwise it defaults to `1`. If a `RenewalCustomAction` is specified, its `ActionNotificationInterval` overwrites the configured `RenewalNotificationInterval`.
-
-<a name="ActionNotificationInterval"/>
-
----------------------------------------------------------------------------
-```
-key:	ActionExecutablePath
-value:	a string containing the absolute path to an application or script
-```
-
-If configured, the default renewal notifications are disabled and the specified executable is launched instead.
-
-<a name="ActionNotificationInterval"/>
-
----------------------------------------------------------------------------
-```
-key:	ActionNotificationInterval
-value:	an integer
-```
-
-This optional value can be configured to specify how many minutes before the admin privileges expire the executable should be launched. If not configured, or the configured value is smaller than 1 or bigger than the expiration interval - 1, it defaults to 1 minute. The notification interval is also passed to the executable configured using `ActionExecutablePath` as the $1 argument.
 
 <a name="EnforcePrivileges"/>
 
