@@ -307,6 +307,8 @@ This specifies the fallback strategy when `RequireBiometricAuthentication` is en
 ```
 key:	EnableSmartCardSupport
 value:	a boolean
+
+Privileges 2.2.0+
 ```
 
 Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services. To make this option work, you must enable the `RequireAuthentication` option.
@@ -327,6 +329,8 @@ When set, the _PrivilegesAgent_ executes the given application or script and pro
 ```
 key:	PassReasonToExecutable
 value:	a boolean
+
+Privileges 2.1.0+
 ```
 
 Specifies whether the reason that the user entered when requesting administrator privileges should be passed to the executable configured with the `PostChangeExecutablePath` key. This is disabled by default. If enabled, the reason is passed to the executable as $3.
@@ -359,6 +363,8 @@ When set to `true`, the user's administrator privileges are revoked at login.
 ```
 key:	RevokeAtLoginExcludedUsers
 value:	an array of strings containing the short names of the users
+
+Privileges 2.1.0+
 ```
 						
 If `RevokePrivilegesAtLogin` is set to `true`, the specified users are excluded from privilege revocation at login. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
@@ -369,6 +375,8 @@ If `RevokePrivilegesAtLogin` is set to `true`, the specified users are excluded 
 ```
 key:	RevokePrivilegesAfterSystemTimeChange
 value:	a boolean
+
+Privileges 2.4.1+
 ```
 						
 When set to `true`, the user's administrator privileges are revoked if the system time did change. Enable this feature to prevent users from extending their admin time by adjusting the time on their Mac.
@@ -531,6 +539,8 @@ When set to `true`, the `Settings` menu item is no longer displayed in the Dock 
 ```
 key:	HideSettingsFromStatusItem
 value:	a boolean
+
+Privileges 2.1.0+
 ```
 
 When set to `true`, the `Settings` menu item is no longer displayed in the status item's menu.
@@ -541,6 +551,8 @@ When set to `true`, the `Settings` menu item is no longer displayed in the statu
 ```
 key:	HideHelpButton
 value:	a boolean
+
+Privileges 2.1.0+
 ```
 
 When set to `true`, the `Help (?)` button is no longer displayed in the app.
@@ -551,6 +563,8 @@ When set to `true`, the `Help (?)` button is no longer displayed in the app.
 ```
 key:	HelpButtonCustomURL
 value:	a string containing a http(s) url
+
+Privileges 2.1.0+
 ```
 
 If specified, this url is called instead of the _Privileges_ GitHub url if the user clicks the help button. Malformed urls and non-http(s) urls are ignored.
@@ -561,6 +575,8 @@ If specified, this url is called instead of the _Privileges_ GitHub url if the u
 ```
 key:	ShowInMenuBar
 value:	a boolean
+
+Privileges 2.1.0+
 ```
 
 When set to `true`, a _Privileges_ status item is displayed in the Menu Bar.
@@ -581,6 +597,8 @@ When set to `true`, a timer displaying the remaining admin time is shown in the 
 ```
 key:	ForceUpdatePrebootVolume
 value:	a boolean
+
+Privileges 2.4.1+
 ```
 
 When set to `true`, the _PrivilegesDaemon_ runs the command `/usr/sbin/diskutil apfs updatePreboot /` whenever a user's privileges change. You should normally never have to enable this function because the preboot volume is updated automatically after a while. However, we implemented this feature because it seems to be needed in some environments.
@@ -629,6 +647,8 @@ The following keys are supported:
 ```
 key:	QueueUnsentEvents
 value:	a boolean
+
+Privileges 2.4.0+
 ```
 
 When set to `true`, syslog and webhook events that could not be sent are queued. When a user changes privileges, _PrivilegesAgent_ attempts to resend these events. The maximum number of queued events can be set using the `QueuedEventsMax` key. If not set, a maximum of 20 events will be queued. Event queueing works as follows:
@@ -646,6 +666,8 @@ When set to `true`, syslog and webhook events that could not be sent are queued.
 ```
 key:	QueuedEventsMax
 value:	a positive integer
+
+Privileges 2.4.0+
 ```
 
 Specifies the maximum number of queued events. If not set, a maximum of 20 events will be queued. When set to `0`, an unlimited number of events will be queued.
@@ -680,6 +702,8 @@ The server address can be an ip address or a fully-qualified domain name (FQDN) 
 ```
 key:    WebhookCustomData
 value:  a dictionary
+
+Privileges 2.1.0+
 ```
 
 You may use this dictionary to pass custom data (like the machine name, serial number, Jamf Pro ID, etc.) to the webhook. This data is added to the webhook's JSON as `custom_data`. So for an MDM server that supports variables, the dictionary could look like this:
