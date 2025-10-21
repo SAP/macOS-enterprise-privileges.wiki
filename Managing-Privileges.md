@@ -50,6 +50,8 @@
 ```
 key:	ExpirationInterval
 value:	a positive integer
+
+Privileges 2.0.0+
 ```
 
 Set a fixed time interval after which administrator privileges expire and revert to standard user rights. A value of `0` disables the timeout and allows the user to request permanent administrator privileges.
@@ -60,6 +62,8 @@ Set a fixed time interval after which administrator privileges expire and revert
 ```
 key:	ExpirationIntervalMax
 value:	a positive integer
+
+Privileges 2.0.0+
 ```
 
 Set a maximum time interval for a user to request administrator privileges. This generally works the same way as `ExpirationInterval`, but allows the user to choose any timeout value up to the specified one. So if the admin would set `ExpirationIntervalMax`
@@ -74,6 +78,8 @@ to 20 minutes, the user can choose to set it to a value up to 20 minutes instead
 ```
 key:	MaxIntervalInitial
 value:	a positive integer
+
+Privileges 2.4.0+
 ```
 
 Sets the initial time interval if `ExpirationIntervalMax` has been configured. If not set and the user never selected an expiration interval, the initial expiration interval is set to 20 minutes. If you want to define an expiration interval that is less than the maximum expiration interval, use this option to define it. As mentioned earlier, this option has no effect if a user has already selected an expiration interval.
@@ -84,6 +90,8 @@ Sets the initial time interval if `ExpirationIntervalMax` has been configured. I
 ```
 key:	AllowPrivilegeRenewal
 value:	a boolean
+
+Privileges 2.1.0+
 ```
 
 Specifies whether expiring administrator privileges can be renewed. When set to `true`, the user will receive a notification one minute before administrator privileges expire. The notification includes a `Renew` button that can be used to renew administrator privileges.
@@ -94,6 +102,8 @@ Specifies whether expiring administrator privileges can be renewed. When set to 
 ```
 key:	RenewalFollowsAuthSetting
 value:	a boolean
+
+Privileges 2.1.0+
 ```
 
 When set to `true`, renewing privileges requires the same kind of authentication as initially requesting administrator privileges.
@@ -104,6 +114,8 @@ When set to `true`, renewing privileges requires the same kind of authentication
 ```
 key:	RenewalCustomAction
 value:	a dictionary
+
+Privileges 2.3.0+
 ```
 
 Specifies a custom action to notify the user about expiring administrator privileges. So you can inform your users using a dialog or whatever you want. You could e.g. just run the following script…
@@ -148,6 +160,8 @@ The following keys are supported:
 ```
 key:	RenewalNotificationInterval
 value:	a positive integer
+
+Privileges 2.4.1+
 ```
 
 Specifies the number of minutes before the expiration of administrator privileges when _Privileges_ should notify users to renew their privileges. This number must be lower than the expiration interval, otherwise it defaults to `1`. If a `RenewalCustomAction` is specified, its `ActionNotificationInterval` overwrites the configured `RenewalNotificationInterval`.
@@ -208,6 +222,8 @@ Specifies whether to allow biometric authentication in the _PrivilegesCLI_ to ob
 ```
 key:	RequireBiometricAuthentication
 value:	a boolean
+
+Privileges 2.4.0+
 ```
 
 Specifies whether biometric authentication is required to obtain administrator privileges. When set to `true`, the _PrivilegesAgent_ prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
@@ -218,6 +234,8 @@ Specifies whether biometric authentication is required to obtain administrator p
 ```
 key:	BiometricsFallbackType
 value:	a positive integer
+
+Privileges 2.4.2+
 ```
 
 This specifies the fallback strategy when `RequireBiometricAuthentication` is enabled. By default, users are prompted to enter their username and password if biometric authentication is not configured or is unavailable. However, this may not be the desired behavior in all environments. It can be changed as follows:
