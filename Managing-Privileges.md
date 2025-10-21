@@ -757,7 +757,7 @@ Privileges 1.5.0 - 1.5.4
 
 If set to `true`, the log messages are sent via TCP instead of UDP.
 >[!IMPORTANT]
->Starting with version 2, _Privileges_ no longer supports syslog over UDP. So please make sure your syslog server accepts TCP connections when upgrading to _Privileges 2_. This configuration key is no longer supported and has no effect.
+>Starting with version 2, _Privileges_ no longer supports syslog over UDP and this configuration key is no longer supported and has no effect. So please make sure your syslog server accepts TCP connections when upgrading to _Privileges 2_.
 
 <a name="UseTLS"/>
 
