@@ -95,6 +95,22 @@ log show --style syslog --predicate 'process == "PrivilegesDaemon" && eventMessa
 
 In this illustration you can get an overview of how the different app components communicate with each other:
 
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/IllustrationAppComponents.png" width="796">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/IllustrationAppComponents.png" width="796"><br/>
+
+<br/>
+
+## I have seen these cool _Privileges_ stickers. Where can I get them?
+
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/stickers_proof.png" width="745">
+
+We give away the stickers at events and conferences. If you can't catch us at one, you can order your own _Privileges_ sticker sheet directly here:
+
+🇪🇺 [Europe](https://www.stickermule.com/eu/9831d4b3e2c2261/item/19064145)<br/>
+🇺🇸 [U.S.](https://www.stickermule.com/9831d4b3e2c2261/item/19064145)
+
+<br/>
+
+>[!IMPORTANT]
+>We're not making any profit from this. You'll pay exactly what we pay for each sheet.
 
 <br/>
