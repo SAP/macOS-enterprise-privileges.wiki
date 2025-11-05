@@ -635,7 +635,7 @@ Privileges 2.5.0+
 When set to `true`, the _Privileges_ system extension is enabled. The system extension protects the _Privileges_ application and its components against unauthorized modifications, deactivation, or uninstallation. Once this key has been set, it is no longer possible to enable or disable the extension using _PrivilegesCLI_.
 
 >[!IMPORTANT]
->Please make sure you grant the _Privileges_ system extension full disk access, otherwise it will not work.
+>The _Privileges_ system extension requires macOS 13 or newer. Please make sure you grant it full disk access, otherwise it will not work.
 
 <a name="RemoteLogging"/>
 
