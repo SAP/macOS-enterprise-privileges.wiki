@@ -110,7 +110,7 @@ No, because this argument cannot be used on its own. To prevent misuse, _Privile
 
 In this illustration you can get an overview of how the different app components of _Privileges_ 2.5 (and newer) communicate with each other:
 
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/IllustrationAppComponents.png" width="796"><br/>
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/IllustrationAppComponents.png" width="838"><br/>
 
 <br/>
 
