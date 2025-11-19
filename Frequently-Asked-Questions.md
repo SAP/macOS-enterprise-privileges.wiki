@@ -91,9 +91,24 @@ log show --style syslog --predicate 'process == "PrivilegesDaemon" && eventMessa
 ```
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process_filtered_for_admin.png" width="1112">
 
+## I noticed that _PrivilegesCLI_ 2.5 (and newer) has two undocumented arguments: `-e managed` and `-e suspend`. What are they for?
+
+Both are intended for use in our installer package. The `-e suspend` argument ensures that the system extension pauses during installation so that it does not interfere with the _Privileges_ update. After installation is complete, the `-e managed` argument ensures that the system extension is enabled or disabled depending on the configuration on the MDM server. This guarantees that, in managed environments, the system extension will be enabled immediately after installation, even if no user is logged in.
+
+>[!NOTE]
+> Use of the `-e suspend` argument is restricted (see the next question), but `-e managed` can be used without restrictions (e.g., in scripts).
+
+<br/>
+
+## But can't you bypass the system extension's protection function by just using `-e suspend`?
+
+No, because this argument cannot be used on its own. To prevent misuse, _PrivilegesCLI_ first verifies that the parent process is named `package_script_service` and is a platform binary (a binary signed by Apple) when this argument is used. If so, _PrivilegesCLI_ checks to see if exactly one installer package is among the files opened by `package_script_service`. If this is also the case, the package's signature is checked. Only after successfully completing these checks and confirming that the package is an original _Privileges_ installer package, the system extension is set to the appropriate mode.
+
+<br/>
+
 ## How do the app components communicate with each other?
 
-In this illustration you can get an overview of how the different app components communicate with each other:
+In this illustration you can get an overview of how the different app components of _Privileges_ 2.5 (and newer) communicate with each other:
 
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/IllustrationAppComponents.png" width="796"><br/>
 
