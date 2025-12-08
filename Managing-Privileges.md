@@ -12,7 +12,7 @@
 [DockToggleTimeout _(DEPRECATED)_](#DockToggleTimeout)   
 [DockToggleMaxTimeout _(DEPRECATED)_](#DockToggleMaxTimeout)   
 [EnableSmartCardSupport](#EnableSmartCardSupport)   
-[EnableSystemExtension _(BETA)_](#EnableSystemExtension)   
+[EnableSystemExtension](#EnableSystemExtension)   
 [EnforcePrivileges](#EnforcePrivileges)   
 [ExpirationInterval](#ExpirationInterval)  
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
