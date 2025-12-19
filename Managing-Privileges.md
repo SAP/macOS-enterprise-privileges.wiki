@@ -635,7 +635,7 @@ Privileges 2.5.0+
 When set to `true`, the _Privileges_ system extension is enabled. The system extension protects the _Privileges_ application and its components against unauthorized modifications, deactivation, or uninstallation. Once this key has been set, it is no longer possible to enable or disable the extension using _PrivilegesCLI_.
 
 >[!IMPORTANT]
->The _Privileges_ system extension requires macOS 13 or newer. Please make sure you grant it full disk access, otherwise it will not work. To see an example of how to do this, take a look at [this profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ApprovePrivileges.mobileconfig).
+>The _Privileges_ system extension requires macOS 13 or newer. Please make sure you grant the extension (corp.sap.privileges.extension) full disk access, otherwise it will not work. To see an example of how to do this, take a look at [this profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ApprovePrivileges.mobileconfig).
 
 <a name="RemoteLogging"/>
 
