@@ -43,6 +43,7 @@
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
 [RevokePrivilegesAfterSystemTimeChange](#RevokePrivilegesAfterSystemTimeChange)   
 [RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
+[RevokePrivilegesOnScreenLock](#RevokePrivilegesOnScreenLock)   
 [ShowInMenuBar](#ShowInMenuBar)   
 [ShowRemainingTimeInMenuBar](#ShowRemainingTimeInMenuBar)   
 <br/>
@@ -389,6 +390,18 @@ When set to `true`, the user's administrator privileges are revoked if the syste
 
 >[!IMPORTANT]
 >If you enable this feature, please be aware that admin users can extend or retain their admin rights in various other ways. Therefore, this feature offers no protection against users misusing their admin rights.
+
+<a name="RevokePrivilegesOnScreenLock"/>
+
+---------------------------------------------------------------------------
+```
+key:	RevokePrivilegesOnScreenLock
+value:	a boolean
+
+Privileges 2.5.1+
+```
+						
+When set to `true`, the user's administrator privileges are revoked whenever the screen is locked. 
 
 <a name="HideOtherWindows"/>
 
