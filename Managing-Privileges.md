@@ -915,7 +915,7 @@ The following example shows a dictionary with two structured data elements:
 A [JSON Schema manifest](https://learn.jamf.com/en-US/bundle/technical-paper-json-schema-current/page/Introduction.html) allows you to easily create a _Privileges_ configuration for your environment. You can download the _Privileges 2_ manifest [here](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/Privileges2_manifest.json).<br/><br/>
 
 >[!NOTE]
->Starting with version 2.3 of _Privileges_, we provide a more dynamic manifest to help you create better configurations for _Privileges_. Configurations created with this manifest include a `_manifestSelectedType` key that is required for the manifest to work and can be ignored. The key has no effect on the Privileges configuration.
+>Starting with version 2.3 of _Privileges_, we provide a more dynamic manifest to help you create better configurations for _Privileges_. Configurations created with this manifest include a `_manifestSelectedType` key that is required for the manifest to work and can be ignored. The key has no effect on the _Privileges_ configuration.
 
 >[!CAUTION]
 >Unfortunately, it turned out that the JSON Schema implementation in Jamf Pro is buggy in some places, so some things don't work as they should. For example, property validation does not work properly in complex manifests, custom error messages are not displayed, and the `unique` keyword cannot be used because it throws an error. We have some open feature requests and bugs with Jamf and hope that they will eventually work on them so that we can create a more convenient and intelligent manifest for you.
