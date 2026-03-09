@@ -440,7 +440,7 @@ value:	an array of strings containing the short names of the users
 Privileges 2.5.2+
 ```
 						
-The specified users are excluded from any automatic revocation. This key supersedes `RevokeAtLoginExcludedUsers`, `RevokeAfterTimeChangeExcludedUsers`, `RevokeOnScreenLockExcludedUsers`, and any other automatic revocation key that may be introduced in the future. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
+The specified users are excluded from any automatic revocation. This key is evaluated before the keys `RevokeAtLoginExcludedUsers`, `RevokeAfterTimeChangeExcludedUsers`, `RevokeOnScreenLockExcludedUsers`, and any other automatic revocation key that may be introduced in the future. If a user is entered in `AutomaticRevocationExcludedUsers`, the other keys are no longer evaluated. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 
 <a name="HideOtherWindows"/>
 
