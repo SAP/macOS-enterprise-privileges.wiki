@@ -430,6 +430,18 @@ Privileges 2.5.2+
 						
 If `RevokePrivilegesOnScreenLock` is set to `true`, the specified users are excluded from privilege revocation on screen lock. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 
+<a name="AutomaticRevocationExcludedUsers"/>
+
+---------------------------------------------------------------------------
+```
+key:	AutomaticRevocationExcludedUsers
+value:	an array of strings containing the short names of the users
+
+Privileges 2.5.2+
+```
+						
+The specified users are excluded from any automatic revocation. This key supersedes `RevokeAtLoginExcludedUsers`, `RevokeAfterTimeChangeExcludedUsers`, `RevokeOnScreenLockExcludedUsers`, and any other automatic revocation key that may be introduced in the future. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
+
 <a name="HideOtherWindows"/>
 
 ---------------------------------------------------------------------------
