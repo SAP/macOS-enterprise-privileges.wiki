@@ -91,6 +91,14 @@ log show --style syslog --predicate 'process == "PrivilegesDaemon" && eventMessa
 ```
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process_filtered_for_admin.png" width="1112">
 
+>[!NOTE]
+>Starting with _Privileges_ 2.5.2 we recommend to use the following command:
+```
+log show --predicate 'subsystem == "corp.sap.privileges.daemon" AND category == "privchange"'
+```
+
+<br/>
+
 ## I noticed that _PrivilegesCLI_ 2.5 (and newer) supports the two undocumented arguments `-e managed` and `-e suspend`. What are they for?
 
 Both are intended for use in our installer package. The `-e suspend` argument ensures that the system extension pauses during installation so that it does not interfere with the _Privileges_ update. After installation is complete, the `-e managed` argument ensures that the system extension is enabled or disabled depending on the configuration on the MDM server. This guarantees that, in managed environments, the system extension will be enabled immediately after installation, even if no user is logged in.
