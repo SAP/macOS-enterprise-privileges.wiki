@@ -8,6 +8,7 @@
 
 [AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
 [AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
+[AutomaticRevocationExcludedUsers](#AutomaticRevocationExcludedUsers)   
 [BiometricsFallbackType](#BiometricsFallbackType)   
 [DockToggleTimeout _(DEPRECATED)_](#DockToggleTimeout)   
 [DockToggleMaxTimeout _(DEPRECATED)_](#DockToggleMaxTimeout)   
@@ -42,8 +43,10 @@
 [RequireBiometricAuthentication](#RequireBiometricAuthentication)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
 [RevokePrivilegesAfterSystemTimeChange](#RevokePrivilegesAfterSystemTimeChange)   
+[RevokeAfterTimeChangeExcludedUsers](#RevokeAfterTimeChangeExcludedUsers)   
 [RevokePrivilegesAtLogin](#RevokePrivilegesAtLogin)   
 [RevokePrivilegesOnScreenLock](#RevokePrivilegesOnScreenLock)   
+[RevokeOnScreenLockExcludedUsers](#RevokeOnScreenLockExcludedUsers)   
 [ShowInMenuBar](#ShowInMenuBar)   
 [ShowRemainingTimeInMenuBar](#ShowRemainingTimeInMenuBar)   
 <br/>
@@ -391,6 +394,18 @@ When set to `true`, the user's administrator privileges are revoked if the syste
 >[!IMPORTANT]
 >If you enable this feature, please be aware that admin users can extend or retain their admin rights in various other ways. Therefore, this feature offers no protection against users misusing their admin rights.
 
+<a name="RevokeAfterTimeChangeExcludedUsers"/>
+
+---------------------------------------------------------------------------
+```
+key:	RevokeAfterTimeChangeExcludedUsers
+value:	an array of strings containing the short names of the users
+
+Privileges 2.5.2+
+```
+						
+If `RevokePrivilegesAfterSystemTimeChange` is set to `true`, the specified users are excluded from privilege revocation after system time did change. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
+
 <a name="RevokePrivilegesOnScreenLock"/>
 
 ---------------------------------------------------------------------------
@@ -402,6 +417,18 @@ Privileges 2.5.1+
 ```
 						
 When set to `true`, the user's administrator privileges are revoked whenever the screen is locked. 
+
+<a name="RevokeOnScreenLockExcludedUsers"/>
+
+---------------------------------------------------------------------------
+```
+key:	RevokeOnScreenLockExcludedUsers
+value:	an array of strings containing the short names of the users
+
+Privileges 2.5.2+
+```
+						
+If `RevokePrivilegesOnScreenLock` is set to `true`, the specified users are excluded from privilege revocation on screen lock. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
 
 <a name="HideOtherWindows"/>
 
