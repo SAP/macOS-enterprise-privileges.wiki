@@ -50,6 +50,8 @@
 [ShowInMenuBar](#ShowInMenuBar)   
 [ShowRemainingTimeInMenuBar](#ShowRemainingTimeInMenuBar)   
 <br/>
+>[!NOTE]
+>Preference domain is `corp.sap.privileges`.
 <a name="ExpirationInterval"/>
 
 ---------------------------------------------------------------------------
