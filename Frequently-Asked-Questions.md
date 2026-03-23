@@ -124,9 +124,9 @@ In this illustration you can get an overview of how the different app components
 
 ## I have seen these cool _Privileges_ stickers. Where can I get them?
 
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/stickers_proof.png" width="745">
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/keepcalm_proof.png" width="456">
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/lockoflove_proof.png" width="456">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/stickers_proof.png" width="745"><br/>
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/keepcalm_proof.png" width="372">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/lockoflove_proof.png" width="372">
 
 We give away the stickers at events and conferences. If you can't catch us at one, you can order your own _Privileges_ stickers directly here:
 
