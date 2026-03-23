@@ -125,15 +125,17 @@ In this illustration you can get an overview of how the different app components
 ## I have seen these cool _Privileges_ stickers. Where can I get them?
 
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/stickers_proof.png" width="745">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/keepcalm_proof.png" width="456">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/lockoflove_proof.png" width="456">
 
-We give away the stickers at events and conferences. If you can't catch us at one, you can order your own _Privileges_ sticker sheet directly here:
+We give away the stickers at events and conferences. If you can't catch us at one, you can order your own _Privileges_ stickers directly here:
 
-🇪🇺 [Europe](https://www.stickermule.com/eu/9831d4b3e2c2261/item/19064145)<br/>
-🇺🇸 [U.S.](https://www.stickermule.com/9831d4b3e2c2261/item/19064145)
+🇪🇺 [Europe](https://www.stickermule.com/eu/9831d4b3e2c2261)<br/>
+🇺🇸 [U.S.](https://www.stickermule.com/9831d4b3e2c2261)
 
 <br/>
 
 >[!IMPORTANT]
->We're not making any profit from this. You'll pay exactly what we pay for each sheet.
+>We're not making any profit from this. You'll pay exactly what we pay for each sheet or sticker.
 
 <br/>
