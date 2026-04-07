@@ -35,6 +35,7 @@
 [ReasonMinLength](#ReasonMinLength)   
 [ReasonPresetList](#ReasonPresetList)   
 [ReasonRequired](#ReasonRequired)   
+[ReasonStrictPresetList](#ReasonStrictPresetList)   
 [RemoteLogging](#RemoteLogging)   
 [RenewalCustomAction](#RenewalCustomAction)    
 [RenewalFollowsAuthSetting](#RenewalFollowsAuthSetting)   
@@ -562,6 +563,18 @@ If no exact match is found, the default localization is used. If there is no def
 
 </array>
 ```
+
+<a name="ReasonStrictPresetList"/>
+
+---------------------------------------------------------------------------
+```
+key:	ReasonStrictPresetList
+value:	a boolean
+
+Privileges 2.5.3+
+```
+
+When set to `true`, the `ReasonPresetList` is used as defined, otherwise an additional entry `Other…` is added to the list of presets allowing the users to enter a custom reason for requesting admin rights.
 
 <a name="ReasonCheckingEnabled"/>
 
