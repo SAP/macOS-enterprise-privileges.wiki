@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/56bbdd71-6e83-4aed-ac04-45816578f5d7
 1. Launch _Privileges_.
 2. You should see the following window:
 
-<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RevertPrivilegesWindow.png" width="350">
+<img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/RevertPrivilegesWindow.png" width="430">
 
 3. Click on **Revert Privileges**.
 4. The _Privileges_ Dock icon should change to look like a green locked padlock. A notification should appear, saying that "administrator privileges were successfully revoked". The logged-in account should have standard rights.
