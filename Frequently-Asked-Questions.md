@@ -78,7 +78,7 @@ containing `SAPCorp`.
 To access the same logs from the command line, the `log` command can be used. To see all logs for _Privileges_ using the `log` command, the following command can be used:
 
 ```
-log show --style syslog --predicate 'process BEGINSWITH "Privileges"'
+log show --style syslog --predicate 'process BEGINSWITH "Privileges" OR process BEGINSWITH "corp.sap.privileges"'
 ```
 
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process.png" width="1112">
