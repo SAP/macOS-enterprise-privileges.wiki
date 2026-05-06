@@ -86,7 +86,7 @@ log show --style syslog --predicate 'process BEGINSWITH "Privileges" OR process 
 To see only the logging associated with changing admin rights, the following command can be used:
 
 ```
-log show --style syslog --predicate 'process == "PrivilegesDaemon" && eventMessage BEGINSWITH
+log show --style syslog --predicate 'process == "PrivilegesDaemon" AND eventMessage BEGINSWITH
 "SAPCorp: U"'
 ```
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process_filtered_for_admin.png" width="1112">
