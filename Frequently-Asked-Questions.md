@@ -110,7 +110,7 @@ Both are intended for use in our installer package. The `-e suspend` argument en
 
 ## But can't you bypass the system extension's protection function by just using `-e suspend`?
 
-No, because this argument cannot be used on its own. To prevent misuse, the _PrivilegesExtension_ first verifies that the parent process is named `package_script_service` and is a platform binary (a binary signed by Apple) when this argument is used. If so, the _PrivilegesExtension_ checks to see if exactly one installer package is among the files opened by `package_script_service`. If this is also the case, the package's signature is checked. Only after successfully completing these checks and confirming that the package is an original _Privileges_ installer package, the _PrivilegesExtension_ switches itself to the appropriate mode.
+No, because this argument cannot be used on its own. To prevent misuse, the _PrivilegesExtension_ first verifies that the parent process of the process that tries to suspend the extension is named `package_script_service` and is a platform binary (a binary signed by Apple) when this argument is used. If so, the _PrivilegesExtension_ checks to see if exactly one installer package is among the files opened by `package_script_service`. If this is also the case, the package's signature is checked. Only after successfully completing these checks and confirming that the package is an original _Privileges_ installer package, the _PrivilegesExtension_ switches itself to the appropriate mode.
 
 <br/>
 
