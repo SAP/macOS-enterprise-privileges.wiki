@@ -99,7 +99,7 @@ log show --predicate 'subsystem == "corp.sap.privileges.daemon" AND category == 
 
 <br/>
 
-## I noticed that _PrivilegesCLI_ 2.5 (and newer) supports the two undocumented arguments `-e managed` and `-e suspend`. What are they for?
+## I noticed that _PrivilegesCLI_ 2.5 (and newer) supports the two undocumented arguments<br/>`-e managed` and `-e suspend`. What are they for?
 
 Both are intended for use in our installer package. The `-e suspend` argument ensures that the system extension pauses during installation so that it does not interfere with the _Privileges_ update. After installation is complete, the `-e managed` argument ensures that the system extension is enabled or disabled depending on the configuration on the MDM server. This guarantees that, in managed environments, the system extension will be enabled immediately after installation, even if no user is logged in.
 
@@ -108,7 +108,7 @@ Both are intended for use in our installer package. The `-e suspend` argument en
 
 <br/>
 
-## But can't you bypass the system extension's protection function by just using `-e suspend`?
+## But can't you bypass the system extension's protection function by just using<br/>`PrivilegesCLI -e suspend`?
 
 No, because this argument cannot be used on its own. To prevent misuse, the _PrivilegesExtension_ first verifies that the parent process of the process trying to suspend the extension is named `package_script_service` and is a platform binary (a binary signed by Apple) when this argument is used. If so, the _PrivilegesExtension_ checks to see if exactly one installer package is among the files opened by `package_script_service`. If this is also the case, the package's signature is checked. Only after successfully completing these checks and confirming that the package is an original _Privileges_ installer package does the _PrivilegesExtension_ switch itself to the appropriate mode.
 
