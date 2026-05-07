@@ -29,6 +29,7 @@
 [MaxIntervalInitial](#MaxIntervalInitial)   
 [PassReasonToExecutable](#PassReasonToExecutable)   
 [PostChangeActionOnGrantOnly](#PostChangeActionOnGrantOnly)   
+[PostChangeExecutableChecksum](#PostChangeExecutableChecksum)   
 [PostChangeExecutablePath](#PostChangeExecutablePath)   
 [ReasonCheckingEnabled](#ReasonCheckingEnabled)   
 [ReasonMaxLength](#ReasonMaxLength)   
@@ -328,9 +329,26 @@ Specifies whether to enable smart card support for authentication. Since the mod
 ```
 key:	PostChangeExecutablePath
 value:	a string containing the absolute path to an application or script
+
+Privileges 2.0.0+
 ```
 
 When set, the _PrivilegesAgent_ executes the given application or script and provides the current user's user name ($1) and its privileges (`admin` or `user`, $2) as launch arguments. If the application or script does not exist or is not executable, the launch operation fails silently.
+
+<a name="PostChangeExecutableChecksum"/>
+
+---------------------------------------------------------------------------
+```
+key:	PostChangeExecutableChecksum
+value:	a string containing a SHA-256 checksum
+
+Privileges 2.5.3+
+```
+
+If set, the _PrivilegesAgent_ calculates the SHA-256 checksum of the binary specified using the `PostChangeExecutablePath` option. If the calculated checksum matches the specified one, the binary is executed. Otherwise, the launch operation fails silently, logging only the checksum mismatch.
+
+>[!NOTE]
+>The checksum of a script or binary can be calculated using the sha256sum command in Terminal.
 
 <a name="PassReasonToExecutable"/>
 
