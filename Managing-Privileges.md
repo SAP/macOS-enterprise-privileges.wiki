@@ -348,7 +348,7 @@ Privileges 2.5.3+
 If set, the _PrivilegesAgent_ calculates the SHA-256 checksum of the binary specified using the `PostChangeExecutablePath` option. If the calculated checksum matches the specified one, the binary is executed. Otherwise, the launch operation fails silently, logging only the checksum mismatch.
 
 >[!NOTE]
->The checksum of a script or binary can be calculated using the sha256sum command in Terminal.
+>The checksum of a script or binary can be calculated using the `sha256sum` command in Terminal.
 
 <a name="PassReasonToExecutable"/>
 
