@@ -189,6 +189,7 @@ exit 0
 
 The following keys are supported:
 
+[ActionExecutableChecksum](#ActionExecutableChecksum)    
 [ActionExecutablePath](#ActionExecutablePath)    
 [ActionNotificationInterval](#ActionNotificationInterval)  
 
@@ -201,12 +202,29 @@ The dictionary could look like this:
 <dict>
    <key>ActionExecutablePath</key>
    <string>/Library/Application Support/Privileges/privileges_renewal.sh</string>
+   <key>ActionExecutableChecksum</key>
+   <string>5e98de87514f1d32d59a9999b4a01777261c4353651e137588f4e532d645127a</string>
    <key>ActionNotificationInterval</key>
    <integer>5</integer>
 </dict>
 ```
 
-<a name="ActionNotificationInterval"/>
+<a name="ActionExecutableChecksum"/>
+
+---------------------------------------------------------------------------
+```
+key:	ActionExecutableChecksum
+value:	a string containing a SHA-256 checksum
+
+Privileges 2.5.4+
+```
+
+If set, the _PrivilegesAgent_ calculates the SHA-256 checksum of the binary specified using the `ActionExecutablePath` option. If the calculated checksum matches the specified one, the binary is executed. Otherwise, the launch operation fails silently, logging only the checksum mismatch.
+
+>[!NOTE]
+>The checksum of a script or binary can be calculated using the `sha256sum` command in Terminal.
+
+<a name="ActionExecutablePath"/>
 
 ---------------------------------------------------------------------------
 ```
