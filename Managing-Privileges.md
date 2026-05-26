@@ -753,6 +753,8 @@ Privileges 2.5.4+
 
 If specified, a usage policy will be displayed the first time the user requests administrator privileges. The user must acknowledge it before proceeding. The _PrivilegesCLI_ command-line tool cannot be used to request administrator privileges until the Privileges application has been launched and the usage policy has been accepted.
 
+As an alternative to using this key, you can also place a file named `Policy.txt`, `Policy.rtf`, or `Policy.rtfd` in the `/Library/Application Support/Privileges/` folder. Make sure the file is readable by all users and does not exceed 5 MB in size.
+
 >[!NOTE]
 >You can encode your existing txt or rtf file using the command `base64 -b68 -i <path to your file>` in Terminal.
 
