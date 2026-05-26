@@ -51,6 +51,7 @@
 [RevokeOnScreenLockExcludedUsers](#RevokeOnScreenLockExcludedUsers)   
 [ShowInMenuBar](#ShowInMenuBar)   
 [ShowRemainingTimeInMenuBar](#ShowRemainingTimeInMenuBar)   
+[UsagePolicy](#UsagePolicy)   
 <br/>
 >[!NOTE]
 >Preference domain is `corp.sap.privileges`.
@@ -739,6 +740,21 @@ When set to `true`, the _Privileges_ system extension is enabled. The system ext
 
 >[!IMPORTANT]
 >The _Privileges_ system extension requires macOS 13 or newer. Please make sure you grant the extension (corp.sap.privileges.extension) full disk access, otherwise it will not work. To see an example of how to do this, take a look at [this profile](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/example_profiles/Example_ApprovePrivileges.mobileconfig).
+
+<a name="UsagePolicy"/>
+
+---------------------------------------------------------------------------
+```
+key:	UsagePolicy
+value:	base64 encoded plain text or rtf data
+
+Privileges 2.5.4+
+```
+
+If specified, a usage policy will be displayed the first time the user requests administrator privileges. The user must acknowledge it before proceeding. The _PrivilegesCLI_ command-line tool cannot be used to request administrator privileges until the Privileges application has been launched and the usage policy has been accepted.
+
+>[!NOTE]
+>You can encode your existing txt or rtf file using the command `base64 -b68 -i <path to your file>` in Terminal.
 
 <a name="RemoteLogging"/>
 
