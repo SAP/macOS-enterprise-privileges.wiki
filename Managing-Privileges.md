@@ -758,6 +758,9 @@ As an alternative to using this key, you can also place a file named `Policy.txt
 >[!NOTE]
 >You can encode your existing txt or rtf file using the command `base64 -b68 -i <path to your file>` in Terminal.
 
+>[!IMPORTANT]
+>Unfortunately, we are unable to support this key in the JSON Schema manifest for Jamf Pro due to a lack of functionality. We have submitted a [feature request](https://ideas.jamf.com/ideas/JPRO-I-2126) to Jamf and will update our manifest immediately as soon as Jamf makes this functionality available.
+
 <a name="RemoteLogging"/>
 
 ---------------------------------------------------------------------------
