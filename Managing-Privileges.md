@@ -271,7 +271,7 @@ value:	a string containing the value "admin", "user" or "none"
 Privileges 1.0.5+
 ```
 
-Immediately enforces specific privileges. If `EnforcePrivileges` is set to `none`, it is no longer possible to change privileges with the Privileges application or any of its bundled applications.
+Immediately enforces specific privileges. If `EnforcePrivileges` is set to `none`, it is no longer possible to change privileges using the _Privileges_ application or any of its bundled applications.
 
 <a name="RequireAuthentication"/>
 
