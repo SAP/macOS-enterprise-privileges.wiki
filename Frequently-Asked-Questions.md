@@ -91,12 +91,6 @@ log show --style syslog --predicate 'process == "PrivilegesDaemon" AND eventMess
 ```
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process_filtered_for_admin.png" width="1112">
 
->[!NOTE]
->Starting with _Privileges_ 2.5.2 we recommend to use the following command:
-```
-log show --predicate 'subsystem == "corp.sap.privileges.daemon" AND category == "privchange"'
-```
-
 <br/>
 
 ## I noticed that _PrivilegesCLI_ 2.5 (and newer) supports the two undocumented<br/>arguments `-e managed` and `-e suspend`. What are they for?
