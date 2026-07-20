@@ -217,7 +217,7 @@ The dictionary could look like this:
 key:	ActionExecutableChecksum
 value:	a string containing a SHA-256 checksum
 
-Privileges 2.5.4+
+Privileges 2.6.0+
 ```
 
 If set, the _PrivilegesAgent_ calculates the SHA-256 checksum of the binary specified using the `ActionExecutablePath` option. If the calculated checksum matches the specified one, the binary is executed. Otherwise, the launch operation fails silently, logging only the checksum mismatch.
@@ -748,7 +748,7 @@ When set to `true`, the _Privileges_ system extension is enabled. The system ext
 key:	UsagePolicy
 value:	base64 encoded plain text or rtf data
 
-Privileges 2.5.4+
+Privileges 2.6.0+
 ```
 
 If specified, a usage policy will be displayed the first time the user requests administrator privileges. The user must acknowledge it before proceeding. The _PrivilegesCLI_ command-line tool cannot be used to request administrator privileges until the Privileges application has been launched and the usage policy has been accepted.
