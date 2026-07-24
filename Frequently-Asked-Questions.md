@@ -91,6 +91,16 @@ log show --style syslog --predicate 'process == "PrivilegesDaemon" AND eventMess
 ```
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/log_show_privileges_process_filtered_for_admin.png" width="1112">
 
+>[!NOTE]
+>Starting with _Privileges 2.6.0_ we recommend to use the following command:
+```
+log show --predicate 'process == "PrivilegesDaemon" AND subsystem == "com.apple.defaults" AND category == "audit"'
+```
+Or, if you have the _Privileges_ system extension enabled and also want to see changes to admin rights caused by processes other than _Privileges_, use this command:
+```
+log show --predicate 'process == "corp.sap.privileges.extension" AND subsystem == "com.apple.defaults" AND category == "audit"'
+```
+
 <br/>
 
 ## I noticed that _PrivilegesCLI_ 2.5 (and newer) supports the two undocumented<br/>arguments `-e managed` and `-e suspend`. What are they for?
