@@ -94,11 +94,7 @@ log show --style syslog --predicate 'process == "PrivilegesDaemon" AND eventMess
 >[!NOTE]
 >Starting with _Privileges 2.6.0_ we recommend to use the following command:
 ```
-log show --predicate 'process == "PrivilegesDaemon" AND subsystem == "com.apple.defaults" AND category == "audit"'
-```
-Or, if you have the _Privileges_ system extension enabled and also want to see changes to admin rights caused by processes other than _Privileges_, use this command:
-```
-log show --predicate 'process == "corp.sap.privileges.extension" AND subsystem == "com.apple.defaults" AND category == "audit"'
+PrivilegesCLI --history --privilege-changes-only
 ```
 
 <br/>
