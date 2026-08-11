@@ -101,8 +101,42 @@ You can select an application or script that runs after privileges have changed.
 
 ## Command line
 
-_Privileges_ supports command line use. To use the _PrivilegesCLI_ command line tool, run `PrivilegesCLI` from Terminal. The following window should appear:
+_Privileges_ supports command line use. To use the _PrivilegesCLI_ command line tool, run `PrivilegesCLI` from Terminal. The following window appears, explaining the available arguments and their functions:
 
 <img src="https://github.com/SAP/macOS-enterprise-privileges/blob/main/readme_images/CommandLine.png" width="797">
 
+**Structure of the `--history` argument's JSON output**
 
+The JSON output consists of two sections, `privileges` and `esf`. The `privileges` section contains basic event information such as the event type and subject:
+```
+"privileges": {
+   "subject": "user",
+   "event_type": "ADMIN_ADD",
+   "id": "testuser"
+}
+```
+or
+```
+"privileges": {
+   "subject": "/Applications/Privileges.app",
+   "event_type": "DELETE"
+}
+```
+
+<br/>
+
+Possible event types are:
+
+| Event  | Description |
+| :--- | :--- |
+| ADMIN_ADD | A user or group has been added to the admin group. |
+| ADMIN_REMOVE | A user or group has been removed from the admin group. |
+| CLONE | The cloning of a protected file or folder has been intercepted. |
+| CREATE | The creation of a file or folder in a protected location has been intercepted. |
+| DELETE | The deletion of a protected file or folder has been intercepted. |
+| EXEC | The unloading of a protected launchd plist has been intercepted. |
+| RENAME | The renaming of a protected file or folder has been intercepted. |
+
+<br/>
+
+The `esf` section contains data from Apple's Endpoint Security framework. It looks like this:
