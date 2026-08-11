@@ -139,4 +139,51 @@ Possible event types are:
 
 <br/>
 
-The `esf` section contains data from Apple's Endpoint Security framework. It looks like this:
+The `esf` section contains data from Apple's Endpoint Security framework. It generally looks like this:
+
+```
+"esf": {
+   "process": {
+      "cdhash": "330081dcbf4f3086cb71af1e1b0152be78fff23a",
+      "tty": "",
+      "ppid": 1,
+      "start_time": "2026-08-03T16:58:17Z",
+      "executable": "/Applications/Privileges.app/Contents/MacOS/PrivilegesDaemon",
+      "is_platform_binary": false,
+      "parent_audit_token": [
+         4294967295,
+         0,
+         0,
+         0,
+         0,
+         1,
+         100020,
+         615
+      ],
+      "audit_token": [
+         4294967295,
+         0,
+         0,
+         0,
+         0,
+         30704,
+         100020,
+         66002
+      ],
+      "responsible_audit_token": [
+         4294967295,
+         0,
+         0,
+         0,
+         0,
+         30704,
+         100020,
+         66002
+      ],
+      "team_id": "7R5ZEU67FQ",
+      "is_es_client": false,
+      "signing_id": "corp.sap.privileges.daemon",
+      "pid": 30704
+   }
+}
+```
