@@ -308,7 +308,10 @@ value:	a boolean
 Privileges 2.0.0+
 ```
 
-Specifies whether to allow biometric authentication (or smart cards) in the _PrivilegesCLI_ to obtain administrator privileges. When set to `true`, the authentication process is passed to _PrivilegesAgent_, which then prompts the user for Touch ID or smart card. If neither of these are available, the user is prompted for the account password. To make this option work, the `RequireAuthentication` option must be also enabled.
+Specifies whether to allow biometric authentication (or smart cards) in the _PrivilegesCLI_ to obtain administrator privileges. When set to `true`, the authentication process is passed to _PrivilegesAgent_, which then prompts the user for Touch ID or smart card. If neither of these are available, the user is prompted for the account password.
+
+>[!IMPORTANT]
+>To make this option work, the `RequireAuthentication` option must be also enabled.
 
 <a name="RequireBiometricAuthentication"/>
 
