@@ -359,10 +359,13 @@ value:	a boolean
 Privileges 2.2.0+
 ```
 
-Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services.
+Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services. Enabling this option will disable `RequireBiometricAuthentication`.
+
+>[!NOTE]
+>To make this option work, you must enable the `RequireAuthentication` option.
 
 >[!IMPORTANT]
->To make this option work, you must enable the `RequireAuthentication` option. _PrivilegesCLI_ does not use smart card authentication by default. To enable it, please make sure the `AllowCLIBiometricAuthentication` setting is also enabled.
+> _PrivilegesCLI_ does not use smart card authentication by default. To enable it, please make sure the `AllowCLIBiometricAuthentication` setting is also enabled.
 
 <a name="PostChangeExecutablePath"/>
 
