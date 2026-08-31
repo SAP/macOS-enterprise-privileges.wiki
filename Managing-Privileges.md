@@ -323,7 +323,10 @@ value:	a boolean
 Privileges 2.4.0+
 ```
 
-Specifies whether biometric authentication is required to obtain administrator privileges. When set to `true`, the _PrivilegesAgent_ prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead. To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
+Specifies whether biometric authentication is required to obtain administrator privileges. When set to `true`, the _PrivilegesAgent_ prompts the user for Touch ID and does not offer an alternative option. If Touch ID is unavailable or has not been configured, the user is prompted for their account password instead.
+
+>[!IMPORTANT]
+>To make this option work, you must enable the `RequireAuthentication` option and `EnableSmartCardSupport` must be disabled.
 
 <a name="BiometricsFallbackType"/>
 
@@ -356,10 +359,10 @@ value:	a boolean
 Privileges 2.2.0+
 ```
 
-Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services. To make this option work, you must enable the `RequireAuthentication` option.
+Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services.
 
 >[!IMPORTANT]
->_PrivilegesCLI_ does not use smart card authentication by default. To make it work, please make sure the `AllowCLIBiometricAuthentication` setting is also enabled.
+>To make this option work, you must enable the `RequireAuthentication` option. _PrivilegesCLI_ does not use smart card authentication by default. To enable it, please make sure the `AllowCLIBiometricAuthentication` setting is also enabled.
 
 <a name="PostChangeExecutablePath"/>
 
