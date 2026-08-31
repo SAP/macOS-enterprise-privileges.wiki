@@ -296,7 +296,7 @@ value:	a boolean
 Privileges 1.5.0+
 ```
 
-Specifies whether authentication is required to obtain administrator privileges. When set to `true`, the user is prompted for the account password (or Touch ID, if available). Note that once this option is enabled, privileges cannot be changed from the Privileges Dock tile menu unless `AllowCLIBiometricAuthentication` is also enabled.
+Specifies whether authentication is required to obtain administrator privileges. When set to `true`, the user is prompted for the account password (or Touch ID, if available).
 
 <a name="AllowCLIBiometricAuthentication"/>
 
@@ -308,7 +308,7 @@ value:	a boolean
 Privileges 2.0.0+
 ```
 
-Specifies whether to allow biometric authentication in the _PrivilegesCLI_ to obtain administrator privileges. When set to `true`, the _PrivilegesAgent_ prompts the user for the account password (or Touch ID, if available). To make this option work, you must enable the `RequireAuthentication` option.
+Specifies whether to allow biometric authentication (or smart cards) in the _PrivilegesCLI_ to obtain administrator privileges. When set to `true`, the authentication process is passed to _PrivilegesAgent_, which then prompts the user for Touch ID or smart card. If neither of these are available, the user is prompted for the account password. To make this option work, the `RequireAuthentication` option must be also enabled.
 
 <a name="RequireBiometricAuthentication"/>
 
@@ -341,7 +341,7 @@ This specifies the fallback strategy when `RequireBiometricAuthentication` is en
 `2`:  If biometric authentication is unavailable or not configured, authentication will fail.
 
 >[!IMPORTANT]
->PrivilegesCLI does not use biometric authentication by default. Therefore, the `BiometricsFallbackType` setting will be ignored unless the `AllowCLIBiometricAuthentication` setting is enabled.
+>_PrivilegesCLI_ does not use biometric authentication by default. Therefore, the `BiometricsFallbackType` setting will be ignored unless the `AllowCLIBiometricAuthentication` setting is enabled.
 
 <a name="EnableSmartCardSupport"/>
 
@@ -354,6 +354,9 @@ Privileges 2.2.0+
 ```
 
 Specifies whether to enable smart card support for authentication. Since the modern Local Authentication framework does not yet support smart cards/PIV tokens, enabling this option will cause the application to fall back to the older Authorization Services. To make this option work, you must enable the `RequireAuthentication` option.
+
+>[!IMPORTANT]
+>_PrivilegesCLI_ does not use smart card authentication by default. To make it work, please make sure the `AllowCLIBiometricAuthentication` setting is also enabled.
 
 <a name="PostChangeExecutablePath"/>
 
