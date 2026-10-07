@@ -3,7 +3,7 @@
 <br/>
 
 
->[!NOTE]
+>[!TIP]
 >The easiest way to create a configuration profile for _Privileges_ is to use the [Privileges Configurator](https://sap.github.io/macOS-enterprise-privileges/).
 
 <br/>
