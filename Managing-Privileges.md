@@ -2,6 +2,12 @@
 
 <br/>
 
+
+>[!NOTE]
+>The easiest way to create a configuration profile for _Privileges_ is to use the [Privileges Configurator](https://sap.github.io/macOS-enterprise-privileges/).
+
+<br/>
+
 ## Configuration profile keys
 
 **Here you can find information about all app settings that can be configured using a configuration profile:**
