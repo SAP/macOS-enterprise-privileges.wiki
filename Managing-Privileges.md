@@ -789,9 +789,6 @@ As an alternative to using this key, you can also place a file named `Policy.txt
 >[!NOTE]
 >You can encode your existing txt or rtf file using the command `base64 -b68 -i <path to your file>` in Terminal.
 
->[!IMPORTANT]
->Unfortunately, we are unable to support this key in the JSON Schema manifest for Jamf Pro due to a lack of functionality. We have submitted a [feature request](https://ideas.jamf.com/ideas/JPRO-I-2126) to Jamf and will update our manifest immediately as soon as Jamf makes this functionality available.
-
 <a name="RemoteLogging"/>
 
 ---------------------------------------------------------------------------
@@ -1054,13 +1051,8 @@ The following example shows a dictionary with two structured data elements:
 
 ## JSON Schema manifest for Jamf Pro
 
-A JSON Schema manifest allows you to easily create a _Privileges_ configuration for your environment. You can download the _Privileges 2_ manifest [here](https://github.com/SAP/macOS-enterprise-privileges/blob/main/application_management/Privileges2_manifest.json).<br/><br/>
-
->[!NOTE]
->Starting with version 2.3 of _Privileges_, we provide a more dynamic manifest to help you create better configurations for _Privileges_. Configurations created with this manifest include a `_manifestSelectedType` key that is required for the manifest to work and can be ignored. The key has no effect on the _Privileges_ configuration.
-
->[!CAUTION]
->Unfortunately, it turned out that the JSON Schema implementation in Jamf Pro is buggy in some places, so some things don't work as they should. For example, property validation does not work properly in complex manifests, custom error messages are not displayed, and the `unique` keyword cannot be used because it throws an error. We have some open feature requests and bugs with Jamf and hope that they will eventually work on them so that we can create a more convenient and intelligent manifest for you.<br/><br/> If you would like to help us, please vote for this [feature request](https://ideas.jamf.com/ideas/JPRO-I-2126). Thank you!
+>[!IMPORTANT]
+>We have deprecated the JSON Schema manifest in favor of the [Privileges Configurator](https://sap.github.io/macOS-enterprise-privileges/). The Privileges Configurator gives you access to all _Privileges_ settings without the issues we saw with Jamf's JSON Schema implementation.
 
 <br/>
 
