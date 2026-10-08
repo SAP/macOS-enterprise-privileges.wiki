@@ -385,6 +385,9 @@ Privileges 2.0.0+
 
 When set, the _PrivilegesAgent_ executes the given application or script and provides the current user's user name ($1) and its privileges (`admin` or `user`, $2) as launch arguments. If the application or script does not exist or is not executable, the launch operation fails silently.
 
+>>[!NOTE]
+>If you leave the path empty, the pop-up button in the _Privileges_ settings will be locked, preventing the user from configuring a post-change action.
+
 <a name="PostChangeExecutableChecksum"/>
 
 ---------------------------------------------------------------------------
