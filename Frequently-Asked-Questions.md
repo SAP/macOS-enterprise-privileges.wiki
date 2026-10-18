@@ -114,6 +114,14 @@ No, because this argument cannot be used on its own. To prevent misuse, the _Pri
 
 <br/>
 
+## Microsoft Defender's `mdatp -health` reports that the _Privileges_ system extension is a conflicting application with Defender.
+
+This is what one of the Defender developers from Microsoft wrote in the MacAdmins Slack channel:
+
+_"…as with any conflicting app. If it creates no problem for you, ignore the warning. It is a warning that you may face the problems, not a promise that you'll have them. 🙂 It is absolutely possible for two endpoint security clients to play along with each other. But there is no way to tell it just by the name of it."_
+
+<br/>
+
 ## How do the app components communicate with each other?
 
 In this illustration you can get an overview of how the different app components of _Privileges_ 2.5 (and newer) communicate with each other:
