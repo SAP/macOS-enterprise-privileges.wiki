@@ -136,6 +136,8 @@ Possible event types are:
 | DELETE | The deletion of a protected file or folder has been intercepted. |
 | EXEC | The unloading of a protected launchd plist has been intercepted. |
 | RENAME | The renaming of a protected file or folder has been intercepted. |
+| TRUNCATE | Truncating a protected file has been intercepted. |
+| WRITE | The modification of a protected file has been intercepted. |
 
 <br/>
 
