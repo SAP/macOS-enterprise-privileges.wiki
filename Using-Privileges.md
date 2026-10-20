@@ -137,7 +137,7 @@ Possible event types are:
 | EXEC | The unloading of a protected launchd plist has been intercepted. |
 | LINK | The creation of a hard link to a protected file or folder has been intercepted. |
 | RENAME | The renaming of a protected file or folder has been intercepted. |
-| TRUNCATE | Truncating a protected file has been intercepted. |
+| TRUNCATE | The truncation a protected file has been intercepted. |
 | WRITE | The modification of a protected file has been intercepted. |
 
 <br/>
