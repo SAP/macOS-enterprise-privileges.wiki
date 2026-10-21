@@ -12,6 +12,7 @@
 
 **Here you can find information about all app settings that can be configured using a configuration profile:**
 
+[AdminBudget](#AdminBudget)   
 [AllowCLIBiometricAuthentication](#AllowCLIBiometricAuthentication)   
 [AllowPrivilegeRenewal](#AllowPrivilegeRenewal)   
 [AutomaticRevocationExcludedUsers](#AutomaticRevocationExcludedUsers)   
@@ -101,6 +102,24 @@ Privileges 2.4.0+
 ```
 
 Sets the initial time interval if `ExpirationIntervalMax` has been configured. If not set and the user never selected an expiration interval, the initial expiration interval is set to 20 minutes. If you want to define an expiration interval that is less than the maximum expiration interval, use this option to define it. As mentioned earlier, this option has no effect if a user has already selected an expiration interval.
+
+<a name="AdminBudget"/>
+
+---------------------------------------------------------------------------
+```
+key:	AdminBudget
+value:	a positive integer
+
+Privileges 2.7.0+
+```
+
+This option specifies the maximum number of minutes per day that a user may have administrator privileges. The remaining budget is calculated based on the time actually used. For instance, if a user requests administrator privileges for 20 minutes but the privileges are revoked after 15 minutes, only five minutes will be deducted from the budget. If the value is set to `0` or is not specified, the option is disabled. The maximum value is `1439` (minutes).
+
+>[!IMPORTANT]
+>- If the date on the Mac is set forward by one or more days, the budget resets and starts over for that day.
+>- If you set the `ExpirationInterval` or `ExpirationIntervalMax` to `0`, which allows users to get admin rights for an unlimited time, the admin budget is ignored.
+>- Setting the date back by one or more days has no effect on the budget. For example, if a user sets their Mac's date to November 6 on November 1 to obtain more admin budget, they will not be able to request admin privileges again until November 8. This is because _Privileges_ recognizes that the budget for November 7 has been used up and, therefore, admin privileges cannot be requested again until November 8.
+>-To prevent users from changing the budget value, enable the _Privileges_ system extension.
 
 <a name="DockToggleTimeout"/>
 
