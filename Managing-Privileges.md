@@ -60,6 +60,7 @@
 [ShowInMenuBar](#ShowInMenuBar)   
 [ShowRemainingTimeInMenuBar](#ShowRemainingTimeInMenuBar)   
 [UsagePolicy](#UsagePolicy)   
+[UsagePolicyShowAlways](#UsagePolicyShowAlways)   
 <br/>
 >[!NOTE]
 >Preference domain is `corp.sap.privileges`.
@@ -810,6 +811,18 @@ As an alternative to using this key, you can also place a file named `Policy.txt
 
 >[!NOTE]
 >You can encode your existing txt or rtf file using the command `base64 -b68 -i <path to your file>` in Terminal.
+
+<a name="RemoteLogging"/>
+
+---------------------------------------------------------------------------
+```
+key:	UsagePolicyShowAlways
+value:	a boolean
+
+Privileges 2.7.0+
+```
+
+When set to true, the usage policy will be displayed every time the user requests administrator privileges, instead of only the first time.
 
 <a name="RemoteLogging"/>
 
