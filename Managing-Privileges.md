@@ -822,7 +822,7 @@ value:	a boolean
 Privileges 2.7.0+
 ```
 
-When set to true, the usage policy will be displayed every time the user requests administrator privileges, instead of only the first time.
+When set to `true`, the usage policy will be displayed every time the user requests administrator privileges, instead of only the first time.
 
 <a name="RemoteLogging"/>
 
