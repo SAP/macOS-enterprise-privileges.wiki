@@ -812,7 +812,7 @@ As an alternative to using this key, you can also place a file named `Policy.txt
 >[!NOTE]
 >You can encode your existing txt or rtf file using the command `base64 -b68 -i <path to your file>` in Terminal.
 
-<a name="RemoteLogging"/>
+<a name="UsagePolicyShowAlways"/>
 
 ---------------------------------------------------------------------------
 ```
