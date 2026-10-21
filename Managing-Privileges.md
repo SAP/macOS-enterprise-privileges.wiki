@@ -118,8 +118,8 @@ This option specifies the maximum number of minutes per day that a user may have
 >[!IMPORTANT]
 >- If the date on the Mac is set forward by one or more days, the budget resets and starts over for that day.
 >- If you set the `ExpirationInterval` or `ExpirationIntervalMax` to `0`, which allows users to get admin rights for an unlimited time, the admin budget is ignored.
->- Setting the date back by one or more days has no effect on the budget. For example, if a user sets their Mac's date to November 6 on November 1 to obtain more admin budget, they will not be able to request admin privileges again until November 8. This is because _Privileges_ recognizes that the budget for November 7 has been used up and, therefore, admin privileges cannot be requested again until November 8.
->-To prevent users from changing the budget value, enable the _Privileges_ system extension.
+>- Setting the date back by one or more days has no effect on the budget. For example, if a user sets their Mac's date to November 6 on November 1 to obtain more admin budget, they will not be able to request admin privileges again until November 7. This is because _Privileges_ recognizes that the budget for November 6 has been used up and, therefore, admin privileges cannot be requested again until November 7.
+>- To prevent users from changing the budget value, enable the _Privileges_ system extension.
 
 <a name="DockToggleTimeout"/>
 
