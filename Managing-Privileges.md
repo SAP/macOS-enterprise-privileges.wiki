@@ -114,7 +114,7 @@ value:	a positive integer
 Privileges 2.7.0+
 ```
 
-This option specifies the maximum number of minutes per day that a user may have administrator privileges. The remaining budget is calculated based on the time actually used. For instance, if a user requests administrator privileges for 20 minutes but the privileges are revoked after 15 minutes, only five minutes will be deducted from the budget. If the value is set to `0` or is not specified, the option is disabled. The maximum value is `1439` (minutes).
+This option specifies the maximum number of minutes per day that a user may have administrator privileges. The remaining budget is calculated based on the time actually used. For instance, if a user requests administrator privileges for 20 minutes but the privileges are revoked after 15 minutes, only 15 minutes will be deducted from the budget. If the value is set to `0` or is not specified, the option is disabled. The maximum value is `1439` (minutes).
 
 >[!IMPORTANT]
 >- If the date on the Mac is set forward by one or more days, the budget resets and starts over for that day.
