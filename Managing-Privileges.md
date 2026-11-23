@@ -51,6 +51,7 @@
 [RenewalNotificationInterval](#RenewalNotificationInterval)   
 [RequireAuthentication](#RequireAuthentication)   
 [RequireBiometricAuthentication](#RequireBiometricAuthentication)   
+[RequiredProcessPaths](#RequiredProcessPaths)   
 [RevokeAtLoginExcludedUsers](#RevokeAtLoginExcludedUsers)   
 [RevokePrivilegesAfterSystemTimeChange](#RevokePrivilegesAfterSystemTimeChange)   
 [RevokeAfterTimeChangeExcludedUsers](#RevokeAfterTimeChangeExcludedUsers)   
@@ -841,6 +842,7 @@ The following keys are supported:
 [ServerAddress](#ServerAddress)    
 [ServerType](#ServerType)    
 [SyslogOptions](#SyslogOptions)    
+[WebhookAdditionalHeaderFields](#WebhookAdditionalHeaderFields)    
 [WebhookCustomData](#WebhookCustomData)    
 
 <a name="QueueUnsentEvents"/>
