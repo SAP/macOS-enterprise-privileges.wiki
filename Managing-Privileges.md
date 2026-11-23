@@ -912,6 +912,46 @@ Privileges 1.5.0+
 
 The server address can be an ip address or a fully-qualified domain name (FQDN) if a syslog server is configured. For webhooks please provide a http(s) url.
 
+<a name="WebhookAdditionalHeaderFields"/>
+
+---------------------------------------------------------------------------
+```
+key:    WebhookAdditionalHeaderFields
+value:  a dictionary
+
+Privileges 2.7.0+
+```
+
+You may use this dictionary to use additional http header fields for the webhook. The dictionary could look like this:
+
+```
+<dict>
+   <key>X-Custom-HeaderField</key>
+   <string>MyValue</string>
+   <key>X-Another-Custom-HeaderField</key>
+   <string>AnotherValue</string>
+</dict>
+```
+
+The JSON then would look like this:
+
+```
+{
+   "admin":true,
+   "custom_data": {
+      "name":"Testuser's Mac",
+      "serial":"XYZ1234567"
+   },
+   "delayed":false,
+   "event":"corp.sap.privileges.granted",
+   "expires":"2024-11-28T07:40:59Z",
+   "machine":"E60E8CCB-32F1-4495-A436-BD1939C2BC32",
+   "reason":"",
+   "timestamp":"2024-11-28T07:20:59Z",
+   "user":"testuser"
+}
+```
+
 <a name="WebhookCustomData"/>
 
 ---------------------------------------------------------------------------
