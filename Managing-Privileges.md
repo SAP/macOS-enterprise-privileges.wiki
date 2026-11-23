@@ -151,6 +151,18 @@ to 20 minutes, the user can choose to set it to a value up to 20 minutes instead
 >[!IMPORTANT]
 >For usability reasons, we recommend using `DockToggleMaxTimeout` instead of `DockToggleTimeout`. If both `DockToggleMaxTimeout` and `DockToggleTimeout` are set, the value of `DockToggleTimeout` takes precedence over `DockToggleMaxTimeout`.
 
+<a name="RequiredProcessPaths"/>
+
+---------------------------------------------------------------------------
+```
+key:	RequiredProcessPaths
+value:	an array of strings, each specifying a path to a binary
+
+Privileges 2.7.0+
+```
+
+Specifies the paths to applications or binaries that are required to obtain and use administrator privileges. If at least one of the specified processes is running, the user can request administrator privileges. Privileges are granted for as long as at least one of these processes is running. Once none of the specified processes are running, administrator privileges are automatically revoked.
+
 <a name="AllowPrivilegeRenewal"/>
 
 ---------------------------------------------------------------------------
