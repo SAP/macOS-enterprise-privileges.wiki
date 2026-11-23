@@ -298,7 +298,7 @@ value:	an array of strings, each specifying a path to a binary
 Privileges 2.6.0+
 ```
 
-Specifies the paths to applications/binaries that trigger an automatic renewal of a user's administrator privileges while they are running. At the specified `RenewalNotificationInterval`, the _PrivilegesAgent_ checks to see if the user has one of the specified processes running. If so, the administrator privileges are renewed automatically. This feature works independently from the `AllowPrivilegeRenewal` setting. Therefore, even if you disable privilege renewals for your users, you can still use the automatic renewal feature.
+Specifies the paths to applications or binaries that trigger an automatic renewal of a user's administrator privileges while they are running. At the specified `RenewalNotificationInterval`, the _PrivilegesAgent_ checks to see if the user has one of the specified processes running. If so, the administrator privileges are renewed automatically. This feature works independently from the `AllowPrivilegeRenewal` setting. Therefore, even if you disable privilege renewals for your users, you can still use the automatic renewal feature.
 
 <a name="EnforcePrivileges"/>
 
