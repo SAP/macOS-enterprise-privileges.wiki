@@ -23,6 +23,8 @@
 [EnableSmartCardSupport](#EnableSmartCardSupport)   
 [EnableSystemExtension](#EnableSystemExtension)   
 [EnforcePrivileges](#EnforcePrivileges)   
+[ExcludeGroup](#ExcludeGroup)   
+[ExcludeUser](#ExcludeUser)   
 [ExpirationInterval](#ExpirationInterval)  
 [ExpirationIntervalMax](#ExpirationIntervalMax)   
 [ForceUpdatePrebootVolume](#ForceUpdatePrebootVolume)   
@@ -588,6 +590,30 @@ Privileges 1.5.0+
 Restricts use of the application to the specified group or list of groups.
 >[!IMPORTANT]
 >Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of _Privileges_.
+
+<a name="ExcludeUser"/>
+
+---------------------------------------------------------------------------
+```
+key:	ExcludeUser
+value:	an array of strings containing the user's short names
+
+Privileges 2.8.0+
+```
+
+Excludes the specified list of users from using the application. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
+
+<a name="ExcludeGroup"/>
+
+---------------------------------------------------------------------------
+```
+key:	ExcludeGroup
+value:	an array of strings containing the group names
+
+Privileges 2.8.0+
+```
+
+Excludes the specified list of groups from using the application.
 
 <a name="ReasonRequired"/>
 
