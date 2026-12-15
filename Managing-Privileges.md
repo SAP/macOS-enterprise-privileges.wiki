@@ -1189,9 +1189,11 @@ Some sample configuration profiles are available via the links below:
 
 The _Privileges_ app icon changes its appearance in the dock (screenshot below) if the app is managed by a macOS configuration profile that uses one or more of the following management keys:
 
-* **EnforcePrivileges**
-* **LimitToGroup**
-* **LimitToUser**
+[EnforcePrivileges](#EnforcePrivileges)   
+[ExcludeUser](#ExcludeUser)   
+[ExcludeGroup](#ExcludeGroup)   
+[LimitToGroup](#LimitToGroup)   
+[LimitToUser](#LimitToUser)   
 
 >[!NOTE]
 >Other management keys do not trigger the icon change.
