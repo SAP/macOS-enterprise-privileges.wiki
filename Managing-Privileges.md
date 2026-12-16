@@ -1167,7 +1167,7 @@ The following example shows a dictionary with two structured data elements:
 ## JSON Schema manifest for Jamf Pro
 
 >[!IMPORTANT]
->We have deprecated the JSON Schema manifest in favor of the [Privileges Configurator](https://sap.github.io/macOS-enterprise-privileges/). The Privileges Configurator gives you access to all _Privileges_ settings without the issues we saw with Jamf's JSON Schema implementation.
+>We have deprecated the JSON Schema manifest in favor of the [Privileges Configurator](https://sap.github.io/macOS-enterprise-privileges/). The Privileges Configurator provides access to all _Privileges_ settings and avoids the issues we encountered with Jamf's JSON Schema implementation. Use the configurator to create the profile and then import it into your Jamf Pro server.
 
 <br/>
 
