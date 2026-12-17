@@ -573,7 +573,7 @@ value:	a string containing the user's short name or an array of strings containi
 Privileges 1.5.0+
 ```
 
-Restricts use of the application to the specified user or list of users. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
+Restricts use of the application to the specified user or list of users. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here. `LimitToUser` takes precedence over `LimitToGroup`.
 >[!IMPORTANT]
 >Please use the array of strings instead of the string value. The string value is only there for backwards compatibility to version 1.x and support for it will be removed in a future version of _Privileges_.
 
@@ -601,7 +601,7 @@ value:	an array of strings containing the user's short names
 Privileges 2.8.0+
 ```
 
-Excludes the specified list of users from using the application. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here.
+Excludes the specified list of users from using the application. When used with a client management system that supports variables in configuration profiles, variables such as $USERNAME can be used here. `ExcludeUser` takes precedence over `ExcludeGroup` and over `LimitToUser` and `LimitToGroup`.
 
 <a name="ExcludeGroup"/>
 
@@ -613,7 +613,7 @@ value:	an array of strings containing the group names
 Privileges 2.8.0+
 ```
 
-Excludes the specified list of groups from using the application.
+Excludes the specified list of groups from using the application. `ExcludeGroup ` takes precedence over `LimitToUser` and `LimitToGroup`.
 
 <a name="ReasonRequired"/>
 
