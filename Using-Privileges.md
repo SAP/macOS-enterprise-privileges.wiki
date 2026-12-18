@@ -112,6 +112,7 @@ The JSON output consists of two sections, `privileges` and `esf`. The `privilege
 "privileges": {
   "subject": "user",
   "event_type": "ADMIN_ADD",
+  "event_time": "2026-12-18T10:01:21Z",
   "id": "testuser"
 }
 ```
@@ -119,7 +120,8 @@ or
 ```
 "privileges": {
   "subject": "/Applications/Privileges.app",
-  "event_type": "DELETE"
+  "event_type": "DELETE",
+  "event_time": "2026-12-18T10:01:21Z"
 }
 ```
 
@@ -130,6 +132,7 @@ Possible event types are:
 | Event  | Description |
 | :--- | :--- |
 | ADMIN_ADD | A user or group has been added to the admin group. |
+| ADMIN_ADD_REASON | The reason the user entered when requesting admin rights. |
 | ADMIN_REMOVE | A user or group has been removed from the admin group. |
 | CLONE | The cloning of a protected file or folder has been intercepted. |
 | CREATE | The creation of a file or folder in a protected location has been intercepted. |
@@ -243,7 +246,8 @@ This is the complete JSON output for an event where a user tried to unload `/Lib
   },
   "privileges": {
     "subject": "/Library/LaunchDaemons/corp.sap.privileges.daemon.plist",
-    "event_type": "EXEC"
+    "event_type": "EXEC",
+    "event_time":"2026-12-18T10:01:21Z"
   }
 }
 ```
